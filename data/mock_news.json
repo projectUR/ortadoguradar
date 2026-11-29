@@ -1,5 +1,21 @@
 [
     {
+        "id": "1795933380765z5fza",
+        "title": "İran, ABD insansız hava aracının balıkçı teknesine çarptığını iddia etti: Bir kişi kayıp",
+        "summary": "İran ordusu, bir ABD insansız hava aracının bir balıkçı teknesine çarptığını ve olayda bir kişinin kaybolduğunu bildirdi. Yapılan açıklamaya göre, teknedeki iki yolcu kurtarılarak hastaneye kaldırılırken, teknenin sahibini arama çalışmaları devam ediyor. Bu olay, ABD askeri varlığı ile İran sivil unsurları arasında bölgede yaşanan gerilimi ve güvenlik endişelerini yeniden gündeme getirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/40123076/pexels-photo-40123076.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T06:23:00.765Z",
+        "location": {
+            "lat": 27,
+            "lng": 50,
+            "name": "Basra Körfezi"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/iran-says-us-drone-hit-fishing-boat-one-missing/4141756",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
         "id": "17959100148886vsuv",
         "title": "İsrail Bakanı Ben-Gvir'i Hedef Alan 'GTA: Batı Şeria Versiyonu' Skeci Filistinlilerin Yaşam Gerçekliğini Gözler Önüne Seriyor",
         "summary": "İsrail Ulusal Güvenlik Bakanı Itamar Ben-Gvir'i hicveden 'Grand Theft Auto: Batı Şeria Versiyonu' adlı bir skeç hazırlandı. Bu mizahi çalışma, popüler video oyunu formatını kullanarak Filistinlilerin Batı Şeria'daki günlük yaşam gerçekliğini ve karşılaştıkları zorlukları ele alıyor. Skeç, Ben-Gvir'in politikalarına ve bölgedeki duruma eleştirel bir bakış açısı sunarken, Filistin halkının deneyimlerini geniş kitlelere ulaştırmayı hedefliyor. Bu tür sanatsal ifadeler, bölgedeki siyasi ve sosyal gerilimlere dikkat çekme amacı taşıyor.",
@@ -781,22 +797,6 @@
         },
         "source": "https://www.aa.com.tr/en/world/turkiye-saudi-arabia-sign-defense-cooperation-mou/4139323",
         "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "17957076668151pe06",
-        "title": "Lieberman, 'değişim hükümetinin' şekillendiğini belirtti, Netanyahu'nun manevrasına karşı uyardı",
-        "summary": "Yisrael Beiteinu lideri Avigdor Lieberman, İsrail'de yeni bir \"değişim hükümetinin\" kurulma aşamasında olduğunu duyurdu. Lieberman, mevcut Başbakan Binyamin Netanyahu'nun bu yeni koalisyonu engellemek amacıyla bir manevra yapabileceği konusunda uyarıda bulundu. İddialara göre Netanyahu, eski Genelkurmay Başkanı Gadi Eisenkot'a başbakanlık rotasyonu teklif ederek yeni hükümetin kurulmasını raydan çıkarmayı hedefleyebilir. Bu açıklama, İsrail siyasetindeki koalisyon görüşmelerinin kritik bir dönemeçte olduğunu gösteriyor ve ülkenin siyasi geleceği üzerindeki belirsizliği artırıyor.",
-        "category": "Tümü",
-        "imageUrl": "https://images.pexels.com/photos/6950133/pexels-photo-6950133.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-26T15:41:06.815Z",
-        "location": {
-            "lat": 31.77,
-            "lng": 35.21,
-            "name": "Kudüs, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/lieberman-says-change-government-taking-shape-warns-of-netanyahu-maneuver/4139250",
-        "trendScore": 80,
         "isBreaking": false
     }
 ]
