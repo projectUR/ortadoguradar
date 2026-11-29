@@ -1,5 +1,181 @@
 [
     {
+        "id": "1795991584953h3yoe",
+        "title": "SpaceX, İran'ın Starlink'i ABD'ye saldırmak için kullandığı iddialarını yalanladı",
+        "summary": "Uzay ve havacılık şirketi SpaceX, The Washington Post gazetesinin İran'ın Starlink uydu internet hizmetini ABD'ye saldırmak için kullandığı yönündeki iddialarını kesin bir dille yalanladı. Şirket, yayımlanan haberin gerçeği yansıtmadığını belirterek gazetenin haberi geri çekmesini talep etti. Bu durum, bir teknoloji devi ile önemli bir medya kuruluşu arasında, İran'ın ABD'ye yönelik potansiyel bir eylemi üzerinden yaşanan bir anlaşmazlığı ortaya koyuyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/23938370/pexels-photo-23938370.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:33:04.953Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "17959916067774fvn0",
+        "title": "Mısırlı Futbol Taraftarları Trafik Kazası Kurbanlarını Andı",
+        "summary": "Mısır'ın başkenti Kahire'de meydana gelen trafik kazasında hayatını kaybedenler için futbol taraftarları tarafından anma töreni düzenlendi. Ülkenin önde gelen futbol kulüplerinden Al Ahly'nin destekçileri, Ring Yolu'nda yaşanan kazanın kurbanlarını anmak amacıyla bir araya geldi. Taraftarlar, hayatını kaybedenlerin ruhları için Kur'an-ı Kerim'den ayetler okuyarak dualar etti. Bu etkinlik, toplumun trajik olaylar karşısında gösterdiği dayanışma ve ortak yas duygusunu ortaya koydu.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/32387213/pexels-photo-32387213.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:33:26.777Z",
+        "location": {
+            "lat": 30,
+            "lng": 31.2,
+            "name": "Kahire, Mısır"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+        "trendScore": 70,
+        "isBreaking": false
+    },
+    {
+        "id": "1795991633308ffq04",
+        "title": "Formula 1 Katar Grand Prix'sini Kimi Antonelli Kazandı",
+        "summary": "Formula 1'in en genç dünya şampiyonu Kimi Antonelli, Pazar günü düzenlenen Katar Grand Prix'sinde birinciliği elde etti. Bu zaferle Antonelli, kariyerine önemli bir başarı daha eklemiş oldu. Orta Doğu'da gerçekleşen bu büyük spor etkinliği, motor sporları camiasında geniş yankı uyandırdı. Katar'ın ev sahipliği yaptığı yarış, Formula 1 takviminin önemli duraklarından biri olarak dikkat çekti.",
+        "category": "Tümü",
+        "imageUrl": "https://images.pexels.com/photos/32560129/pexels-photo-32560129.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:33:53.308Z",
+        "location": {
+            "lat": 25.4,
+            "lng": 51.48,
+            "name": "Lusail, Katar"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1795991657060qyrpy",
+        "title": "Pakistan'ın güneybatısında silahlı kişiler 11 kömür madencisini öldürdü",
+        "summary": "Pakistan'ın güneybatısındaki Belucistan eyaletinde silahlı kişiler tarafından düzenlenen saldırıda 11 kömür madencisi hayatını kaybetti. Olay, bölgedeki kaynak zengini alanlarda çalışanlara yönelik şiddet dalgasının bir parçası olarak gerçekleşti. Yetkililer, saldırının faillerini belirlemek ve adalete teslim etmek için soruşturma başlattı. Bölgede madencilik faaliyetleri, sık sık güvenlik sorunları ve militan grupların hedefi olma riskiyle karşı karşıya kalıyor. Bu tür saldırılar, Belucistan'daki istikrarsızlığı ve güvenlik endişelerini bir kez daha gündeme getirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/17839769/pexels-photo-17839769.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:34:17.060Z",
+        "location": {
+            "lat": 30.1798,
+            "lng": 67.0997,
+            "name": "Belucistan, Pakistan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+        "trendScore": 85,
+        "isBreaking": true
+    },
+    {
+        "id": "1795991679914ktqxc",
+        "title": "Eisenkot, Netanyahu ile Birlik Hükümeti Kurma İhtimalini Düşük Gördü",
+        "summary": "İsrail siyasetinde önemli gelişmeler yaşanıyor. Eski Genelkurmay Başkanı ve Ulusal Birlik Partisi lideri Gadi Eisenkot, Başbakan Binyamin Netanyahu ile ulusal birlik hükümeti kurma olasılığını düşük bulduğunu açıkladı. Bu açıklama, Netanyahu'nun geçici olarak iktidarı bırakma teklifinin ardından geldi. İki lider arasında 'iş odaklı' bir toplantı gerçekleştiği bildirildi. Görüşmede, İsrail'in mevcut siyasi ve güvenlik durumu ile hükümet kurma senaryolarının ele alındığı belirtildi.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/1181738/pexels-photo-1181738.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:34:39.914Z",
+        "location": {
+            "lat": 31.7683,
+            "lng": 35.2137,
+            "name": "Kudüs, İsrail"
+        },
+        "source": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "17959917011179vaaz",
+        "title": "Hamas Siyasi Yetkilisi ve Eşi, İsrail'in Gazze Saldırılarında Öldürülen Sekiz Filistinli Arasında",
+        "summary": "İsrail'in Gazze Şeridi'ne düzenlediği saldırılarda, Hamas'tan bir siyasi yetkili ve eşi dahil olmak üzere sekiz Filistinli hayatını kaybetti. İsrail ordusu, bu saldırıların Hamas hedeflerine yönelik olduğunu ifade etti. Bu ölümler, İsrail'in Gazze'ye karşı neredeyse her gün gerçekleştirdiği saldırıların sonuncusu olarak kayıtlara geçti. Bölgedeki gerilim ve çatışmalar devam ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/36038663/pexels-photo-36038663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:35:01.117Z",
+        "location": {
+            "lat": 31.5,
+            "lng": 34.5,
+            "name": "Gazze, Filistin"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+        "trendScore": 90,
+        "isBreaking": false
+    },
+    {
+        "id": "1795991721333jp6ko",
+        "title": "İran'daki protestolar sonrası idam mahkumu kadınlardan çaresiz çağrılar",
+        "summary": "İran'da son dönemdeki protestoların ardından idam cezasına çarptırılan kadınlardan uluslararası topluma çaresiz yardım çağrıları yükseliyor. Bir insan hakları grubunun açıklamasına göre, kadın protestocular ve muhalifler, son yılların en yüksek sayılarında idam cezalarına mahkum ediliyor. Bu durum, ülkedeki insan hakları durumuyla ilgili ciddi endişeleri beraberinde getiriyor. İnsan hakları örgütleri, İran hükümetinin bu uygulamalarına son vermesi ve uluslararası toplumun duruma müdahale etmesi çağrısında bulunuyor.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/14030262/pexels-photo-14030262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:35:21.333Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "179599174480949bys",
+        "title": "İsrail insansız hava aracı saldırılarında Gazze Şeridi'nde 5 Filistinli yaralandı",
+        "summary": "İsrail'e ait insansız hava araçlarının Gazze Şeridi'ne düzenlediği saldırılarda 5 Filistinlinin yaralandığı bildirildi. Anadolu Ajansı muhabirinin aktardığına göre, saldırılar Gazze Şeridi'ndeki El-Nasr Mahallesi'nin El-Lababidi bölgesindeki sivilleri ve El-Şati mülteci kampındaki Eidiya Caddesi'ni hedef aldı. Yaralıların durumu hakkında henüz detaylı bilgi verilmezken, bölgede gerilimin devam ettiği belirtildi. Olay, Orta Doğu'daki çatışma ve güvenlik dinamiklerini bir kez daha gündeme getirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/40123076/pexels-photo-40123076.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:35:44.809Z",
+        "location": {
+            "lat": 31.5,
+            "lng": 34.46,
+            "name": "Gazze Şehri, Filistin"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-drone-strikes-wound-5-palestinians-in-gaza-city/4142396",
+        "trendScore": 85,
+        "isBreaking": true
+    },
+    {
+        "id": "17959917673060nmxf",
+        "title": "Suudi liderliğindeki koalisyon Yemen'de 16 Husi askeri hedefini imha ettiğini duyurdu",
+        "summary": "Suudi Arabistan liderliğindeki koalisyon, Yemen'de Husilere ait 16 askeri hedefi imha ettiğini bildirdi. Koalisyon tarafından yapılan açıklamada, bu operasyonun Batı Suudi Arabistan'a yönelik bir saldırı girişimine karşılık olarak düzenlendiği belirtildi. İmha edilen hedefler arasında insansız hava araçları ve balistik füze rampaları gibi unsurların bulunduğu ifade edildi. Bu gelişme, Yemen'deki uzun süreli çatışmanın ve bölgesel gerilimin devam ettiğini bir kez daha gözler önüne serdi. Bölgedeki güvenlik durumu endişe kaynağı olmayı sürdürüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/15803714/pexels-photo-15803714.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:36:07.306Z",
+        "location": {
+            "lat": 15.3499,
+            "lng": 44.2068,
+            "name": "Sana'a, Yemen"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-16-houthi-military-targets-in-yemen/4142388",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "1795991788569rb2ox",
+        "title": "İsrail, Gazze'de Uluslararası İstikrar Gücü'nün Deneme Konuşlandırmasını Onayladı",
+        "summary": "İsrail, Gazze Şeridi'nde uluslararası bir istikrar gücünün deneme amaçlı konuşlandırılmasına onay verdiğini duyurdu. Dışişleri Bakanlığı tarafından yapılan açıklamaya göre, bu pilot aşamanın temel hedefi Hamas'ın silahsızlandırılması olacak. Bu adım, bölgedeki güvenlik ve istikrarın sağlanması amacıyla atılan önemli bir gelişme olarak değerlendiriliyor. Uluslararası toplumun da katılımıyla gerçekleşmesi beklenen bu gücün, Gazze'deki mevcut durumu yeniden şekillendirmesi hedefleniyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/41196599/pexels-photo-41196599.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:36:28.569Z",
+        "location": {
+            "lat": 31.5,
+            "lng": 34.46,
+            "name": "Gazze, Filistin"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387",
+        "trendScore": 90,
+        "isBreaking": true
+    },
+    {
+        "id": "1795991829888jxx8u",
+        "title": "Suudi liderliğindeki koalisyon, Batı Suudi Arabistan'da 3 Husi seyir füzesi ve insansız hava aracını engellediğini duyurdu",
+        "summary": "Suudi liderliğindeki koalisyon, Batı Suudi Arabistan üzerinde Husilere ait üç seyir füzesi ve bir insansız hava aracının engellendiğini bildirdi. Koalisyon tarafından yapılan açıklamada, sivillere yönelik saldırı girişimlerine karşılık olarak Yemen'de 24 Husi hedefinin imha edildiği belirtildi. İmha edilen hedefler arasında Ras Isa limanındaki 5 noktanın da bulunduğu ifade edildi. Bu gelişmeler, Yemen'deki çatışmaların ve bölgesel gerilimin devam ettiğini gösteriyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/40734341/pexels-photo-40734341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-11-29T22:37:09.888Z",
+        "location": {
+            "lat": 17,
+            "lng": 42.5,
+            "name": "Yemen, Suudi Arabistan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-3-houthi-cruise-missiles-drone-in-western-saudi-arabia/4142374",
+        "trendScore": 80,
+        "isBreaking": false
+    },
+    {
         "id": "1795967304247t64mm",
         "title": "İran Riyali Dolar Karşısında 3 Milyon Seviyesini Aşarak Yeni Bir Rekor Kırdı",
         "summary": "İran'ın ulusal para birimi riyal, ABD doları karşısında 3 milyon seviyesini aşarak tarihi bir değer kaybı yaşadı. Ülke ekonomisi derin bir krizle mücadele ederken, bu durum riyalin en düşük seviyesine gerilediğini gösteriyor. Hükümetin bütçe açıklarını kapatmak amacıyla para basma yoluna gitmesi, enflasyonu körükleyerek para biriminin değer kaybını hızlandırdı. Ekonomik sıkıntılar, İran halkının alım gücünü ciddi şekilde etkilemeye devam ediyor.",
@@ -620,182 +796,6 @@
             "name": "İspanya"
         },
         "source": "https://www.aa.com.tr/en/europe/spain-s-election-candidates-clash-over-gaza-migration-and-housing-in-televised-debate/4139876",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1795738995783hohil",
-        "title": "İran Dışişleri Bakanı Araghchi: Kuveyt'teki Ölümcül Olay 'Şüpheli'",
-        "summary": "İran Dışişleri Bakanı Abbas Araghchi, Kuveyt'te meydana gelen ve ölümcül sonuçlar doğuran olayı \"şüpheli\" olarak nitelendirdi. Araghchi, söz konusu olayın \"savaş için önceden hazırlanmış bir reçete\" gibi göründüğünü belirtti. Bu açıklama, Orta Doğu'da potansiyel gerilimlerin artabileceği yönündeki endişeleri gündeme getirdi. İranlı yetkili, olayın arkasındaki gerçek nedenlerin uluslararası düzeyde araştırılması gerektiğini vurguladı.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/9643191/pexels-photo-9643191.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:23:15.783Z",
-        "location": {
-            "lat": 29.3759,
-            "lng": 47.9774,
-            "name": "Kuveyt"
-        },
-        "source": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "17957390186361jskv",
-        "title": "Gürcistan'da polis, Filistin bayrağı nedeniyle Beşiktaş taraftarlarıyla çatıştı",
-        "summary": "Gürcistan'da oynanan bir futbol maçında Türk takımı Beşiktaş taraftarları ile yerel polis arasında gerginlik yaşandı. Olaylar, taraftarların Filistin bayrağı açma girişimine polisin müdahale etmesiyle başladı. Yaşanan çatışmalar nedeniyle Beşiktaş ile İsrail temsilcisi Hapoel Beer-Sheva arasındaki karşılaşma yaklaşık 30 dakika süreyle durduruldu. Bu olay, uluslararası spor müsabakalarında siyasi sembollerin kullanımı ve taraftar davranışları konularını yeniden gündeme getirdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/38455302/pexels-photo-38455302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:23:38.637Z",
-        "location": {
-            "lat": 41.7151,
-            "lng": 44.8271,
-            "name": "Tiflis, Gürcistan"
-        },
-        "source": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag?traffic_source=rss",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1795739044642xowiq",
-        "title": "İsrailli yerleşimciler Batı Şeria'da Filistinli ailenin evlerine zarar verdi",
-        "summary": "Batı Şeria'da, İsrailli yerleşimcilerin Filistinli Tubasi ailesine ait evlere zarar verdiği bildirildi. Haberlere göre, Tubasi ailesi aylar önce evlerinden çıkarılmıştı. İsrail mahkemesinin aileye geri dönüş izni veren kararına rağmen, yerleşimcilerin ailenin evlerine dönmesini engellediği belirtildi. Bu olay, bölgedeki İsrailli yerleşimciler ile Filistinliler arasındaki gerilimi ve mülkiyet hakları sorununu bir kez daha gözler önüne serdi. Yaşananlar, Batı Şeria'daki hassas durumu ve hukuki süreçlerin uygulanmasındaki zorlukları yansıtmaktadır.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/33539269/pexels-photo-33539269.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:24:04.642Z",
-        "location": {
-            "lat": 32,
-            "lng": 35.2,
-            "name": "Batı Şeria"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1795739085845ovng9",
-        "title": "Rapor: CIA, itiraf ettiğinden daha fazla kişiye işkence uyguladı",
-        "summary": "Yeni bir New York Times raporu, ABD Merkezi İstihbarat Teşkilatı'nın (CIA) su işkencesi (waterboarding) yöntemini daha önce kabul ettiğinden çok daha yaygın bir şekilde kullandığına dair uzun süredir devam eden inançları destekliyor. Rapor, 11 Eylül sonrası dönemde uygulanan sorgulama programlarının kapsamını yeniden gündeme getiriyor. Bu programlar, insan hakları örgütleri tarafından yoğun eleştirilere maruz kalmış ve uluslararası hukuka aykırı bulunmuştu. Yeni bulgular, CIA'in geçmişteki uygulamaları ve hesap verebilirliği konusundaki tartışmaları derinleştiriyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/14555672/pexels-photo-14555672.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:24:45.845Z",
-        "location": {
-            "lat": 38.9072,
-            "lng": -77.0369,
-            "name": "Washington D.C., ABD"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1795739110793x1viq",
-        "title": "İsrail'de Ultra-Ortodoks Protestocular Ben Gurion Havalimanı Yollarını Kapattı",
-        "summary": "İsrail'de Ultra-Ortodoks Yahudi protestocular, askerlik hizmetinden kaçan cemaat üyelerinin tutuklanmasını protesto etmek amacıyla Ben Gurion Havalimanı'na giden yolları bloke etti. Polis, göstericilerin trafiği aksattığını ve yol kullanıcılarını tehlikeye attığını bildirdi. Protestolar, Ultra-Ortodoks cemaatinin zorunlu askerlik hizmetinden muafiyet talepleriyle ilgili uzun süredir devam eden gerilimi yansıtıyor. Olaylar, İsrail'deki dini gruplar ile devlet arasındaki hassas dengeyi bir kez daha gündeme getirdi.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/3814694/pexels-photo-3814694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:25:10.793Z",
-        "location": {
-            "lat": 32,
-            "lng": 34.9,
-            "name": "Ben Gurion Havalimanı, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/ultra-orthodox-protesters-block-roads-to-israel-s-ben-gurion-airport-over-arrests-of-draft-evaders/4139863",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1795739132079146s8",
-        "title": "Ukrayna, 2 Libyalı deniz subayının ölümüne neden olan insansız hava aracı saldırıları nedeniyle üzüntü duyduğunu bildirdi",
-        "summary": "Ukrayna, Libya'nın Bingazi limanına ve Libya kıyılarına düzenlenen insansız hava aracı saldırılarının sorumluluğunu üstlendiğini açıkladı. Söz konusu saldırılarda iki Libyalı deniz subayının hayatını kaybettiği belirtildi. Kiev yönetimi, bu saldırılar sonucunda yaşanan can kayıpları nedeniyle üzüntü duyduğunu ifade eden bir bildiri yayımladı. Bu açıklama, Ukrayna'nın Libya'daki askeri operasyonlarının sonuçlarına ilişkin bir kabullenme ve taziye niteliği taşıyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/207586/pexels-photo-207586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:25:32.079Z",
-        "location": {
-            "lat": 32.1189,
-            "lng": 20.1249,
-            "name": "Bingazi, Libya"
-        },
-        "source": "https://www.aa.com.tr/en/asia-pacific/ukraine-expresses-regret-over-drone-strikes-that-killed-2-libyan-naval-officers/4139840",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1795739154621cx13d",
-        "title": "İsrail, Beytüllahim'in güneydoğusunda yeni yerleşim yolu inşaatına başladı: Filistinli hak örgütü",
-        "summary": "İsrail'in, Beytüllahim'in güneydoğusunda yeni bir yerleşim yolu inşaatına başladığı bildirildi. Filistinli bir hak örgütü olan El-Baidar Bedevi Haklarını Savunma Örgütü, bu inşaatın bölgedeki tarım ve otlak arazilerini tehdit ettiğini belirtti. Örgüt, yol yapımının Filistinlilerin hareket özgürlüğünü daha da kısıtlayacağı konusunda uyarıda bulundu. Bu gelişme, bölgedeki gerilimi artırma potansiyeli taşıyor ve uluslararası toplumun dikkatini çekiyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/6636356/pexels-photo-6636356.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-27T00:25:54.621Z",
-        "location": {
-            "lat": 31.705,
-            "lng": 35.2,
-            "name": "Beytüllahim, Filistin"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/israel-begins-construction-of-new-settlement-road-southeast-of-bethlehem-palestinian-rights-group/4139827",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "179570743478884xu0",
-        "title": "Endülüs, aşırı sağın yükselişiyle İspanya'nın geleceğine dair bir bakış sunuyor",
-        "summary": "İspanya'da yaklaşan seçimler öncesinde Endülüs bölgesi, ülkenin siyasi geleceğine dair önemli sinyaller veriyor. Bölgedeki gelişmeler, aşırı sağcı Vox partisinin yükselişine işaret ediyor. Bu yükselişin temel nedenleri arasında göçmenlik konusu ve sağ kanat ittifaklarının yeniden şekillenmesi gösteriliyor. Endülüs'teki bu eğilim, İspanya genelinde aşırı sağın artan etkisini ve ülkenin siyasi dinamiklerinde meydana gelen köklü değişiklikleri gözler önüne seriyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/7103192/pexels-photo-7103192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-26T15:37:14.788Z",
-        "location": {
-            "lat": 37.38283,
-            "lng": -5.97317,
-            "name": "Sevilla, İspanya"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/andalusia-offers-a-glimpse-of-spains-future-as-the-far-right-gains-ground?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "17957074575758va02",
-        "title": "İtalya, Ukrayna'nın Libya açıklarındaki Rus gemilerini vurmasına neden kızgın?",
-        "summary": "İtalya'nın, Ukrayna'nın Libya açıklarında Rus gemilerine yönelik saldırılarından duyduğu rahatsızlık uluslararası gündemde yer aldı. Analistler, Roma'nın bu duruma tepkisinin temelinde Libya'daki istikrarsızlığın artması riskinin yattığını belirtiyor. İtalya, Libya'daki olası bir güvenlik zafiyetinin ülkenin enerji çıkarlarını olumsuz etkilemesinden endişe ediyor. Ayrıca, düzensiz göçü engelleme çabalarının da sekteye uğrayabileceği kaygısı taşıyor. Bu gelişmeler, Akdeniz'deki jeopolitik dengeler ve enerji güvenliği açısından yakından takip ediliyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/15449849/pexels-photo-15449849.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-26T15:37:37.575Z",
-        "location": {
-            "lat": 32.8872,
-            "lng": 13.1913,
-            "name": "Trablus, Libya"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/why-is-italy-angry-with-ukraine-for-striking-russian-ships-off-libya?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "17957074805505uke1",
-        "title": "BM kararı, UNRWA'nın Gazze personelini işten çıkarmak için kullanılan İsrail iddialarını tartışmaya açtı",
-        "summary": "Birleşmiş Milletler (BM) bünyesindeki bir mahkeme, UNRWA'nın Gazze'deki personelini işten çıkarma kararına ilişkin sorular yöneltti. Bu karar, İsrail'in UNRWA personeline yönelik iddiaları üzerine alınmıştı. Mahkeme, UNRWA'nın personelini somut kanıt olmaksızın işten çıkarma kararının güvenilirliğini sorguladı. Bu durum, İsrail'in iddialarının ve UNRWA'nın bu iddialar doğrultusunda attığı adımların geçerliliği konusunda yeni bir tartışma başlattı. Gelişme, bölgedeki insani yardım faaliyetleri ve İsrail-Filistin ilişkileri açısından önem taşıyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/12886800/pexels-photo-12886800.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-26T15:38:00.550Z",
-        "location": {
-            "lat": 31.5,
-            "lng": 34.46,
-            "name": "Gazze, Filistin"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/un-ruling-disputes-israeli-allegations-used-to-dismiss-unrwa-gaza-staff?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "179570750517121peo",
-        "title": "Trump, fon kısıtlamalarına rağmen İran'a yönelik savaşı sürdürebilir mi?",
-        "summary": "ABD Kongresi'nde görüşülen bir bütçe tasarısı, Başkan Trump'ın İran'a yönelik olası bir savaşı sonlandırması için bir baskı aracı olarak işlev görebilir. Tasarı, Başkan'ın savaş yetkilerini kısıtlamayı hedefliyor. Ancak bu yasa tasarısının onaylanmaması durumunda hükümetin kapanma riski de bulunuyor. Kongre'nin bu adımı, İran ile gerilimin tırmandığı bir dönemde Başkan'ın dış politika kararları üzerindeki denetimini artırma çabası olarak değerlendiriliyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/6471683/pexels-photo-6471683.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-11-26T15:38:25.171Z",
-        "location": {
-            "lat": 38.9072,
-            "lng": -77.0369,
-            "name": "Washington D.C., ABD"
-        },
-        "source": "https://www.aljazeera.com/news/2026/11/26/can-trump-continue-with-iran-war-despite-funding-restrictions?traffic_source=rss",
         "trendScore": 85,
         "isBreaking": false
     }
