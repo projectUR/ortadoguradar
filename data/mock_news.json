@@ -1,5 +1,117 @@
 [
     {
+        "id": "1797074561301yajcd",
+        "title": "ABD'nin Milwaukee Şehrindeki Saldırıda Ölen David Alston 'Gerçek Kahraman' Olarak Anılıyor",
+        "summary": "ABD'nin Wisconsin eyaletindeki Milwaukee şehrinde Müslüman topluluğu hedef alan ve polis yetkilileri tarafından 'planlı saldırı' olarak nitelendirilen olayda hayatını kaybeden David Alston, 'gerçek bir kahraman' olarak anıldı. Saldırının ardından yerel yetkililer ve toplum liderleri güvenlik önlemlerini artırırken, olayla ilgili soruşturma çok yönlü olarak devam ediyor. Kurbanın fedakarlığı ve cesareti, törene katılanlar tarafından vurgulandı ve toplumsal dayanışma çağrıları yapıldı. Yetkililer, nefret suçlarına ve topluluklara yönelik şiddete karşı sıfır tolerans politikasını sürdüreceklerini belirtti.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/8865091/pexels-photo-8865091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:22:41.301Z",
+        "location": {
+            "lat": 43.0389,
+            "lng": -87.9065,
+            "name": "Milwaukee, United States"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+        "trendScore": 70,
+        "isBreaking": false
+    },
+    {
+        "id": "1797074593732qcphv",
+        "title": "İsrail'in Gazze'ye Düzenlediği Saldırılarda Hamile Bir Kadın ve Eşi Hayatını Kaybetti",
+        "summary": "İsrail'in Gazze Şeridi'ne yönelik saldırıları, Gadi Eisenkot'un görevi devralmasının ardından ikinci günde de devam etti. Düzenlenen son hava saldırılarında, aralarında hamile bir kadın ve eşinin de bulunduğu toplam beş sivil yaşamını yitirdi. Bölgede artan gerilim ve can kayıpları insani durumu daha da kötüleştirirken, taraflar arasındaki çatışmalar aralıksız sürüyor. Yerel kaynaklar, saldırıların sivil yerleşim yerlerini hedef aldığını ve ölü sayısının artmasından endişe edildiğini bildirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/35934248/pexels-photo-35934248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:23:13.732Z",
+        "location": {
+            "lat": 31.5283,
+            "lng": 34.4398,
+            "name": "Gazze, Filistin"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1797074644264vhdvv",
+        "title": "Suudi Arabistan'ın Güneybatısında Kısa Süreli Tehlike Alarmları Verildi",
+        "summary": "Suudi Arabistan Sivil Savunma birimleri, ülkenin güneybatı kesiminde kısa süreli bir tehlike alarmı yayınladı. Yetkililer tarafından yapılan açıklamada, durumun hızla kontrol altına alındığı ve herhangi bir olumsuzluğun kalmadığı belirtildi. Alarmın detayları ve ne sebeple verildiğine dair resmi makamlardan başka bir açıklama yapılmadı. Bölgede hayatın normale döndüğü ve güvenlik önlemlerinin rutin işleyişine devam ettiği bildirildi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/8636590/pexels-photo-8636590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:24:04.264Z",
+        "location": {
+            "lat": 18.2164,
+            "lng": 42.5053,
+            "name": "Asir, Suudi Arabistan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/authorities-issue-brief-danger-alert-in-sw-saudi-arabia/4156704",
+        "trendScore": 60,
+        "isBreaking": false
+    },
+    {
+        "id": "17970746609347cmj3",
+        "title": "Hürmüz Boğazı'nda Deniz Mayınına çarpan süpertanker alev aldı",
+        "summary": "İran Devrim Muhafızları Ordusu Donanması, iki milyon varil ham petrol taşıyan bir süpertanker gemisinin Hürmüz Boğazı'nda bir deniz mayınına çarparak ağır hasar gördüğünü ve yangın çıktığını açıkladı. Olay, stratejik su yolundaki güvenlik endişelerini ve bölgedeki gerilimi tırmandırdı. Yetkililer olayla ilgili incelemelerini sürdürürken, tanker güvenli bir bölgeye çekilme çalışmaları başlatıldı. Bölgedeki enerji sevkiyatı güvenliği konusunda uluslararası çevrelerde alarm zilleri çaldı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/34127257/pexels-photo-34127257.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:24:20.934Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı, İran"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+        "trendScore": 90,
+        "isBreaking": true
+    },
+    {
+        "id": "17970746775078y33m",
+        "title": "İsrail ordusundan Lübnan'ın güneyine yeni hava saldırıları ve yıkım operasyonları",
+        "summary": "İsrail savaş uçakları, Lübnan'ın güneyindeki Mansouri kasabasına yönelik yeni hava saldırıları düzenledi. Lübnan devlet medyası, saldırıların yeni hükümetin göreve başlamasından bir gün sonra gerçekleştiğini bildirdi. Bölgede artan askeri hareketlilik ve yıkım operasyonları, sınır hattındaki gerilimin devam ettiğini gösteriyor. İsrail ordusunun Lübnan topraklarındaki bu hamleleri, iki ülke arasındaki güvenlik krizini derinleştirmektedir.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/19237302/pexels-photo-19237302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:24:37.507Z",
+        "location": {
+            "lat": 33.2083,
+            "lng": 35.2158,
+            "name": "Mansouri, Lebanon"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1797074694010017a3",
+        "title": "İsrail ordusu işgal altındaki Batı Şeria'da en az 47 Filistinliyi gözaltına aldı",
+        "summary": "İsrail güçleri işgal altındaki Batı Şeria'da düzenledikleri baskınlarda aralarında bir kadın, genç bir kız ve eski tutukluların da bulunduğu en az 47 Filistinliyi gözaltına aldı. Filistinli kaynaklar, baskınlar sırasında onlarca kişinin de saha soruşturmasına tabi tutulduğunu belirtti. Bölgede gözaltı operasyonlarının ve baskınların son dönemde artış gösterdiği bildiriliyor. Güvenlik güçlerinin operasyonları sırasında bazı bölgelerde gerginlikler yaşandı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/10476395/pexels-photo-10476395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:24:54.010Z",
+        "location": {
+            "lat": 31.9522,
+            "lng": 35.2332,
+            "name": "West Bank, Palestine"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-army-arrests-at-least-47-palestinians-in-occupied-west-bank-raids/4156615",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1797074710570m94e1",
+        "title": "Türkiye'den İsrail'in Güney Suriye'deki İhlallerine Kınama",
+        "summary": "Ankara, İsrail'in işgal altındaki Suriye topraklarından çekilmesi gerektiğini vurgulayarak bu durumun kabul edilemez olduğunu belirtti. Türkiye, Suriye'nin egemenliğine ve toprak bütünlüğüne saygı duyulması çağrısında bulundu. Ayrıca, İsrail'in 1974 Güçlerin Ayrılması Anlaşması'na uyması gerektiği ifade edildi. Bölgedeki gerginliğin artmasından duyulan endişe dile getirildi.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/344621/pexels-photo-344621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-12T11:25:10.570Z",
+        "location": {
+            "lat": 33.5138,
+            "lng": 36.2765,
+            "name": "Şam, Suriye"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/turkiye-condemns-israeli-violations-in-southern-syria/4156573",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
         "id": "1797023795083ordgw",
         "title": "Gadi Eisenkot İsrail'de Siyasi Değişim Getirebilir mi?",
         "summary": "İsrail'de yeni başbakan, siyasi olarak farklı görüşlere sahip partilerden oluşan koalisyon hükümetine liderlik ediyor. Ülke içindeki bu yeni siyasi dinamik, hem iç politika hem de bölgesel gelişmeler açısından yakından takip ediliyor. Koalisyonun geleceği ve alacağı kararlar, İsrail'in iç istikrarı üzerinde belirleyici bir rol oynaması bekleniyor. Siyasi analistler, bu tablonun ülkedeki iktidar dengelerini nasıl etkileyeceğini tartışıyor.",
@@ -685,118 +797,6 @@
         },
         "source": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
         "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1796768256088244q8",
-        "title": "İran Dışişleri Bakanı Irak'ta Temaslarda Bulunuyor",
-        "summary": "İran Dışişleri Bakanı Abbas Arakçi, ikili ilişkileri ve bölgesel gelişmeleri ele almak üzere resmi bir ziyaret kapsamında Bağdat'a gitti. Ziyaret çerçevesinde, Irak merkezi hükümet yetkililerinin yanı sıra Irak Kürdistan Bölgesel Yönetimi yetkilileriyle de görüşmeler gerçekleştirilmesi bekleniyor. Görüşmelerde, son dönemdeki bölgesel güvenlik dinamikleri ve iki ülke arasındaki iş birliği imkanları masaya yatırılacak.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/36733315/pexels-photo-36733315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T22:17:36.088Z",
-        "location": {
-            "lat": 33.3152,
-            "lng": 44.3661,
-            "name": "Bağdat, Irak"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-s-foreign-minister-arrives-in-baghdad-for-talks-on-bilateral-ties-regional-developments/4152520",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1796768272799y5zjs",
-        "title": "Gazze'deki Kutsal Aile Kilisesi rahibinden acil insani yardım çağrısı",
-        "summary": "Gazze'deki Kutsal Aile Kilisesi'nin rahibi, bölgede etkili olan şiddetli yağışların ardından insani krizin daha da derinleştiği konusunda uyardı. Yağışlar, yerinden edilmiş sivillerin sığındığı geçici barınakları ve temel malzemeleri kullanılmaz hale getirdi. Bölgede artan soğuk hava ve yetersiz altyapı, sivillerin yaşam koşullarını felç etme noktasına getirdi. Kilise yetkilileri, felaketin boyutlarının büyümemesi için uluslararası topluma acil insani yardım ve barınma desteği çağrısında bulundu.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/41196584/pexels-photo-41196584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T22:17:52.799Z",
-        "location": {
-            "lat": 31.5,
-            "lng": 34.4667,
-            "name": "Gaza, Palestine"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/gaza-priest-urges-urgent-humanitarian-aid-as-heavy-rains-worsen-suffering/4152513",
-        "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "1796768289442wyq9a",
-        "title": "Türkiye'den Katarlı LNG Tankerine Yönelik Saldırıya Kınama",
-        "summary": "Türkiye, Katarlı sıvılaştırılmış doğal gaz (LNG) tankerine düzenlenen saldırıyı şiddetle kınadığını açıkladı. Ankara'dan yapılan açıklamada, söz konusu saldırının uluslararası hukuku ve Birleşmiş Milletler Şartı'nı ihlal ettiği vurgulandı. Eylemin seyrüsefer serbestisini ve küresel enerji güvenliğini tehlikeye attığı belirtildi. Türkiye, bölgedeki istikrarın korunması ve deniz ticaretinin güvenliği için uluslararası toplumla iş birliğinin önemine dikkat çekti.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/33284879/pexels-photo-33284879.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T22:18:09.442Z",
-        "location": {
-            "lat": 39.9334,
-            "lng": 32.8597,
-            "name": "Ankara, Türkiye"
-        },
-        "source": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1796768306645m9dpj",
-        "title": "Suudi Arabistan liderliğindeki koalisyon, güney yönüne hareket eden iki Husilere ait dronu imha etti",
-        "summary": "Suudi Arabistan öncülüğündeki koalisyon güçleri, ülkenin güney kesimini hedef alan Yemen'deki Husilere ait iki silahlı insansız hava aracının (SİHA) etkisiz hale getirildiğini açıkladı. Koalisyon tarafından yapılan açıklamada, önlenen saldırıların ardından herhangi bir can kaybı veya maddi hasar meydana gelip gelmediğine dair detay verilmedi. Bölgede Yemen kaynaklı bu tür hava saldırıları son dönemde artış göstermeye devam ederken, koalisyon güçleri güvenlik önlemlerini artırdığını duyurdu. Olay, bölgedeki devam eden çatışmaların sınır güvenliğine yönelik oluşturduğu tehditleri bir kez daha gözler önüne serdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/4903654/pexels-photo-4903654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T22:18:26.645Z",
-        "location": {
-            "lat": 24.7136,
-            "lng": 46.6753,
-            "name": "Riyad, Suudi Arabistan"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-2-houthi-drones-bound-for-southern-saudi-arabia/4152491",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1796768323667x0q2p",
-        "title": "Belarus ve BAE liderlerinden ikili ilişkiler ve bölgesel gelişmeler görüşmesi",
-        "summary": "Belarus Devlet Başkanı ve Birleşik Arap Emirlikleri (BAE) Devlet Başkanı, BM Su Konferansı marjında bir araya gelerek ikili ilişkileri ve yatırım projelerini ele aldı. Görüşmede, yatırım fırsatlarının yanı sıra Körfez bölgesindeki son durum ve Rusya-Ukrayna savaşı gibi kritik bölgesel ve uluslararası meseleler değerlendirildi. Liderler, iki ülke arasındaki iş birliğinin derinleştirilmesi konusunda mutabık kaldı. Görüşme, diplomatik temasların artırılması ve ortak çıkarların korunması açısından önem taşıyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7964413/pexels-photo-7964413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T22:18:43.667Z",
-        "location": {
-            "lat": 40.7128,
-            "lng": -74.006,
-            "name": "New York, ABD"
-        },
-        "source": "https://www.aa.com.tr/en/eurasia/belarusian-uae-presidents-discuss-bilateral-ties-regional-developments/4152474",
-        "trendScore": 65,
-        "isBreaking": false
-    },
-    {
-        "id": "1796726904331w9sxf",
-        "title": "Eski İsrail Askeri İstihbarat Şefi Haliva'dan Tartışmalı Açıklamalar",
-        "summary": "Eski İsrail askeri istihbarat şefi Aharon Haliva, askeri kariyeri boyunca binlerce Arap'ı öldürdüğü yönündeki açıklamalarıyla tepki çekti. 7 Ekim istihbarat zafiyetindeki rolüne yönelik eleştirilere karşı kendini savunan Haliva, 40 yıldır Arapları öldürmekle övündüğünü belirtti. Bu açıklamalar, bölgedeki hassasiyetleri artırırken kamuoyunda geniş yankı uyandırdı. Haliva'nın sözleri, İsrail'in askeri politikaları ve geçmiş operasyonları üzerine tartışmaları yeniden alevlendirdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/34693694/pexels-photo-34693694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T10:48:24.331Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/former-israeli-military-intelligence-chief-boasts-of-slaughtering-arabs-for-40-years-/4151713",
-        "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "17967269226834uar4",
-        "title": "Netanyahu ve Katz'ın İddia Edilen Savaş Planları",
-        "summary": "İsrailli bir analistin raporuna göre, Başbakan Binyamin Netanyahu ve Savunma Bakanı Israel Katz, iktidarda kalabilmek amacıyla İran ile bir savaş çıkarmaya çalışıyor. Haberde, göreve gelmesi beklenen eski Genelkurmay Başkanı Gadi Eisenkot'un da İran'a saldırı düzenlenmesini desteklediği, ancak taraflar arasındaki anlaşmazlığın sadece zamanlama konusunda olduğu belirtiliyor. Bu durum, bölgedeki gerilimlerin iç siyasi hesaplaşmalarla olan bağını bir kez daha gözler önüne seriyor. Gelişmeler, İsrail'in İran stratejisine dair iç politikadaki tartışmaları derinleştiriyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/37624503/pexels-photo-37624503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-08T10:48:42.683Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/netanyahu-katz-seeking-iran-war-to-remain-in-office-report/4151678",
-        "trendScore": 88,
         "isBreaking": false
     }
 ]
