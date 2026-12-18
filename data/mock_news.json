@@ -1,5 +1,37 @@
 [
     {
+        "id": "1797591530257fhv9l",
+        "title": "ABD'nin Hürmüz Boğazı'ndaki Askeri Varlığı ve İran Gerilimi Tartışılıyor",
+        "summary": "İran'ın abluka girişimlerine karşı koyması ve bölgede artan tanker saldırıları, ABD'nin Hürmüz Boğazı'ndaki stratejisinin sürdürülebilirliğini sorgulatıyor. Uzatılan görev süreleri nedeniyle denizde tutulan bir ABD uçak gemisi, Washington'ın bölgedeki askeri kapasitesinin uzun vadeli dayanıklılığına dair endişeleri artırıyor. Artan gerilim, stratejik su yolundaki deniz ticareti güvenliği ve uluslararası enerji sevkiyatı açısından risk oluşturmaya devam ediyor. Uzmanlar, iki ülke arasındaki güç mücadelesinin bölgedeki askeri dengeleri nasıl etkileyeceğini yakından izliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/17710708/pexels-photo-17710708.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-18T10:58:50.257Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı, Basra Körfezi"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1797591609733htm74",
+        "title": "Kahire'de Gazze'nin Yeni Polis Gücü İçin Anlaşma İmzalandı",
+        "summary": "Barış Kurulu ve Mısır yönetimi, Hamas'tan yönetimin devrini öngören plan kapsamında, Gazze'de görev yapacak yeni sivil polis gücünün Mısır'da eğitilmesini kapsayan bir anlaşmaya imza attı. Oluşturulacak yeni sivil gücün, bölgedeki geçiş sürecinde yönetime yardımcı olması hedefleniyor. Anlaşma, bölgedeki güvenlik mimarisini yeniden yapılandırma çabalarının bir parçası olarak değerlendiriliyor. Taraflar, eğitimin detayları ve sürecin uygulanmasına ilişkin takvimi ilerleyen günlerde netleştirecek.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/9862225/pexels-photo-9862225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-18T11:00:09.733Z",
+        "location": {
+            "lat": 30.0444,
+            "lng": 31.2357,
+            "name": "Kahire, Mısır"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
         "id": "1797551294223skpzt",
         "title": "Tunus'ta Kays Said Karşıtı Gösteriler Düzenlendi",
         "summary": "Tunus'un başkentinde, Arap Baharı'nın 16. yıl dönümünde Cumhurbaşkanı Kays Said'in politikalarını protesto etmek amacıyla yüzlerce kişi sokaklara döküldü. Göstericiler, kötüleşen yaşam koşullarını ve temel özgürlüklerin kısıtlanmasını protesto etti. Güvenlik güçleri göstericilere müdahale ederken, olaylar sırasında gerginlik yaşandı. Ülkedeki ekonomik kriz ve siyasi baskılar halkın tepkisini çekmeye devam ediyor.",
@@ -766,37 +798,5 @@
         "source": "https://www.aa.com.tr/en/middle-east/israeli-strikes-gunfire-kill-1-palestinian-injure-2-others-in-gaza/4161289",
         "trendScore": 88,
         "isBreaking": true
-    },
-    {
-        "id": "1797428592640ve68w",
-        "title": "Gazze'de Diyaliz Hastaları İçin Kritik Uyarı",
-        "summary": "Gazze Sağlık Bakanlığı, diyaliz makinelerinde kullanılan sitrik asit solüsyonu stoklarının tükenmek üzere olduğu konusunda uyarıda bulundu. Mevcut stokların sadece 14 günlük kaldığı belirtilirken, bu durumun yaklaşık 700 böbrek hastasının hayatını doğrudan tehlikeye attığı ifade edildi. Bakanlık, bölgedeki sağlık sisteminin yaşadığı ağır krizin derinleştiğine dikkat çekerek acil tıbbi yardım çağrısında bulundu.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/6010783/pexels-photo-6010783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-16T13:43:12.640Z",
-        "location": {
-            "lat": 31.5288,
-            "lng": 34.4384,
-            "name": "Gaza, Palestine"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/gaza-health-ministry-warns-nearly-700-patients-at-risk-as-dialysis-supplies-run-low/4161285",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1797428609499mtbqe",
-        "title": "Uluslararası Af Örgütü'nden AB'ye İsrail Uyarısı",
-        "summary": "Uluslararası Af Örgütü, Avrupa Birliği'nin İsrail ile ilişkileri yeniden tesis etme çabalarını 'tehlikeli bir yanılgı' olarak nitelendirdi. Örgüt yetkilileri, yeni bir liderliğin Filistin halkının yaşadığı acıların son bulduğu anlamına gelmediğini vurguladı. Daha yumuşak bir diplomatik tonun, sahadaki hak ihlalleri politikasında bir değişiklik yaratmadığına dikkat çekildi. Bu açıklama, AB ile İsrail arasındaki diplomatik temasların yoğunlaştığı bir dönemde geldi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7790203/pexels-photo-7790203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-16T13:43:29.499Z",
-        "location": {
-            "lat": 50.8503,
-            "lng": 4.3517,
-            "name": "Brüksel, Belçika"
-        },
-        "source": "https://www.aa.com.tr/en/europe/amnesty-calls-eu-efforts-to-reset-ties-with-israel-dangerous-fallacy-/4161283",
-        "trendScore": 75,
-        "isBreaking": false
     }
 ]
