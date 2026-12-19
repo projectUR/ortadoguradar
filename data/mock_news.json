@@ -1,5 +1,53 @@
 [
     {
+        "id": "1797722405624rjfx7",
+        "title": "BAE Devlet Başkanı ve İsrail Başbakanı İkili İlişkileri Görüştü",
+        "summary": "Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid, göreve başlaması dolayısıyla İsrail Başbakanı Gadi Eisenkot'u telefonla arayarak tebrik etti. Görüşmede, iki ülke arasındaki ikili ilişkilerin güçlendirilmesi ve iş birliği imkanlarının artırılması konuları ele alındı. Liderler, bölgesel meselelerde diyalogun sürdürülmesinin önemine vurgu yaptı. Gerçekleşen bu temas, iki ülke arasındaki diplomatik ve siyasi bağların devamlılığı açısından önem taşıyor.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/16459372/pexels-photo-16459372.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-19T23:20:05.624Z",
+        "location": {
+            "lat": 24.4539,
+            "lng": 54.3773,
+            "name": "Abu Dabi, Birleşik Arap Emirlikleri"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/uae-president-israeli-premier-discuss-strengthening-bilateral-ties/4164835",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1797722422331h672o",
+        "title": "İsrail'den İran Politikasında Değişiklik Sinyali",
+        "summary": "İsrail'in, İran rejimini devirme hedefinden vazgeçerek önceliğini yüksek oranda zenginleştirilmiş uranyum tehdidine verebileceği bildirildi. Konunun, İsrail Başbakanı ile ABD Başkanı Donald Trump'ın Florida'da gerçekleştireceği ikili görüşmenin en önemli gündem maddesi olması bekleniyor. İsrail basınındaki haberlere göre, iki lider İran'ın nükleer programına karşı atılacak adımları değerlendirecek. Bu stratejik değişim, bölgedeki güvenlik dengeleri açısından kritik bir dönüm noktası olarak değerlendiriliyor.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/7433847/pexels-photo-7433847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-19T23:20:22.331Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-to-reconsider-toppling-iranian-regime-prioritize-highly-enriched-uranium-eisenkot-adviser/4164822",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "17977224395000o4y5",
+        "title": "Suudi Arabistan liderliğindeki koalisyon Riyad'ı hedef alan füze ve dronu imha etti",
+        "summary": "Suudi Arabistan öncülüğündeki koalisyon güçleri, Yemen'deki Husiler tarafından Riyad bölgesine doğru fırlatılan bir seyir füzesini ve insansız hava aracını havada imha ettiğini açıkladı. Koalisyon sözcülüğü olayda herhangi bir can kaybı veya maddi hasar olup olmadığına dair ayrıntı paylaşmadı. Bu saldırı, Yemen'deki çatışmaların Suudi Arabistan topraklarındaki sivil ve stratejik hedefleri tehdit etmeye devam ettiğini gösteriyor. Bölgede artan gerilim, uluslararası toplumun ateşkes ve siyasi çözüm çabalarını sürdürmesine rağmen devam etmektedir.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/16660293/pexels-photo-16660293.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-19T23:20:39.500Z",
+        "location": {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "name": "Riyad, Suudi Arabistan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
         "id": "17977107448686ix1f",
         "title": "Kudüs Latin Patriği Gazze Şehri'ni Ziyaret Etti",
         "summary": "Kudüs Latin Patriği Kardinal Pierbattista Pizzaballa, Gazze Şehri'ndeki El-Ezher Üniversitesi'ni ziyaret etti. Bu ziyaret, bölgedeki çatışmaların gölgesinde gerçekleşen nadir ve önemli dini temaslardan biri olarak kayda geçti. Ziyaret sırasında bölgedeki insani durum ve yerel halkın yaşadığı zorluklar ele alındı. Patrik, bölge halkına dayanışma mesajları vererek barış ve huzur temennisinde bulundu.",
@@ -749,54 +797,6 @@
         },
         "source": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
         "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1797551359677o145j",
-        "title": "ABD'li milletvekillerinden İsrail'e gözaltındaki Gazeli çocuk doktorunun serbest bırakılması çağrısı",
-        "summary": "ABD'li milletvekilleri, İsrail güçleri tarafından gözaltına alınan Gazeli çocuk doktoru Hussam Abu Safiya'nın serbest bırakılması için bir karar tasarısı sundu. Tasarıda, doktorun gözaltı süresince işkence, tekrarlanan darp ve tıbbi tedaviden mahrum bırakılma iddialarına yer verildi. Olay, Gazze'deki sağlık çalışanlarının durumu ve gözaltı koşullarıyla ilgili uluslararası endişeleri yeniden gündeme taşıdı. İnsan hakları ihlallerine dikkat çeken milletvekilleri, konunun takipçisi olacaklarını vurguladı.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/5234501/pexels-photo-5234501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-17T23:49:19.677Z",
-        "location": {
-            "lat": 31.5,
-            "lng": 34.4667,
-            "name": "Gazze, Filistin"
-        },
-        "source": "https://www.aa.com.tr/en/americas/us-lawmakers-introduce-resolution-urging-israel-to-release-detained-gaza-pediatrician/4163293",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1797551375947irz2d",
-        "title": "İsrailli liderler dış ilişkiler ve bölgesel konuları görüştü",
-        "summary": "İsrail Başbakanı ve siyasi figürler, yabancı liderlerle gerçekleştirdikleri telefon görüşmelerinde ikili ve bölgesel meseleleri ele aldı. Görüşmelerde, siyasi ve stratejik iş birliğinin güçlendirilmesinin yanı sıra diyalog ve koordinasyonun sürdürülmesinin hayati önem taşıdığı vurgulandı. Bu temaslar, İsrail'in dış politikadaki müttefikleriyle olan bağlarını pekiştirmeyi ve bölgesel güvenlik dinamiklerini yönetmeyi amaçlıyor. Liderler, mevcut krizler ve ortak çıkarlar doğrultusunda diplomatik kanalların açık tutulması hususunda mutabık kaldı.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/26560423/pexels-photo-26560423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-17T23:49:35.947Z",
-        "location": {
-            "lat": 31.7683,
-            "lng": 35.2137,
-            "name": "Kudüs, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-discusses-bilateral-regional-issues-in-calls-with-foreign-leaders/4163292",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1797551392312co9kz",
-        "title": "Suudi Arabistan'ın Güneybatısında Kısa Süreli Tehlike Alarmları Verildi",
-        "summary": "Suudi Arabistan Sivil Savunma Kurumu, ülkenin güneybatı kesiminde kısa süreli bir tehlike alarmı yayınlandığını duyurdu. Yetkililer, potansiyel tehdidin niteliğine ilişkin herhangi bir ayrıntı paylaşmadı. Yapılan son açıklamada ise tehlike durumunun tamamen ortadan kalktığı ve herhangi bir olumsuzluk yaşanmadığı belirtildi. Olayın ardından bölgede hayatın normale döndüğü bildirildi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/10665320/pexels-photo-10665320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-17T23:49:52.312Z",
-        "location": {
-            "lat": 19.825,
-            "lng": 42.138,
-            "name": "Asir, Suudi Arabistan"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/danger-alert-briefly-issued-in-southwestern-saudi-arabia/4163282",
-        "trendScore": 65,
         "isBreaking": false
     }
 ]
