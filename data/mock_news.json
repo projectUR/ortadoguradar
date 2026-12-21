@@ -1,5 +1,133 @@
 [
     {
+        "id": "1797818025133a4fb1",
+        "title": "Hizbullah Lideri Kasım'dan İsrail'e Yönelik Kayıp Açıklaması",
+        "summary": "Hizbullah Genel Sekreteri Naim Kasım, İsrail'in saldırıları sonucunda iki yıldan kısa bir süre içinde 10 bin kişinin hayatını kaybettiğini ve en az 30 bin kişinin yaralandığını açıkladı. Kasım, bu kayıpların bölgedeki çatışmaların şiddetini ve insani boyutunu gözler önüne serdiğini vurguladı. Açıklamada, yaşanan yıkımın ve kayıpların bilançosuna dikkat çekilirken, taraflar arasındaki gerilimin tırmanmaya devam ettiği belirtildi. Hizbullah lideri, grubun duruşunu ve bölgedeki askeri-siyasi duruma ilişkin değerlendirmelerini kamuoyuyla paylaştı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/6383193/pexels-photo-6383193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:53:45.133Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1797818041516htpiy",
+        "title": "Libya'da devlet web sitelerine siber saldırı",
+        "summary": "Libya'nın resmi devlet web sitelerini hedef alan bir siber saldırı, kamu hizmetlerinde aksamalara neden oldu. Teknik ekipler saldırının kaynağını ve etkilerini belirlemek için kapsamlı bir inceleme başlattı. Yetkililer, saldırının arkasındaki sorumluları ve olası motivasyonları henüz netleştiremedi. Ülke genelinde dijital altyapının güvenliğine yönelik endişeler artarken, hizmetlerin normale döndürülmesi için çalışmalar sürüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:54:01.516Z",
+        "location": {
+            "lat": 32.8872,
+            "lng": 13.1913,
+            "name": "Trablus, Libya"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1797818075046vsvyv",
+        "title": "İran'dan ABD Yaptırımlarına Karşı Direniş Mesajı",
+        "summary": "İran Dışişleri Bakanı Abbas Araghchi, ülkesinin ABD yaptırımlarına boyun eğmeyeceğini vurguladı. Bu açıklamalar, Hürmüz Boğazı'nda iki petrol tankerinin daha mayına çarpması ve yangın çıkması olaylarıyla aynı döneme denk geldi. Bölgedeki bu gelişmeler, Basra Körfezi'ndeki güvenlik endişelerini ve Washington ile Tahran arasındaki gerilimi artırdı. Uluslararası toplum olayları endişeyle takip ederken, deniz ticaret güvenliği tehlikeye girdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/3840446/pexels-photo-3840446.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:54:35.046Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı, İran"
+        },
+        "source": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1797818096254ubg4f",
+        "title": "Hürmüz Boğazı'nda bir tanker kimliği belirsiz cisimle vuruldu",
+        "summary": "İngiltere denizcilik ajansı, Hürmüz Boğazı'ndan geçmekte olan bir tanker gemisinin kimliği belirsiz bir cisimle vurulduğunu duyurdu. Saldırı sonucunda gemide çıkan yangın kısa sürede söndürülürken, olayda herhangi bir can kaybı veya yaralanma yaşanmadığı bildirildi. Yetkililer, olayda deniz çevresine yönelik olumsuz bir etkinin de rapor edilmediğini açıkladı. Bölgede deniz güvenliği önlemleri artırılırken, olayla ilgili inceleme başlatıldı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/33284879/pexels-photo-33284879.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:54:56.254Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4165471",
+        "trendScore": 80,
+        "isBreaking": true
+    },
+    {
+        "id": "17978181127889zrha",
+        "title": "Suriye Anayasa Mahkemesi, Esad dönemi terörle mücadele yasasını askıya aldı",
+        "summary": "Suriye Anayasa Mahkemesi, devrilen rejimin 2012 yılında yürürlüğe koyduğu tartışmalı terörle mücadele yasasını askıya alma kararı aldı. Söz konusu yasa, geçmişte halk ayaklanmalarını bastırmak, muhalif figürleri hedef almak ve bu kişilerin mal varlıklarına el koymak amacıyla yoğun bir şekilde kullanılıyordu. Alınan bu karar, ülkedeki yeni dönemde hukuk reformları ve geçmişin izlerinin silinmesi yönünde atılan önemli bir adım olarak değerlendiriliyor. Uzmanlar, yasanın askıya alınmasının mülkleri gasp edilen muhaliflerin haklarının iadesi için bir zemin hazırlayabileceğini belirtiyor.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/9152586/pexels-photo-9152586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:55:12.788Z",
+        "location": {
+            "lat": 33.5138,
+            "lng": 36.2765,
+            "name": "Şam, Suriye"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/syria-s-constitutional-court-suspends-assad-era-counterterrorism-law/4165463",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1797818129162h1kdv",
+        "title": "İsrail Dışişleri Bakanı'ndan Fransa ile İlişkileri Güçlendirme Çağrısı",
+        "summary": "İsrail Dışişleri Bakanı Yair Lapid, Filistin devletinin statüsü konusundaki görüş ayrılıklarına rağmen Fransa ile daha güçlü bağlar kurulması çağrısında bulundu. Fransız mevkidaşı ile gerçekleştirdiği görüşmede Lapid, Gazze'ye insani yardımın artırılması ve Lübnan ile bir anlaşmaya varılması konularında mutabık kaldıklarını belirtti. İki ülke arasındaki diplomatik temasların sürdürülmesi ve bölgesel meselelerde iş birliğinin artırılması hedefleniyor. Açıklama, Orta Doğu'daki devam eden krizler ve diplomatik arayışlar çerçevesinde önem taşıyor.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/8828344/pexels-photo-8828344.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:55:29.162Z",
+        "location": {
+            "lat": 48.8566,
+            "lng": 2.3522,
+            "name": "Paris, Fransa"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-s-foreign-minister-calls-for-stronger-ties-with-france-despite-differences-over-palestinian-statehood/4165462",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1797818145560xc2bh",
+        "title": "Suudi Arabistan'ın Başkenti Riyad'da Acil Durum Alarmları Verildi",
+        "summary": "Suudi Arabistan makamları, başkent Riyad ve çevresindeki bölge için geçici bir acil durum uyarısı yayınladı. Sivil Savunma birimleri, ülkeye yönelik yenilenen Husilerin saldırıları sonrasında tehlikenin geçtiğini duyurdu. Bölgede artan güvenlik endişeleri, Yemen'deki devam eden çatışmaların krallığın iç güvenliğine yönelik oluşturduğu riskleri bir kez daha gözler önüne serdi. Yetkililer, halkı olası tehditlere karşı dikkatli olmaya çağırdı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/39497100/pexels-photo-39497100.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:55:45.560Z",
+        "location": {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "name": "Riyadh, Saudi Arabia"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-for-capital-riyadh-surrounding-region/4165458",
+        "trendScore": 82,
+        "isBreaking": true
+    },
+    {
+        "id": "1797818162011wfig5",
+        "title": "Hürmüz Boğazı'nda bir kuru yük gemisi füze saldırısı sonucu alev aldı",
+        "summary": "İngiltere denizcilik ajansı, stratejik öneme sahip Hürmüz Boğazı'nda seyreden bir kuru yük gemisinin isabet eden bir mühimmat nedeniyle yangın çıkardığını duyurdu. Olay, bölgedeki ticari gemilere yönelik artan saldırı dalgasının bir parçası olarak değerlendiriliyor. Saldırının sorumluluğuna ve mürettebatın durumuna ilişkin henüz ayrıntılı bir açıklama yapılmadı. Yaşanan bu gelişme, bölgedeki deniz ticareti güvenliğine yönelik endişeleri ve riskleri bir kez daha tırmandırdı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/30306350/pexels-photo-30306350.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-21T01:56:02.011Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı, Umman"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/bulk-carrier-catches-fire-after-projectile-strike-in-strait-of-hormuz-uk-maritime-agency/4165457",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
         "id": "179780661601411o7t",
         "title": "Lübnan'daki BM Barış Gücü Görevinin Sona Ermesi Ne Anlama Geliyor?",
         "summary": "Birleşmiş Milletler barış gücü birlikleri Lübnan'dan aşamalı bir çekilme süreciyle ayrılmaya hazırlanırken, Suriye'deki BM misyonunun görev süresi uzatıldı. Bu gelişme, bölgedeki güvenlik dengeleri ve uluslararası toplumun sahadaki varlığı açısından yeni tartışmaları beraberinde getirdi. Çekilme planının ülkedeki istikrar ve yerel aktörler üzerindeki olası etkileri yakından takip ediliyor. Uzmanlar, bu kararın Lübnan'ın iç güvenliği ve sınır denetimi üzerinde nasıl bir boşluk yaratabileceğini değerlendiriyor.",
@@ -668,134 +796,6 @@
             "name": "Kudüs, İsrail"
         },
         "source": "https://www.aa.com.tr/en/middle-east/right-wing-protesters-target-israeli-parliament-speaker-as-hundreds-rally-against-eisenkot-s-new-government/4164786",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1797710878243p86in",
-        "title": "Arap milletvekilinden Netanyahu'ya 'sokak terörü' suçlaması",
-        "summary": "İsrail parlamentosundaki Arap milletvekili Ahmed Tibi, ülkedeki Arapları hedef alan sokak teröründen Başbakan Binyamin Netanyahu'yu sorumlu tuttu. Tibi, 'Arablara ölüm' sloganlarının açık bir cinayet çağrısı niteliği taşıdığına dikkat çekti. Hükümetin artan ırkçı şiddet olaylarına karşı derhal harekete geçmesi gerektiğini vurguladı. Bu tür söylemlerin sokaklarda güvenliği tehdit ettiğini ve toplumsal huzursuzluğu tırmandırdığını belirtti.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/11421274/pexels-photo-11421274.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T20:07:58.243Z",
-        "location": {
-            "lat": 31.7683,
-            "lng": 35.2137,
-            "name": "Kudüs, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/arab-lawmaker-holds-netanyahu-responsible-for-street-terrorism-targeting-arabs-in-israel/4164747",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "17977108955001hmeh",
-        "title": "Hürmüz Boğazı'nda İki Petrol Tankerinde Daha Patlama Meydana Geldi",
-        "summary": "İran Devrim Muhafızları Ordusu Donanması, Hürmüz Boğazı'nın doğusunda petrol transferi sırasında iki petrol tankerinde daha patlama meydana geldiğini açıkladı. Cumartesi gününden bu yana benzer olaylara karışan toplam tanker sayısı dörde ulaştı. Bölgede deniz taşımacılığı ve enerji güvenliğine yönelik endişeler artarken, olayla ilgili incelemeler devam ediyor. Yaşanan bu gelişmeler, stratejik su yolundaki güvenlik risklerini bir kez daha ön plana çıkardı.",
-        "category": "Enerji ve Altyapı",
-        "imageUrl": "https://images.pexels.com/photos/33218944/pexels-photo-33218944.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T20:08:15.500Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran/4164737",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "17977109123051pc8b",
-        "title": "İsrail'in Gazze'deki Yıkıntıları Ticarete Konu Etmesi İtalya'da Tepki Çekti",
-        "summary": "İsrail'den artan hurda metal ithalatı, İtalya'da protestolara, yasal şikayetlere ve parlamentoda incelemelere yol açtı. Gazze'deki yıkıntıların Avrupa'ya satılıp satılmadığına dair iddialar kamuoyunda geniş yankı uyandırdı. Söz konusu ticaret, siyasi çevrelerde ve insan hakları savunucuları arasında tartışmaları beraberinde getirdi. Olayla ilgili hukuki ve siyasi süreçler, İtalyan makamları tarafından inceleme altında tutuluyor.",
-        "category": "Ekonomik",
-        "imageUrl": "https://images.pexels.com/photos/11421039/pexels-photo-11421039.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T20:08:32.305Z",
-        "location": {
-            "lat": 41.9028,
-            "lng": 12.4964,
-            "name": "Roma, İtalya"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/from-genocide-to-trade-is-israel-selling-gaza-s-rubble-to-europe/4164732",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "17976985531345v8ss",
-        "title": "İsrail'in Güney Lübnan'a Düzenlediği Saldırıda İki Kişi Yaşamını Yitirdi",
-        "summary": "İsrail'in güney Lübnan'a gerçekleştirdiği hava saldırısında iki kişi hayatını kaybetti. Bu şiddet olayı, Birleşmiş Milletler Barış Gücü'nün bölgeden ayrılmaya hazırlantığı kritik bir dönemde meydana geldi. Saldırı, İsrail'in bölgedeki işgalini sürdürdüğü ve sınır hattındaki gerginliğin tırmandığı bir süreçte gerçekleşti. Bölgedeki gelişmeler uluslararası kamuoyu tarafından yakından takip ediliyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/4192/sport-alley-ball-game.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T16:42:33.134Z",
-        "location": {
-            "lat": 33.2733,
-            "lng": 35.3854,
-            "name": "Güney Lübnan, Lübnan"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "1797698572152bl7bk",
-        "title": "İsrail güçlerinden işgal altındaki Batı Şeria'da geniş çaplı operasyon",
-        "summary": "İsrail güvenlik güçleri, işgal altındaki Batı Şeria genelinde büyük çaplı bir askeri operasyon başlattı. Düzenlenen baskınlarda çok sayıda kasaba hedef alınırken, çok sayıda Filistinli gözaltına alındı. Bölgede artan gerilim ve operasyonların kapsamı sivil yaşamı olumsuz etkiliyor. Yetkililer, operasyonların güvenlik gerekçesiyle sürdürüldüğünü belirtiyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/7640810/pexels-photo-7640810.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T16:42:52.152Z",
-        "location": {
-            "lat": 31.9522,
-            "lng": 35.2332,
-            "name": "West Bank, Palestine"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": true
-    },
-    {
-        "id": "1797698644108xxg5l",
-        "title": "Husiler Suudi Arabistan'daki Güç İstasyonlarını Hedef Aldı",
-        "summary": "Yemen'deki Husiler, Suudi Arabistan'ın güneybatısındaki Cizan bölgesinde bulunan üç güç istasyonuna saldırı düzenlediklerini açıkladı. Grup, söz konusu saldırıların tesislerde büyük hasara yol açtığını ve bölgede yaygın elektrik kesintilerine neden olduğunu iddia etti. Bu olay, bölgedeki kritik altyapı tesislerine yönelik güvenlik tehditlerini bir kez daha gözler önüne serdi. Yetkililer saldırının ardından bölgedeki hasar tespit çalışmalarını sürdürürken, olay güvenlik endişelerini artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/28975867/pexels-photo-28975867.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T16:44:04.108Z",
-        "location": {
-            "lat": 16.8894,
-            "lng": 42.5511,
-            "name": "Jazan, Saudi Arabia"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1797698663149lzgog",
-        "title": "Trump ve İsrail Başbakanı İran, Gazze ve Bölgesel Konfliktleri Ele Alacak",
-        "summary": "ABD'nin seçilmiş başkanı Donald Trump ve İsrail'in yeni başbakanının, Salı günü Mar-a-Lago'da bir araya gelmesi bekleniyor. Axios'un haberine göre, bu kritik görüşmede İran, Gazze ve bölgedeki diğer çatışmalar masaya yatırılacak. Zirvenin, Orta Doğu politikalarına yönelik ortak bir yaklaşımın temelini atması amaçlanıyor. Görüşme, iki ülke arasındaki stratejik iş birliğinin geleceği açısından önem taşıyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7643748/pexels-photo-7643748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T16:44:23.149Z",
-        "location": {
-            "lat": 26.7056,
-            "lng": -80.0364,
-            "name": "Palm Beach, Amerika Birleşik Devletleri"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/trump-israels-new-premier-to-discuss-iran-gaza-regional-conflicts-report/4164671",
-        "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "1797698679989ia10g",
-        "title": "ABD'li Temsilciden İsrail Yanlısı Lobilere Seçim Müdahalesi Suçlaması",
-        "summary": "Görevden ayrılan ABD Temsilciler Meclisi Üyesi Thomas Massie, yeniden seçilme çabasının başarısız olmasında İsrail yanlısı lobilerin 30 milyon dolar harcadığını iddia etti. Massie, bu kampanyaların kendi siyasi kariyerini hedef aldığını belirtti. Ayrıca yapay zeka sistemlerinin İsrail'e yönelik eleştirileri engellemek amacıyla kısıtlamalarla donatıldığını öne sürdü. Yaşanan bu gelişmeler, ABD siyasetinde dış politika lobilerinin ve yapay zeka sansürünün etkisine dair tartışmaları yeniden alevlendirdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/6950133/pexels-photo-6950133.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-19T16:44:39.989Z",
-        "location": {
-            "lat": 38.8951,
-            "lng": -77.0364,
-            "name": "Washington, D.C., Amerika Birleşik Devletleri"
-        },
-        "source": "https://www.aa.com.tr/en/americas/outgoing-us-lawmaker-accuses-pro-israel-lobby-of-spending-30-million-to-defeat-him/4164666",
         "trendScore": 75,
         "isBreaking": false
     }
