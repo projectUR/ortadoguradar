@@ -1,5 +1,133 @@
 [
     {
+        "id": "17981625604566yr74",
+        "title": "Libya, Trablus Uluslararası Havalimanı'nı 12 yıl sonra yeniden açtı",
+        "summary": "Libya Başbakanı Abdulhamid Dbeibah, 12 yıllık kapanmanın ardından Trablus Uluslararası Havalimanı'nın yeniden açıldığını duyurdu. 1 Nolu Terminal'in yolcu kabulüne hazır olduğu belirtilirken, ikinci bir terminal için de inşaat çalışmalarının başlayacağı ifade edildi. Bu gelişme, ülkedeki altyapı ve ulaşım ağının iyileştirilmesi yönünde önemli bir adım olarak değerlendiriliyor. Havalimanının yeniden faaliyete geçmesi, başkentin uluslararası bağlantılarını güçlendirmesi bekleniyor.",
+        "category": "Enerji ve Altyapı",
+        "imageUrl": "https://images.pexels.com/photos/38340833/pexels-photo-38340833.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:36:00.456Z",
+        "location": {
+            "lat": 32.8872,
+            "lng": 13.1913,
+            "name": "Trablus, Libya"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "17981626125144pgqi",
+        "title": "ABD, İran'ın Hürmüz Boğazı'ndaki mayın iddialarını yalanladı",
+        "summary": "İran tarafı, Hürmüz Boğazı yakınlarında iki gün içinde 14 tanker gemisinin mayına çarptığını iddia ederken, ABD bu raporların gerçeği yansıtmadığını ve İran'ın yalan söylediğini açıkladı. Bölgedeki deniz ticareti ve enerji nakil hatlarının güvenliği uluslararası kamuoyunda endişeye yol açtı. Taraflar arasındaki gerginlik, stratejik su yolundaki askeri ve siyasi riskleri artırdı. Olay, Basra Körfezi'ndeki güvenlik durumuna dair endişeleri en üst seviyeye çıkardı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/33218944/pexels-photo-33218944.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:36:52.514Z",
+        "location": {
+            "lat": 26.5667,
+            "lng": 56.25,
+            "name": "Hürmüz Boğazı, İran"
+        },
+        "source": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798162632500lztuw",
+        "title": "İran Cumhurbaşkanı, Macron ile Görüşmesinde Siber Saldırı Suçlamalarını Reddetti",
+        "summary": "Fransa Cumhurbaşkanı Emmanuel Macron, İranlı mevkidaşı ile yaptığı görüşmede Tahran yönetimine 'düşmanca eylemlere' son vermesi çağrısında bulundu. Paris yönetimi, süpermarket buzdolaplarını hedef alan siber saldırılardan İran Devrim Muhafızları Ordusu'nu sorumlu tuttu. İran Cumhurbaşkanlığı ise bu suçlamaları kesin bir dille reddetti ve iddiaların temelsiz olduğunu savundu. İki lider arasındaki telefon görüşmesinde, iki ülke arasındaki gerilimlerin yanı sıra bölgesel meseleler de ele alındı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/7394/pexels-photo.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:37:12.500Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "17981626526945078m",
+        "title": "İsrail Başbakanı'ndan Trump'ın Gazze Planına Destek",
+        "summary": "İsrailli siyasetçi Gadi Eisenkot, ABD Temsilciler Meclisi'ndeki üst düzey bir Demokrat parti yetkilisiyle gerçekleştirdiği telefon görüşmesinde, hükümetin Donald Trump'ın Gazze planına bağlılığını yeniden teyit etti. Görüşmede, Hamas'ın askeri ve yönetim kapasitelerinin tamamen ortadan kaldırılmasının İsrail'in öncelikli hedefi olmaya devam ettiği vurgulandı. Taraflar, bölgedeki kalıcı güvenlik ve istikrarın sağlanması için atılacak adımları değerlendirdi. Bu gelişme, Washington ve Tel Aviv arasında Gazze'nin geleceğine yönelik stratejik uyumun sürdüğünü gösterdi.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/7433847/pexels-photo-7433847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:37:32.694Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-reaffirms-government-s-commitment-to-trump-s-gaza-plan/4170521",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1798162670692f1xkt",
+        "title": "İsrail'de Hükümet Karşıtı Gösterilerde Çok Sayıda Gözaltı",
+        "summary": "İsrail'de sağ görüşlü protestocuların hükümet politikalarına karşı düzenlediği gösterilerde güvenlik güçleri ile protestocular arasında gerginlik yaşandı. İsrail medyasında yer alan haberlere göre, gösterilerin başlangıcından bu yana 99'u çocuk olmak üzere toplam 190 kişi polis tarafından gözaltına alındı. Ülke genelinde artan siyasi tansiyon, güvenlik önlemlerinin en üst seviyeye çıkarılmasına neden oldu. Protestolar, mevcut hükümetin izlediği stratejilere ve yönetim biçimine yönelik eleştirilerin artmasıyla hız kazandı.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/11622840/pexels-photo-11622840.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:37:50.692Z",
+        "location": {
+            "lat": 31.7683,
+            "lng": 35.2137,
+            "name": "Kudüs, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/right-wing-israeli-protesters-stage-rallies-against-eisenkot-government/4170514",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798162687523z2k9q",
+        "title": "Sudan Ordusu Müttefikleri Mavi Nil Eyaletinde Hızlı Destek Kuvvetleri'ne Ağır Kayıplar Verdirdi",
+        "summary": "Sudan ordusunun müttefiki olan ortak güçler, Mavi Nil eyaletinde Hızlı Destek Kuvvetleri (RSF) ile şiddetli çatışmalar yaşandığını bildirdi. Damazin yakınlarında gerçekleşen çatışmalarda çok sayıda askeri aracın imha edildiği ve RSF'ye ağır kayıplar verdirildiği belirtildi. Bölgedeki yerel kaynaklar çatışmaların şiddetini koruduğunu aktarırken, Hızlı Destek Kuvvetleri cephesinden henüz resmi bir açıklama yapılmadı. Sudan'da süregelen iç savaş, ülkenin farklı bölgelerinde insani durumu ve güvenlik krizini derinleştirmeye devam ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/6532735/pexels-photo-6532735.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:38:07.523Z",
+        "location": {
+            "lat": 11.775,
+            "lng": 34.346,
+            "name": "Damazin, Sudan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/sudanese-army-ally-claims-it-inflicted-heavy-losses-on-rsf-in-blue-nile-state/4170513",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798162704142crnij",
+        "title": "Suriye, Lübnan'dan 64 Mahkumun Nakil İşlemlerini Tamamladı",
+        "summary": "Suriye Adalet Bakanlığı, Lübnan makamlarıyla koordinasyon halinde yürütülen çalışmalar sonucunda 64 mahkumun Suriye'ye nakil işlemlerinin tamamlandığını açıkladı. Bakanlık, mahkumların durumlarının ve hukuki süreçlerinin yakından takip edilmeye devam edeceğini bildirdi. Bu adım, iki ülke arasındaki adli iş birliği çerçevesinde gerçekleşti. Yetkililer, benzer süreçlerin önümüzdeki dönemde de sürdürülebileceğini belirtti.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/10473515/pexels-photo-10473515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:38:24.142Z",
+        "location": {
+            "lat": 33.5138,
+            "lng": 36.2765,
+            "name": "Şam, Suriye"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/syria-completes-transfer-procedures-for-64-prisoners-from-lebanon/4170502",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798162721288uqvmw",
+        "title": "Filistinli Esirler Cemiyeti: 72 Filistinli kadın İsrail hapishanelerinde işkence ve açlıkla karşı karşıya",
+        "summary": "Filistinli Esirler Cemiyeti tarafından yapılan açıklamada, İsrail hapishanelerinde tutulan 72 Filistinli kadının ağır işkence ve açlıkla karşı karşıya kaldığı bildirildi. Açıklamada, tutuklular arasında hamile bir kadın ile iki küçük kız çocuğunun da bulunduğu belirtildi. Hak örgütleri, cezaevlerindeki kötü muamele ve ihlallerin derhal durdurulması çağrısında bulundu. Yetkililer, esirlerin yaşadığı insani krizin derinleştiğine dikkat çekti.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/6069346/pexels-photo-6069346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-25T01:38:41.288Z",
+        "location": {
+            "lat": 31.7683,
+            "lng": 35.2137,
+            "name": "Kudüs, Filistin"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/72-palestinian-women-face-torture-starvation-in-israeli-prisons-prisoners-group/4170492",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
         "id": "1798146450710mf5bq",
         "title": "Filistinliler İşgal Altında Sessiz Bir Noel Arifesi Geçirdi",
         "summary": "Filistinliler, bölgedeki devam eden işgal ve çatışmaların gölgesinde bu yıl da sönük ve sessiz bir Noel arifesi idrak etti. Kutlamalar, güvenlik endişeleri ve insani krizler nedeniyle önceki yıllara kıyasla oldukça kısıtlı tutuldu. Bölgedeki dini ve yerel topluluklar, kutlamaları iptal ederek veya sadeleştirerek dayanışma mesajları verdi. Bu durum, Orta Doğu'daki tansiyonun günlük yaşam ve dini ritüeller üzerindeki doğrudan etkisini bir kez daha gözler önüne serdi.",
@@ -669,134 +797,6 @@
         },
         "source": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
         "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798014583679y3iit",
-        "title": "Katar'ın Hürmüz Boğazı Stratejisi ve Ekonomik Çeşitlendirme Arayışı",
-        "summary": "Katar, enerji arzını çeşitlendirmek amacıyla ABD'den Sıvılaştırılmış Doğal Gaz (LNG) alımı yönünde adımlar atıyor. Uzmanlar, Hürmüz Boğazı'na olan bağımlılığın risk oluşturduğuna dikkat çekiyor. Ülkenin uzun vadeli ekonomik dayanıklılığı açısından sadece gaz sektörüne değil, farklı alanlara da yatırım yapması gerektiği vurgulanıyor. Bu hamle, Katar'ın küresel enerji piyasasındaki dalgalanmalara karşı stratejik bir önlemi olarak değerlendiriliyor.",
-        "category": "Ekonomik",
-        "imageUrl": "https://images.pexels.com/photos/24244231/pexels-photo-24244231.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:29:43.679Z",
-        "location": {
-            "lat": 25.2854,
-            "lng": 51.531,
-            "name": "Doha, Katar"
-        },
-        "source": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "179801463872433im0",
-        "title": "İsrail Ordusu Gazze'de Ateşkesi İhlal Etti: 3 Ölü",
-        "summary": "İsrail güçlerinin Gazze Şeridi'ne düzenlediği saldırılarda 3 Filistinli hayatını kaybetti, 9 kişi de yaralandı. Olay, ateşkesin ihlal edilmesiyle ve bölgede konutların yıkılması ile yerinden edilmiş kişilerin kamplarına yönelik saldırılarla eş zamanlı olarak gerçekleşti. Saldırılar, bölgedeki insani krizin daha da derinleşmesine yol açarken, sivil kayıpların artması endişeleri artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/6632532/pexels-photo-6632532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:30:38.724Z",
-        "location": {
-            "lat": 31.5218,
-            "lng": 34.4668,
-            "name": "Gaza, Palestine"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/israeli-army-kills-3-gazans-in-new-violation-of-ceasefire/4168128",
-        "trendScore": 90,
-        "isBreaking": true
-    },
-    {
-        "id": "1798014657598rlo2g",
-        "title": "Gazze'de Soğuk Hava ve Sert Kış Koşulları Nedeniyle Can Kaybı Arttı",
-        "summary": "Gazze Şeridi'nde olumsuz hava koşulları ve soğuk nedeniyle hayatını kaybedenlerin sayısı 5'i çocuk olmak üzere 21'e yükseldi. Kış Acil Durum Komitesi, bölgedeki hasarlı evlerin onarımı için acilen 100 bin seyyar ev ile 10 bin ton çimento ve inşaat malzemesinin girişini talep etti. Bölgede yaşanan insani kriz, yetersiz barınma koşulları ve sert kış şartları nedeniyle her geçen gün daha da derinleşiyor. Yetkililer, uluslararası topluma acil insani yardım çağrısında bulundu.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/36193760/pexels-photo-36193760.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:30:57.598Z",
-        "location": {
-            "lat": 31.5218,
-            "lng": 34.4054,
-            "name": "Gaza, Palestine"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/death-toll-from-cold-weather-in-gaza-rises-to-21-including-5-children/4168100",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "1798014674267ve1uj",
-        "title": "Yemen'in Taiz Kentinde Savaş ve Abluka Nedeniyle Binlerce Aile Yerinden Edildi",
-        "summary": "Yemen'in Taiz valiliğinde Ağustos ayından bu yana yaklaşık 33.000 ailenin çatışmalar ve devam eden ablukalar nedeniyle yerinden edildiği bildirildi. Yetkililer, temel hizmetlerden mahrum kalan çok sayıda ailenin biriken atıklar arasında, açık alanda yaşam mücadelesi verdiğini aktardı. Derinleşen insani kriz, bölgedeki sivillerin gıda ve barınma gibi en temel ihtiyaçlara erişimini imkansız hale getiriyor. Uzmanlar, abluka koşullarının ve yetersiz yardımların bölgedeki acıları her geçen gün artırdığı konusunda uyarıda bulunuyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/10629442/pexels-photo-10629442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:31:14.267Z",
-        "location": {
-            "lat": 13.5795,
-            "lng": 44.0211,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/-mom-i-m-hungry-war-displaces-families-in-yemen-s-taiz-as-blockade-worsens-suffering-/4168031",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1798014693719vsz42",
-        "title": "Iraqi Prime Minister Orders Investigation into Oil Tanker Attacks",
-        "summary": "Iraqi Prime Minister has ordered an official investigation into recent attacks targeting oil tankers. Baghdad plans to dispatch a high-level delegation to Iran to uncover the motives behind these assaults. Furthermore, the Iraqi government has issued a stern warning against using its national territory as an arena for settling regional scores, emphasizing the importance of sovereignty and stability.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/4061116/pexels-photo-4061116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:31:33.719Z",
-        "location": {
-            "lat": 33.3152,
-            "lng": 44.3661,
-            "name": "Baghdad, Iraq"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iraqi-prime-minister-orders-probe-into-attacks-on-oil-tankers/4167964",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798014711625gspdk",
-        "title": "Netanyahu Destekçileri İsrailli Bakanın Evinin Önünde Protesto Düzenledi",
-        "summary": "İsrail Başbakanı Binyamin Netanyahu'nun destekçileri, Ulusal Güvenlik Bakanı'nın evinin önünde bir araya gelerek gösteri düzenledi. Protestolar sırasında güvenlik güçleri, Yair Golan'ın ikametgahı yakınlarında toplanan kalabalıktan bazı göstericileri gözaltına aldı. Ülke genelinde siyasi gerilimin yüksek olduğu bir dönemde gerçekleşen olay, güvenlik önlemlerinin artırılmasına neden oldu. Göstericiler ile polis arasında kısa süreli arbede yaşandı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/36339206/pexels-photo-36339206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T08:31:51.625Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, Israel"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/netanyahu-supporters-protest-outside-israeli-national-security-minister-s-home/4167959",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1797989750877xb0h2",
-        "title": "İsrail Başbakanı Eisenkot'tan Trump'a Teşekkür",
-        "summary": "İsrail'in yeni Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump'ın ülkesine verdiği güçlü destekten duyduğu memnuniyeti dile getirdi. Eisenkot, Trump'ı 'İsrail'in en iyi arkadaşı' olarak nitelendirerek Washington yönetimi ile olan yakın iş birliğinin önemine vurgu yaptı. Yapılan açıklamada, iki müttefik ülke arasındaki stratejik ortaklığın bölgesel gelişmeler ışığında süreceği belirtildi. Bu mesaj, ABD ve İsrail arasındaki diplomatik ilişkilerin yeni dönemde de sıkı bir şekilde devam edeceğinin sinyali olarak değerlendirildi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/26560462/pexels-photo-26560462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T01:35:50.877Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, İsrail"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1797989767724gllvz",
-        "title": "Beyrut Patlaması Davasında Eski Başbakan Dahil 50'den Fazla Kişiye Cinayet Suçlaması",
-        "summary": "Lübnan'ın başkenti Beyrut'ta 4 Ağustos 2020 tarihinde meydana gelen ve 220'den fazla kişinin ölümüne, binlerce kişinin yaralanmasına yol açan dev patlamayla ilgili hukuki süreç devam ediyor. Yaşanan felaket sonrasında aralarında eski bir başbakanın da bulunduğu 50'den fazla şüpheli cinayet suçlamasıyla karşı karşıya kaldı. Başkentin büyük bir bölümünü harabeye çeviren patlama, Lübnan siyasetinde ve toplumsal kesimlerde büyük bir infial yaratmıştı. Soruşturma kapsamında adalet arayışı sürerken, suçlanan isimlerin yargılanması ülkedeki siyasi ve hukuki dengeleri sarsmayı sürdürüyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/8091790/pexels-photo-8091790.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-23T01:36:07.724Z",
-        "location": {
-            "lat": 33.8938,
-            "lng": 35.5018,
-            "name": "Beyrut, Lübnan"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-        "trendScore": 85,
         "isBreaking": false
     }
 ]
