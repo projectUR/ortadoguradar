@@ -1,5 +1,133 @@
 [
     {
+        "id": "17983653391260fxlw",
+        "title": "Yemen hükümet güçlerinden Husilere yönelik hava saldırıları",
+        "summary": "Suudi Arabistan liderliğindeki koalisyon güçlerinin desteğini alan Yemen hükümet güçleri, Taiz ve Lahij başta olmak üzere ülkenin çeşitli vilayetlerindeki Husilere ait hedeflere hava saldırıları düzenlediğini açıkladı. Operasyonun, son dönemde artan çatışmaların bir parçası olarak gerçekleştirildiği belirtildi. Yetkililer, saldırıların Husilerin askeri kapasitesini zayıflatmayı amaçladığını ifade ederken, bölgedeki gerginliğin tırmanmasından endişe ediliyor. Taraflar arasındaki çatışmalar Yemen genelinde insani durumu daha da kötüleştirmeye devam ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/5213373/pexels-photo-5213373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:55:39.126Z",
+        "location": {
+            "lat": 13.579,
+            "lng": 44.0214,
+            "name": "Taiz, Yemen"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1798365357010x7do3",
+        "title": "İsrail'in Saldırısında Hizbullah Komutanı Öldürüldü, Lübnan'daki Protestolar Askıya Alındı",
+        "summary": "İsrail'in düzenlediği saldırıda Hizbullah komutanı Bilal Ebu İsa'nın hayatını kaybettiği bildirildi. Bu suikast, grubun Lübnan hükümetine karşı ülke genelinde sürdürdüğü geniş çaplı protestoların ortasında gerçekleşti. Yaşanan gelişmenin ardından Lübnan'daki gösterilerin geçici olarak askıya alındığı açıklandı. Bölgedeki gerginliğin tırmanması, yerel ve uluslararası kamuoyunda endişeyle takip ediliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/8560709/pexels-photo-8560709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:55:57.010Z",
+        "location": {
+            "lat": 33.8886,
+            "lng": 35.4955,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798365373651ihh8g",
+        "title": "Beyrut Havalimanı Çevresinde Ulaşım Kaosu Sürüyor",
+        "summary": "Lübnan'ın başkenti Beyrut'taki havalimanı çevresinde yolların yeniden açılmasına yönelik çalışmalara rağmen kaotik durum devam etmektedir. Yol kapamalarının ardından yaşanan aksaklıklar nedeniyle seyahat edenler tozlu yol kenarlarında zorlukla ilerlemek zorunda kalmaktadır. Gönüllü vatandaşlar bölgede sıkıntı yaşayan yolculara yardım eli uzatarak destek olmaya çalışmaktadır. Yetkililer bölgedeki ulaşım akışını normalleştirmek için çabalarını sürdürmektedir.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/33944835/pexels-photo-33944835.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:56:13.651Z",
+        "location": {
+            "lat": 33.8886,
+            "lng": 35.4955,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+        "trendScore": 70,
+        "isBreaking": false
+    },
+    {
+        "id": "1798365424195qzm38",
+        "title": "Mısır ve Suudi Arabistan Dışişleri Bakanlarından Bölgesel Güvenlik ve Yemen Görüşmesi",
+        "summary": "Mısır ve Suudi Arabistan dışişleri bakanları, ABD ile İran arasındaki müzakerelerin yeniden başlatılmasına yönelik çabaları ve Yemen'deki son gelişmeleri ele aldı. Kahire yönetimi, bölgedeki gerilimlerin azaltılması için çabaların artırılması çağrısında bulundu. Görüşmede ayrıca Mısır'ın, ulusal güvenliğine yönelik tehditler karşısında Suudi Arabistan ile tam dayanışma içinde olduğu yinelendi. İki ülke, Orta Doğu'daki istikrarın korunması ve bölgesel krizlerin diyalog yoluyla çözülmesi konularında mutabık kaldı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/4386345/pexels-photo-4386345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:57:04.195Z",
+        "location": {
+            "lat": 30.0444,
+            "lng": 31.2357,
+            "name": "Kahire, Mısır"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen/4172303",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798365440630731qk",
+        "title": "Beyrut Havalimanı'nda Uçuşlar Yeniden Başladı",
+        "summary": "Lübnanlı yetkililer, Hizbullah'ın düzenlediği oturma eyleminin askıya alınmasının ardından Beyrut Uluslararası Havalimanı'nda uçuşların normale döndüğünü açıkladı. Havalimanı personeli ve uçuş ekiplerinin iş yerlerine ulaşmasını engelleyen tüm bariyerlerin ve engellerin kaldırıldığı bildirildi. Eylemin sona ermesiyle birlikte hava trafiğindeki aksaklıklar giderildi ve yolcu taşımacılığı yeniden başlamış oldu. Bölgedeki ulaşım güvenliği ve akışı yeniden sağlandı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/30220728/pexels-photo-30220728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:57:20.630Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798365462125rjobf",
+        "title": "Gazze'de Ateşkes İhlalleri Sürüyor: İsrail Ateşinde Üç Filistinli Hayatını Kaybetti",
+        "summary": "Gazze Şeridi'nde ateşkes ihlallerinin devam ettiği bildirilirken, İsrail güçlerinin açtığı ateş sonucunda üç Filistinli yaşamını yitirdi. Olay, bölgedeki kırılgan güvenlik durumunu daha da kötüleştirirken gerilimi tırmandırdı. İsrail ordusunun ayrıca Gazze'nin kuzeyindeki bazı Filistin yapılarını yıktığı aktarıldı. Yaşanan bu gelişmeler, bölgede kalıcı bir ateşkesin sağlanmasına yönelik diplomatik çabaları zorlaştırıyor. Yerel kaynaklar, saldırıların ardından bölgedeki insani krizin derinleştiğine dikkat çekti.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/5700143/pexels-photo-5700143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:57:42.125Z",
+        "location": {
+            "lat": 31.5288,
+            "lng": 34.4653,
+            "name": "Gaza, Palestine"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/-israeli-fire-kills-3-more-palestinian-in-gaza-amid-renewed-ceasefire-violations/4172283",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798365478573au7z0",
+        "title": "Yemen ordusundan Husilere ait yakıt kamyonlarına operasyon",
+        "summary": "Yemen ordusu, kuşatma altındaki Taiz kentine gitmesi gereken yakıt tedarikini askeri operasyonlar için yönlendirdiği iddiasıyla Husilere ait kamyonları hedef aldı. Askeri yetkililer, Husilerin bu hamlesi nedeniyle hastanelerin ve okulların temel ihtiyaç malzemelerinden mahrum kaldığını belirtti. Yaşanan bu durum, bölgedeki insani krizin daha da derinleşmesine yol açarken taraflar arasındaki gerilimi artırdı. Yerel kaynaklar, yakıt sevkiyatının engellenmesinin sivil halkın günlük yaşamını ve sağlık hizmetlerini olumsuz etkilediğini vurguladı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/35501714/pexels-photo-35501714.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:57:58.573Z",
+        "location": {
+            "lat": 13.5795,
+            "lng": 44.0212,
+            "name": "Taiz, Yemen"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/yemeni-army-targets-houthi-trucks-over-diversion-of-fuel-supplies-from-taiz/4172242",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "17983654975563u9y8",
+        "title": "Suudi Arabistan Açıklarında Bir Tanker Füze İsabeti Sonucu Yandı",
+        "summary": "İngiltere Deniz Ticareti Operasyonları (UKMTO) ajansının açıklamasına göre, Suudi Arabistan'ın Jubail kentinin kuzeydoğusunda cumartesi günü geç saatlerde seyir halindeki bir tanker isabet eden mühimmat nedeniyle alev aldı. Olayın ardından yapılan ilk incelemelerde tüm mürettebatın güvenli bir şekilde tahliye edildiği ve herhangi bir can kaybı yaşanmadığı bildirildi. Yetkililer, olay bölgesinde herhangi bir çevre kirliliği veya sızıntı rapor edilmediğini açıkladı. Bölgede deniz güvenliğine yönelik endişeleri artıran olayla ilgili olarak uluslararası makamlar tarafından inceleme başlatıldı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/30049589/pexels-photo-30049589.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T09:58:17.556Z",
+        "location": {
+            "lat": 27.0118,
+            "lng": 49.6583,
+            "name": "Jubail, Suudi Arabistan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
+        "trendScore": 82,
+        "isBreaking": true
+    },
+    {
         "id": "1798339530693djlur",
         "title": "Sudan'ın Doğu Cephesi Bölgesel Bir Çatışmayı Tetikleyebilir mi?",
         "summary": "Sudan'da süregelen iç savaş, sınır bölgesinde yaşanan çatışmalar nedeniyle komşu ülkeleri de içine alabilecek geniş çaplı bir bölgesel kriz riskini artırmaktadır. Özellikle Etiyopya sınırındaki hareketlilik, bölgesel aktörlerin çatışmaya müdahil olma ihtimalini gündeme getirmektedir. Uzmanlar, bu durumun Doğu Afrika ve Orta Doğu'nun güvenliğini tehdit eden yeni bir istikrarsızlık dalgası yaratabileceği konusunda uyarıda bulunmaktadır. Sınır güvenliğindeki zafiyetler ve silahlı grupların faaliyetleri, diplomatik çözüm çabalarını zorlaştırmaktadır.",
@@ -669,134 +797,6 @@
         },
         "source": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
         "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "1798234163008p29th",
-        "title": "Lübnan'da Hizbullah protestoları Beyrut Havalimanı ulaşımını engelledi",
-        "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın silahsızlandırılmasına karşı düzenlenen protestolar şiddetlenerek devam ediyor. Göstericilerin ana yolları kapatması nedeniyle şehrin uluslararası havalimanına ulaşımda büyük aksamalar yaşandı. Güvenlik güçleri ile göstericiler arasında gerilim tırmanırken, ülkedeki siyasi ve toplumsal kutuplaşma derinleşiyor. Yetkililer, ulaşımın normale dönmesi için bölgede güvenlik önlemlerini artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/11412947/pexels-photo-11412947.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:29:23.008Z",
-        "location": {
-            "lat": 33.8938,
-            "lng": 35.5018,
-            "name": "Beyrut, Lübnan"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "1798234181452mqwg9",
-        "title": "Trump: İran'a Karşı Acil Bir Askeri Plan Yok",
-        "summary": "ABD Başkanı Donald Trump, yeni İsrail Başbakanı ile gerçekleştirdiği ilk görüşmenin ardından, İran'a yönelik acil bir askeri eylem planlarının bulunmadığını açıkladı. Görüşmede yeni İsrail lideri, Trump'ı \"İsrail'in en iyi arkadaşı\" olarak nitelendirdi. İkili, bölgesel güvenlik meseleleri ve iki ülke arasındaki stratejik ilişkileri ele aldı. Toplantı, Washington ve Tel Aviv arasındaki yakın iş birliğinin devam edeceğinin sinyallerini verdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/1181738/pexels-photo-1181738.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:29:41.452Z",
-        "location": {
-            "lat": 38.8951,
-            "lng": -77.0364,
-            "name": "Washington, DC, ABD"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798234202188pfia7",
-        "title": "İran, Hürmüz Boğazı Batısında İki Tankerin Mayına Çarpıp Alev Aldığını Açıkladı",
-        "summary": "İran Devrim Muhafızları, Hürmüz Boğazı'nın batısında iki tanker gemisinin mayına çarparak yangın çıkardığını duyurdu. Açıklamada, gemilerin ABD savaş uçaklarının koruması altında kaçak petrol taşıdığı iddia edildi. Bu olayla birlikte bölgede aynı gün hedef alınan gemi sayısı dörde yükseldi. Yaşanan gelişmeler, Körfez'deki deniz güvenliği ve jeopolitik gerilimler açısından uluslararası endişeleri artırdı. Bölgedeki ticari gemilerin güvenliği konusunda taraflar arasında suçlamalar devam ediyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/36228061/pexels-photo-36228061.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:30:02.188Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-west-of-strait-of-hormuz/4171412",
-        "trendScore": 90,
-        "isBreaking": false
-    },
-    {
-        "id": "1798234223250xl44p",
-        "title": "Irak'taki Ketaib Hizbullah'tan Kuveyt'teki ABD Üssüne Saldırı İddiası",
-        "summary": "Irak'taki silahlı gruplardan Ketaib Hizbullah, perşembe günü Kuveyt'teki bir ABD üssüne yönelik düzenlenen saldırının sorumluluğunu üstlendi. Grup tarafından yapılan açıklamada, bu operasyonun Irak'ın güneyinde yaşanan ve ölümcül sonuçlar doğuran bir hava saldırısına misilleme olarak gerçekleştirildiği belirtildi. Söz konusu gelişme, bölgedeki ABD güçleri ile İran destekli milis gruplar arasındaki gerilimin yeniden tırmanabileceğine işaret ediyor. Güvenlik kaynakları olayla ilgili incelemelerini sürdürürken, bölgedeki askeri hareketlilik yakından takip ediliyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/40958883/pexels-photo-40958883.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:30:23.250Z",
-        "location": {
-            "lat": 29.3759,
-            "lng": 47.9774,
-            "name": "Kuveyt, Kuveyt"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "17982342427732jh3y",
-        "title": "Hürmüz Boğazı Açıklarında İki Tanker Mayına Çarptı",
-        "summary": "İran donanması, Hürmüz Boğazı'nın doğusunda seyir halindeki iki petrol tankerinin mayın hedefi olduğunu ve yangın çıktığını açıkladı. Olayla ilgili yapılan açıklamada, söz konusu gemilerin seyir sistemlerini kapatarak denizcilik kurallarını ihlal ettiği iddia edildi. Bölgede yaşanan bu gelişme, uluslararası deniz taşımacılığı ve enerji güvenliği konusundaki endişeleri artırdı. Yetkililer olayla ilgili incelemelerin sürdüğünü belirtti.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/12762770/pexels-photo-12762770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:30:42.773Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-east-of-strait-of-hormuz/4171379",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "1798234259817bgvpk",
-        "title": "BM Güvenlik Konseyi Sudan ve Etiyopya Arasındaki Gerilim İçin Toplanıyor",
-        "summary": "Birleşmiş Milletler Güvenlik Konseyi, Sudan ve Etiyopya arasındaki artan sınır gerilimlerini görüşmek üzere Pazartesi günü acil bir toplantı gerçekleştirecek. Sudan hükümeti, Etiyopya topraklarından düzenlendiğini iddia ettiği silahlı sızmalar ve insansız hava aracı saldırıları hakkında Konsey'e brifing talep etti. İki komşu ülke arasındaki bu gelişmeler, bölgedeki istikrar açısından endişeleri artırıyor. Toplantıda, taraflar arasındaki diplomatik krizin yatıştırılması ve olası çatışmaların önlenmesi için atılacak adımlar masaya yatırılacak.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7433850/pexels-photo-7433850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T21:30:59.817Z",
-        "location": {
-            "lat": 40.7484,
-            "lng": -73.9685,
-            "name": "New York, Birleşmiş Milletler"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/un-security-council-to-hold-emergency-meeting-monday-on-sudan-ethiopia-tensions/4171317",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215648257stwra",
-        "title": "Papa Leo'dan Gazze, Sudan ve Ukrayna'daki Acılara Karşı Noel Mesajı",
-        "summary": "Papa, geleneksel Noel bereketi konuşmasında Gazze, Sudan ve Ukrayna'da yaşanan acılara dikkat çekerek barış çağrısında bulundu. Konuşmasında ayrıca yapay zeka tehdidine değinen Papa, insanlığın ortak bir gelecek inşa etmek yerine kar ve başarı hırsına odaklanmasını eleştirdi. Bu küresel çağrı, dünyanın çatışma bölgelerindeki sivillerin yaşadığı dramlara uluslararası toplumun dikkatini çekmeyi amaçlamaktadır. Liderlerin ve toplulukların barışçıl çözümler için bir araya gelmesi gerektiği vurgulandı.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/10970258/pexels-photo-10970258.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:20:48.257Z",
-        "location": {
-            "lat": 41.9029,
-            "lng": 12.4534,
-            "name": "Vatikan"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215685545fagub",
-        "title": "İngiltere Dışişleri Bakanlığı'ndan İran'a Çiftin Tutukluluğu Tepkisi",
-        "summary": "İngiltere Dışişleri Bakanlığı, Doğu Sussex'ten gelen Lindsay ve Craig Foreman çiftinin Ocak 2025'te İran'da gözaltına alınmasının keyfi bir uygulama olduğunu açıkladı. Londra yönetimi, İran makamlarının tutuklamaya ilişkin gerekçelerinin kabul edilemez olduğunu belirtti. Olay, halihazırda gergin olan Londra-Tahran diplomatik ilişkilerini daha da çıkmaza soktu. İngiliz yetkililer, çiftin derhal serbest bırakılması ve konsolosluk erişimi sağlanması için diplomatik girişimlerin sürdüğünü bildirdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/143580/pexels-photo-143580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:21:25.545Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
-        "trendScore": 75,
         "isBreaking": false
     }
 ]
