@@ -1,5 +1,117 @@
 [
     {
+        "id": "1798339530693djlur",
+        "title": "Sudan'ın Doğu Cephesi Bölgesel Bir Çatışmayı Tetikleyebilir mi?",
+        "summary": "Sudan'da süregelen iç savaş, sınır bölgesinde yaşanan çatışmalar nedeniyle komşu ülkeleri de içine alabilecek geniş çaplı bir bölgesel kriz riskini artırmaktadır. Özellikle Etiyopya sınırındaki hareketlilik, bölgesel aktörlerin çatışmaya müdahil olma ihtimalini gündeme getirmektedir. Uzmanlar, bu durumun Doğu Afrika ve Orta Doğu'nun güvenliğini tehdit eden yeni bir istikrarsızlık dalgası yaratabileceği konusunda uyarıda bulunmaktadır. Sınır güvenliğindeki zafiyetler ve silahlı grupların faaliyetleri, diplomatik çözüm çabalarını zorlaştırmaktadır.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/27667206/pexels-photo-27667206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:45:30.693Z",
+        "location": {
+            "lat": 15.451,
+            "lng": 36.403,
+            "name": "Kassala, Sudan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1798339551973qbft1",
+        "title": "Beyrut Havalimanı'nda Uçuşlar Askıya Alınıyor",
+        "summary": "Lübnan'ın ulusal havayolu şirketi, Hizbullah destekçilerinin Beyrut Uluslararası Havalimanı'na giden yolları kapatması nedeniyle 36 uçuşunu iptal etmek zorunda kaldı. Gerçekleştirilen bu oturma eylemi, şimdiye kadar düzenlenenlerin en uzun sürelisi olarak kaydedildi. Eylemin havalimanı ve çevresindeki ulaşımda oluşturduğu aksamalar, ülke genelinde endişelere yol açtı. Yetkililer, yolcuların mağduriyet yaşamaması için alternatif önlemler almaya çalışırken, protestoların ekonomik ve sosyal etkileri derinleşiyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/38595343/pexels-photo-38595343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:45:51.973Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+        "trendScore": 82,
+        "isBreaking": true
+    },
+    {
+        "id": "1798339571682e5484",
+        "title": "İsrail'de Hükümet Karşıtı Gösterilerde Çatışma Çıktı",
+        "summary": "İsrail'in Tel Aviv kentinde Cumartesi günü toplanan binlerce kişi, hükümet politikalarına karşı protestolar düzenledi. Gösteriler sırasında zaman zaman gerginlik yaşanırken, güvenlik güçleri ile protestocular arasında çatışmalar çıktı. Ülke genelinde son dönemde artan hükümet karşıtı eylemler, siyasi krizin derinleştiğine işaret ediyor. Göstericiler erken seçim ve mevcut yönetimin istifasını talep ediyor.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/11421039/pexels-photo-11421039.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:46:11.682Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+        "trendScore": 80,
+        "isBreaking": false
+    },
+    {
+        "id": "1798339588287t8h3z",
+        "title": "İsrail'de Arap otobüs şoförüne saldırı",
+        "summary": "Batı Şeria'daki yasadışı bir İsrail yerleşiminde bir Arap otobüs şoförü, bir grup fanatik Yahudi'nin saldırısına uğrayarak yaralandı. Olay, bölgede artan gerilim ve şiddet olaylarının bir yansıması olarak kaydedildi. Güvenlik güçleri olayla ilgili inceleme başlattı. Benzer vakalar, bölgedeki toplumsal barışı ve güvenliği tehdit etmeye devam ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/34729775/pexels-photo-34729775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:46:28.287Z",
+        "location": {
+            "lat": 31.9522,
+            "lng": 35.2332,
+            "name": "Batı Şeria, Filistin"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "17983396277290sj78",
+        "title": "İran'dan Küba'ya Destek ve ABD Tehditlerine Kınama",
+        "summary": "İran Dışişleri Bakanı Abbas Arakçi, Kübalı mevkidaşıyla yaptığı görüşmede Havana'ya yönelik her türlü askeri saldırı tehdidini kınadı. Arakçi, bu tür tehditlerin uluslararası hukukun açık bir ihlali olduğunu vurguladı. Tahran yönetimi, ABD'nin Küba'ya yönelik baskılarına karşı bu ülkeyle dayanışma içinde olduklarını belirtti. Görüşmede, iki ülkenin uluslararası alanda iş birliğini artırma yolları da ele alındı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/17412354/pexels-photo-17412354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:47:07.729Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aa.com.tr/en/americas/iran-voices-solidarity-with-cuba-condemns-us-military-threats/4172132",
+        "trendScore": 65,
+        "isBreaking": false
+    },
+    {
+        "id": "1798339644789he2dm",
+        "title": "Husiler, Yemen'in Sana kentindeki başkanlık sarayını ve diğer noktaları hedef aldı",
+        "summary": "Yemen'deki Husiler, Suudi Arabistan öncülüğündeki koalisyon güçlerinin başkent Sana'da bulunan başkanlık sarayı, bir elektrik santrali ve bir giyim deposuna hava saldırısı düzenlediğini iddia etti. Gerçekleşen saldırılar sonucunda 3'ü sivil savunma personeli olmak üzere toplam 7 kişi yaralandı. Olay, bölgedeki devam eden tansiyonun ve çatışmaların insani ve fiziki altyapı üzerindeki yıkıcı etkilerini bir kez daha gözler önüne serdi. Taraflar arasındaki bu tür gerginlikler, ülkedeki istikrarsızlık ortamını derinleştirmeye devam ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/19237302/pexels-photo-19237302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:47:24.789Z",
+        "location": {
+            "lat": 15.3694,
+            "lng": 44.191,
+            "name": "Sana, Yemen"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "17983396618361vwh7",
+        "title": "Taiz Kuşatmasının Kaldırılması Yemen'in Önceliğidir",
+        "summary": "Yemen Başkanlık Konseyi Başkanı Reşad el-Alimi, ülkenin güneybatısındaki Taiz kentine uygulanan Husilerin kuşatmasının sona erdirilmesinin devletin en öncelikli meselesi olduğunu belirtti. Bu açıklamalar, sekiz Yemenli siyasi partinin Taiz kuşatmasının kaldırılması için acil eylem çağrısında bulunmasının ardından geldi. Uzun süredir devam eden kuşatma, bölgedeki insani krizin derinleşmesine ve sivillerin temel hizmetlere erişiminde büyük zorluklar yaşamasına neden oluyor. Yetkililer, krizin çözümü için uluslararası toplumun desteğini ve siyasi baskının artırılmasını talep ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/14927249/pexels-photo-14927249.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-27T02:47:41.836Z",
+        "location": {
+            "lat": 13.5795,
+            "lng": 44.0212,
+            "name": "Taiz, Yemen"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/ending-houthi-siege-of-taiz-is-yemen-s-top-priority-presidential-council-chief/4172125",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
         "id": "17983276795931r5fr",
         "title": "İsrail, Lübnan'daki Hizbullah Genelkurmay Başkanını Hedef Aldığını Açıkladı",
         "summary": "İsrail ordusu, Lübnan'da Hizbullah'ın genelkurmay başkanını hedef alan bir hava saldırısı düzenlediğini duyurdu. Yapılan açıklamada, söz konusu operasyonun örgütün askeri kapasitesini zayıflatmayı amaçladığı belirtildi. Saldırının ardından bölgedeki gerginliğin daha da tırmanmasından endişe ediliyor. Yetkililer, hedef alınan ismin durumu ve saldırının sonuçlarına ilişkin henüz ayrıntılı bilgi paylaşmadı.",
@@ -685,118 +797,6 @@
         },
         "source": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
         "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215707756cr9j1",
-        "title": "Kudüs Valiliği'nden Yaşlı Filistinli Kadına Yönelik Saldırı İçin Uluslararası Soruşturma Talebi",
-        "summary": "Kudüs Valiliği, 70 yaşındaki baygın bir Filistinli kadının yanında gülümseyerek özçekim yapan iki İsrail polisinin görüntülerinin ardından uluslararası soruşturma çağrısında bulundu. İsrail polisi, söz konusu fotoğrafın gerçekliğini doğrularken olay kamuoyunda büyük tepki topladı. Filistin makamları, yaşlı kadına yönelik bu davranışı insan hakları ihlali olarak nitelendirdi ve sorumluların cezalandırılmasını talep etti. Olay, bölgedeki gerginliği daha da tırmandıran unsurlar arasında yer aldı.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/8635700/pexels-photo-8635700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:21:47.756Z",
-        "location": {
-            "lat": 31.7683,
-            "lng": 35.2137,
-            "name": "Kudüs"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/jerusalem-governorate-seeks-international-probe-into-assault-on-elderly-palestinian-woman/4171222",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215725188ix9hx",
-        "title": "Sudan'ın Mavi Nil Eyaletinde Yüz Binlerce Kişi Yerinden Edildi",
-        "summary": "Birleşmiş Milletler göç ajansı, Sudan'ın Mavi Nil eyaletinde çatışmaların şiddetlenmesi nedeniyle 2026 yılı başından bu yana 378 binden fazla kişinin yerinden edildiğini açıkladı. Özellikle 15 Ekim ile 12 Aralık tarihleri arasında yaklaşık 259 bin kişinin güvenli bölgelere göç etmek zorunda kaldığı bildirildi. Ülke genelinde devam eden çatışmalar, sivillerin yaşamını olumsuz etkilemeye ve insani krizi derinleştirmeye devam ediyor. Uluslararası kuruluşlar, bölgedeki insani durumun ciddiyetine dikkat çekerek acil yardım çağrısında bulundu.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/10629442/pexels-photo-10629442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:22:05.188Z",
-        "location": {
-            "lat": 11.75,
-            "lng": 34.35,
-            "name": "Blue Nile, Sudan"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/over-378-000-displaced-in-sudan-s-blue-nile-state-since-start-of-2026/4171221",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215745547uzceh",
-        "title": "İsrail Güçleri Suriye'nin Güneyinde Üç Kişiyi Kaçırdı",
-        "summary": "Suriye devlet medyasının aktardığı bilgilere göre, İsrail güçleri ülkenin güneyindeki Kuneytra vilayetinde bulunan bir köye baskın düzenledi. İşgal altındaki Golan Tepeleri yakınlarında gerçekleştirilen operasyonda üç sivilin kaçırıldığı bildirildi. Bölgede son dönemde yaşanan bu tür sınır ihlalleri ve askeri hareketlilik tansiyonu artırmaya devam ediyor. Yerel kaynaklar ve resmi makamlar olayla ilgili incelemelerini sürdürüyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/10853852/pexels-photo-10853852.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:22:25.547Z",
-        "location": {
-            "lat": 33.1235,
-            "lng": 35.8263,
-            "name": "Kuneytra, Suriye"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/israeli-forces-abduct-3-people-in-southern-syria-state-media-report/4171218",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798215764221hi5gl",
-        "title": "İran'dan ABD'ye Yapay Zeka Tesisleri Tehdidi",
-        "summary": "İran Devrim Muhafızları sözcüsü, ülkeye yönelik olası bir kara harekatı durumunda ABD'nin bölgedeki yapay zeka tesislerinin hedef alınacağı tehdidinde bulundu. Yapılan açıklamada, olası bir saldırıya karşı ABD'nin çok sert bir direnişle karşılaşacağı vurgulandı. Tahran yönetimi, bölgesel gerilimin tırmanması halinde Amerikan varlıklarının güvenli olmayacağını belirtti. Bu uyarı, iki ülke arasındaki askeri ve stratejik rekabetin teknolojik altyapılara kadar sıçrayabileceğini gösteriyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/41825210/pexels-photo-41825210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:22:44.221Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-threatens-to-target-us-ai-facilities-in-region-if-attacked-again/4171199",
-        "trendScore": 90,
-        "isBreaking": true
-    },
-    {
-        "id": "1798215783035pd8rz",
-        "title": "Suriye'de Eski Esad Rejimi Subayı Talal Tlass ve Oğlu Gözaltına Alındı",
-        "summary": "Suriye İçişleri Bakanlığı, devrilen Esad rejimi döneminde görev yapmış olan eski subay Talal Tlass ve oğlunun gözaltına alındığını açıkladı. Her iki ismin de eski rejim bünyesinde subay olarak hizmet verdiği belirtildi. Operasyon, ülkede yeni yönetimin eski rejimin uzantılarına yönelik yürüttüğü güvenlik önlemleri kapsamında gerçekleştirildi. Gözaltıların ardından soruşturmanın derinleştirileceği ve sürecin detaylarının kamuoyuyla paylaşılacağı ifade edildi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/7785092/pexels-photo-7785092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T16:23:03.035Z",
-        "location": {
-            "lat": 33.5138,
-            "lng": 36.2765,
-            "name": "Şam, Suriye"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/syria-arrests-former-assad-regime-officer-talal-tlass-his-son/4171191",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798188290083rar6w",
-        "title": "Japonya, ABD Askerleri İçin Beş Yıllık Harcamasını 10.25 Milyar Dolara Çıkardı",
-        "summary": "Japonya, artan bölgesel gerilimler ve güvenlik endişeleri nedeniyle ABD askerlerinin ülkedeki varlığına yönelik ev sahibi ülke destek ödemelerini yüzde 51 oranında artırarak rekor seviyeye taşıdı. Tokyo hükümeti, önümüzdeki beş yıl boyunca ABD güçlerinin konaklama ve lojistik masrafları için toplam 10.25 milyar dolar taahhütte bulundu. Bu hamle, Hint-Pasifik bölgesindeki güvenlik ortaklıklarını güçlendirmeyi ve caydırıcılığı artırmayı amaçlıyor. Uzmanlar, bu artışın Çin ve Kuzey Kore'den kaynaklanan potansiyel tehditlere karşı bir hazırlık niteliği taşıdığını belirtiyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/12357501/pexels-photo-12357501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T08:44:50.083Z",
-        "location": {
-            "lat": 35.6762,
-            "lng": 139.6503,
-            "name": "Tokyo, Japonya"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-        "trendScore": 65,
-        "isBreaking": false
-    },
-    {
-        "id": "17981883458334iqmr",
-        "title": "İran, Hürmüz Boğazı yakınlarında deniz mayınlarına çarpan iki petrol tankerinin patladığını açıkladı",
-        "summary": "İran Devrim Muhafızları, Hürmüz Boğazı yakınlarında deniz mayınlarına çarparak infilak eden iki petrol tankerinin gemiden gemiye transfer yoluyla petrol kaçakçılığına karıştığını iddia etti. Olay, bölgedeki deniz güvenliği ve petrol taşımacılığı konusundaki endişeleri artırırken, uluslararası sularda yaşanan bu tür gelişmeler stratejik suyollarındaki gerilimi tırmandırmaktadır. Yetkililer olayla ilgili incelemelerini sürdürürken, bölgeden geçen diğer gemiler için güvenlik önlemleri gözden geçirilmektedir.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/4062506/pexels-photo-4062506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-25T08:45:45.833Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz/4170754",
-        "trendScore": 88,
         "isBreaking": false
     }
 ]
