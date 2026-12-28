@@ -1,5 +1,85 @@
 [
     {
+        "id": "17984876482590e6li",
+        "title": "Beyrut Havalimanı'ndaki Uçuşlar Yeniden Başlıyor",
+        "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah ile hükümet arasında son yılların en şiddetli gerginliğine yol açan sokak protestolarının ardından durdurulan uçuşların yeniden başlaması kararlaştırıldı. Gösteriler sırasında yolların kapanması nedeniyle yolcular, valizleriyle birlikte havalimanına yürümek zorunda kalmıştı. Yaşanan olaylar, ülkedeki siyasi ve ekonomik istikrarsızlığın ulaşım altyapısı üzerindeki olumsuz etkilerini bir kez daha gözler önüne serdi. Yetkililer, güvenlik önlemlerinin artırılmasıyla birlikte hava trafik akışının normale döndüğünü bildirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/39805982/pexels-photo-39805982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T19:54:08.259Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798487672379om4hf",
+        "title": "Türk ve Suudi dışişleri bakanlarından telefon diplomasisi",
+        "summary": "Dışişleri Bakanı Hakan Fidan ile Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan telefon görüşmesi gerçekleştirdi. Diplomatik kaynaklardan edinilen bilgiye göre, görüşmede ikili ilişkilerin yanı sıra bölgedeki son gelişmeler ele alındı. İki bakan, bölgesel meseleler üzerinde görüş alışverişinde bulundu. Görüşme, Türkiye ve Suudi Arabistan'ın Orta Doğu'daki istikrar ve güvenlik konularındaki diyalogunu sürdürdüğünü gösterdi.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/7433850/pexels-photo-7433850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T19:54:32.379Z",
+        "location": {
+            "lat": 39.9334,
+            "lng": 32.8597,
+            "name": "Ankara, Türkiye"
+        },
+        "source": "https://www.aa.com.tr/en/turkiye/turkish-saudi-foreign-ministers-discuss-regional-developments-over-phone/4173993",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798487693090fj6i9",
+        "title": "Iraqi Premier's Security Adviser Urges Restraint Amid Tensions",
+        "summary": "Irak Ulusal Güvenlik Danışmanı Kasım el-Araci, Kataib Hizbullah ile artan gerilimler üzerine taraflara itidal çağrısında bulundu. Bağdat yönetiminin tüm silahları devlet kontrolü altına alma çabalarını vurgulayan el-Araci, devletin otoritesinden ödün verilmeyeceğini belirtti. Bu açıklama, merkezi hükümet ile ülkedeki silahlı gruplar arasındaki dengeyi koruma ve güvenlik risklerini azaltma çabasının bir parçası olarak değerlendiriliyor. Yetkililer, ülkenin istikrarı için devlet dışı aktörlerin silahlandırılmasına son verilmesi gerektiğini savunuyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/30576172/pexels-photo-30576172.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T19:54:53.090Z",
+        "location": {
+            "lat": 33.3152,
+            "lng": 44.3661,
+            "name": "Baghdad, Iraq"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/iraqi-premier-s-security-adviser-urges-restraint-as-tensions-with-kataib-hezbollah-mount/4173985",
+        "trendScore": 80,
+        "isBreaking": false
+    },
+    {
+        "id": "1798487729966umycq",
+        "title": "Suriye'nin Yeniden İlan Edilen Yeniden Yapılanma Maliyeti 216 Milyar Dolar",
+        "summary": "Suriye hükümeti, ülkede yaşanan yıkımın yeniden yapılanma maliyetinin 216 milyar dolara ulaştığını açıkladı. Şam'da düzenlenen iş forumunda, Mısır dışgesinin ziyareti vesilesiyle yaklaşık 90 Mısırlı ve 200 Suriyeli iş insanı bir araya geldi. Suriye makamları, Mısır şirketlerinin ülkenin yeniden inşası sürecinde daha aktif rol almasını talep etti. Gerçekleştirilen bu temaslar, iki ülke arasındaki ekonomik iş birliğini artırma çabalarının bir parçası olarak değerlendiriliyor.",
+        "category": "Ekonomik",
+        "imageUrl": "https://images.pexels.com/photos/7698796/pexels-photo-7698796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T19:55:29.966Z",
+        "location": {
+            "lat": 33.5138,
+            "lng": 36.2765,
+            "name": "Şam, Suriye"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/syria-puts-reconstruction-cost-at-216b-seeks-greater-participation-by-egyptian-companies/4173978",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798487751598tlnui",
+        "title": "İstanbul'da Filistin'e Destek Mitingi Düzenlenecek",
+        "summary": "Türkiye İletişim Başkanlığı, 1 Ocak'ta Galata Köprüsü'nde Filistin ile dayanışma amacıyla büyük bir miting düzenleneceğini duyurdu. Etkinliğin, Filistin'in özgürlüğü ve Gazze için adalet çağrılarını güçlendirmesi bekleniyor. Binlerce kişinin katılması beklenen miting, Türkiye'deki sivil toplum kuruluşları ve yetkililer tarafından organize ediliyor. Bu toplumsal etkinlik, bölgedeki insani kriz ve çatışmalara dikkat çekmeyi amaçlıyor.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/15660477/pexels-photo-15660477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T19:55:51.598Z",
+        "location": {
+            "lat": 41.0082,
+            "lng": 28.9784,
+            "name": "İstanbul, Türkiye"
+        },
+        "source": "https://www.aa.com.tr/en/turkiye/thousands-expected-at-istanbul-rally-in-solidarity-with-palestinians-on-jan-1/4173968",
+        "trendScore": 80,
+        "isBreaking": false
+    },
+    {
         "id": "1798447642456ds0l9",
         "title": "Netanyahu'nun Kaos Stratejisi ve Siyasi Geleceği",
         "summary": "İsrail Başbakanı Binyamin Netanyahu'nun siyasi hayatta kalma stratejisi, ülkede yeni bir hükümet krizini ve kaos ortamını tetiklemek üzerine kuruludur. Analistler, bu politikanın temel amacının mevcut koalisyon hükümetini düşürmek olduğunu ancak erken seçime gitmekten kaçınmayı hedeflediğini belirtmektedir. Bu hamleler, İsrail'in iç siyasetinde gerilimi artırırken, bölgesel politikaları da dolaylı yoldan etkilemektedir. Netanyahu'nun bu dengesiz siyasi manevraları, ülkedeki iktidar mücadelesinin seyrini belirlemeye devam etmektedir.",
@@ -718,85 +798,5 @@
         "source": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "trendScore": 90,
         "isBreaking": true
-    },
-    {
-        "id": "1798327748479w8lt8",
-        "title": "İran Dışişleri Bakanı Arakçi: Nükleer politikamız değişmedi",
-        "summary": "İran Dışişleri Bakanı Abbas Arakçi, ülkesinin nükleer politikasında herhangi bir değişiklik olmadığını vurguladı. Tahran'ın nükleer enerjinin barışçıl amaçlarla kullanımına olan bağlılığını yineleyen Arakçi, Nükleer Silahların Yayılmasının Önlenmesi Anlaşması'na (NPT) sadık kaldıklarını belirtti. Açıklama, uluslararası toplumla nükleer müzakerelerin sürdüğü bir dönemde geldi. İran yönetimi, nükleer faaliyetlerinin tamamen sivil amaçlı olduğunu savunmaya devam ediyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/10165692/pexels-photo-10165692.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T23:29:08.479Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-s-nuclear-policy-remains-unchanged-foreign-minister/4172122",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "179832776515745izv",
-        "title": "Tel Aviv'de Netanyahu Karşıtı Protesto",
-        "summary": "İsrail'in Tel Aviv kentinde toplanan binlerce sağ görüşlü gösterici, Başbakan Binyamin Netanyahu öncülüğünde hükümet karşıtı protesto düzenledi. Göstericiler, hükümetin Arap partilerinin meclisteki desteğine dayanmasını eleştirerek yönetimin istifasını talep etti. Eyleme katılan kalabalık, erken seçim çağrısında bulunarak mevcut koalisyon hükümetinin politikalarına tepki gösterdi. Siyasi gerilimin tırmandığı ülkede, güvenlik önlemleri altında gerçekleşen protestoda hükümetin dışarıdan aldığı destek sert bir dille kınandı.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/6257099/pexels-photo-6257099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T23:29:25.157Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/thousands-of-israelis-gather-in-tel-aviv-for-netanyahu-led-protest-against-eisenkot-govt/4172121",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798327781720whf0y",
-        "title": "Lübnan'da Beyrut Havalimanı Uçuşları Askıya Alındı",
-        "summary": "Lübnan'ın başkenti Beyrut'taki Refik Hariri Uluslararası Havalimanı'na giden yolların protestocular tarafından kapatılması nedeniyle uçuşlar altı saat süreyle askıya alındı. Pazar sabahı erken saatlerde yaşanan eylem, havalimanı ulaşımında aksamalara yol açtı. Güvenlik güçleri ve yetkililer, yolun ulaşıma açılması ve güvenliğin sağlanması için bölgede önlemler aldı. Yaşanan protestolar, ülkede devam eden iç huzursuzlukların ve ekonomik sıkıntıların bir yansıması olarak kaydedildi.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/38121313/pexels-photo-38121313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T23:29:41.720Z",
-        "location": {
-            "lat": 33.8938,
-            "lng": 35.5018,
-            "name": "Beyrut, Lübnan"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/lebanon-suspends-flights-at-beirut-airport-for-6-hours-over-protests/4172099",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798327798429rlrj1",
-        "title": "CAIR: İsrail'in Gazze Saldırıları Ateşkes İddialarını Boşa Çıkarıyor",
-        "summary": "Merkezi Washington'da bulunan Amerikan-İslam İlişkileri Konseyi (CAIR), İsrail'in son saldırılarında 7 Filistinlinin hayatını kaybetmesinin ardından Gazze'de ateşkes iddialarının bir 'mit' olduğunu belirtti. Örgüt, uluslararası arabuluculara ve ABD hükümetine şiddetin derhal ve kalıcı olarak sonlandırılması çağrısında bulundu. Yapılan açıklamada, bölgedeki sivil kayıpların önlenmesi için acil müdahale gerektiği vurgulandı. CAIR, kalıcı barışın sağlanması adına diplomatik baskıların artırılmasını talep etti.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/41196587/pexels-photo-41196587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T23:29:58.429Z",
-        "location": {
-            "lat": 31.5,
-            "lng": 34.4667,
-            "name": "Gazze, Filistin"
-        },
-        "source": "https://www.aa.com.tr/en/americas/cair-condemns-myth-of-gaza-ceasefire-after-israeli-attacks-kill-7-palestinians/4172081",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1798313715425jtmpw",
-        "title": "ABD'nin Yapay Zeka Çipi İhracat Kısıtlamaları ve Orta Doğu'ya Yansımaları",
-        "summary": "Amerika Birleşik Devletleri, Çin'in yapay zeka çiplerine erişimini engellemek amacıyla ihracat kontrollerini sıkılaştıran yeni yasal düzenlemeler üzerinde çalışıyor. Eski Başkan Donald Trump, bu kısıtlamaları daha da sertleştirecek bir yasa tasarısını imzalayacağını belirtti. Bu hamle, küresel teknoloji rekabetini kızıştırırken, yapay zeka altyapısına büyük yatırımlar yapan Körfez ülkeleri başta olmak üzere Orta Doğu devletlerinin ABD ile Çin arasındaki teknoloji dengesinde stratejik bir konumda bulunması nedeniyle bölgeyi de yakından ilgilendiriyor. Bölgesel aktörler, gelişmiş yarı iletken teknolojilerine erişim konusunda Washington ve Pekin arasında yeni diplomasi ve ticaret dengeleri kurmak zorunda kalabilir.",
-        "category": "Ekonomik",
-        "imageUrl": "https://images.pexels.com/photos/4389465/pexels-photo-4389465.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T19:35:15.426Z",
-        "location": {
-            "lat": 38.8951,
-            "lng": -77.0364,
-            "name": "Washington, DC, Amerika Birleşik Devletleri"
-        },
-        "source": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
     }
 ]
