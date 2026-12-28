@@ -1,5 +1,85 @@
 [
     {
+        "id": "17984215026942i967",
+        "title": "Sudan'dan Etiyopya Sınırında Saldırı İddiası",
+        "summary": "Sudan Savunma Bakanı, Etiyopya'nın desteğiyle ülkenin doğu sınırına 5 bin savaşçının saldırı düzenlediğini açıkladı. Açıklamada, saldırıda Etiyopya topraklarından geçen 500'den fazla muharebe aracı ve 100 zırhlı motosikletin kullanıldığı belirtildi. Olay, iki komşu ülke arasındaki sınır güvenliği gerilimini tırmandıran son gelişmeler arasında yer alıyor. Yetkililer, bölgedeki askeri hareketliliğin yakından takip edildiğini bildirdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/18874313/pexels-photo-18874313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T01:31:42.694Z",
+        "location": {
+            "lat": 14.0333,
+            "lng": 35.3833,
+            "name": "Gedaref, Sudan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/sudan-says-5-000-fighters-attacked-its-eastern-border-with-ethiopian-backing/4172832",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "17984215210454xu9b",
+        "title": "Batı Şeria'da Noel Ağacı Yanında Gazze ile Dayanışma Mitingi",
+        "summary": "İşgal altındaki Batı Şeria'nın Beyt Cala kentinde bir araya gelen Müslüman ve Hristiyan dini figürler ile toplum temsilcileri, Gazze'ye yönelik saldırıları kınadı. Hz. İsa'nın doğduğu yer olarak kabul edilen Bethlehem vilayetindeki Noel ağacının yanında düzenlenen etkinlikte, İsrail'in bölgeye yönelik insani yardım kısıtlamalarına tepki gösterildi. Katılımcılar, birlik ve dayanışma mesajları vererek Gazze halkının yaşadığı insani krizin sona erdirilmesi çağrısında bulundu.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/4685550/pexels-photo-4685550.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T01:32:01.045Z",
+        "location": {
+            "lat": 31.7054,
+            "lng": 35.2024,
+            "name": "Beit Jala, West Bank"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/4172831",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798421540375g207e",
+        "title": "Lübnan'da Mart Ayından Bu Yana İsrail Saldırılarında Can Kaybı 4.397'ye Yükseldi",
+        "summary": "Lübnan Sağlık Bakanlığı, mart ayından bu yana süregelen İsrail saldırıları sonucunda hayatını kaybedenlerin toplam sayısının 4.397'ye ulaştığını açıkladı. Son olarak Cebel Lübnan vilayetinde düzenlenen bir hava saldırısında üç kişinin yaşamını yitirdiği, bir çocuk ile annesinin ise yaralandığı bildirildi. Bölgedeki gerginlik ve sivil kayıplar artarak devam ederken, yetkililer insani durumun ciddiyetine dikkat çekiyor. Saldırılar ülkenin farklı bölgelerinde yıkıma ve göç dalgalarına yol açmayı sürdürüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/8560383/pexels-photo-8560383.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T01:32:20.375Z",
+        "location": {
+            "lat": 33.8464,
+            "lng": 35.6214,
+            "name": "Mount Lebanon, Lebanon"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/lebanon-death-toll-from-israeli-attacks-since-march-reaches-4-397-ministry/4172830",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
+        "id": "17984215584331edjc",
+        "title": "Beyrut'ta Hizbullah'ın Kalesinde Patlamalar Meydana Geldi",
+        "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın güçlü olduğu bilinen bir bölgede şiddetli patlamalar yaşandı. Olayın ardından İsrail ordusu, Lübnan topraklarında herhangi bir hava saldırısından haberdar olmadığını açıkladı. Bölgede endişe ve hareketlilik sürerken, patlamaların nedeni henüz resmi olarak doğrulanmadı. Gelişmeler güvenlik birimleri tarafından yakından takip ediliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/10854149/pexels-photo-10854149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T01:32:38.433Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/3-explosions-rock-hezbollah-stronghold-in-beirut/4172827",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798421575517sp6qj",
+        "title": "İsrail'de Protestolar Sırasında Şiddet Olaylarıyla Mücadele İçin Özel Görev Gücü Kuruluyor",
+        "summary": "İsrail Başbakan Yardımcısı Yoram Cohen, ülke genelindeki protestolar sırasında artan şiddet olaylarını ele almak üzere yeni bir özel görev gücünün liderliğine getirildi. İç güvenlik incelemelerinin ardından alınan bu karar, hükümetin toplumsal huzursuzluk ve gösterilerle ilgili güvenlik tedbirlerini artırmayı amaçladığını gösteriyor. Kurulan bu ekip, protestolar sırasında yaşanan çatışma ve şiddet vakalarını inceleyerek acil önlemler geliştirmekle sorumlu olacak. Yetkililer, bu hamlenin iç güvenliği sağlama ve kamu düzenini koruma hedefi taşıdığını belirtti.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/13848670/pexels-photo-13848670.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-28T01:32:55.517Z",
+        "location": {
+            "lat": 31.7683,
+            "lng": 35.2137,
+            "name": "Kudüs, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-orders-creation-of-taskforce-to-address-violence-amid-protests/4172824",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
         "id": "17984062645724cprt",
         "title": "Husiler Yemen'in Taiz Kentine 14 Balistik Füze ve İHA Fırlattı",
         "summary": "Yemen'in kuşatma altındaki Taiz kentinde Husiler tarafından gerçekleştirilen saldırılarda 14 balistik füze ve insansız hava aracı kullanıldığı bildirildi. Şehirde yetkililer çatışmaların şiddetlenmesi üzerine sivillerin korunması için daha sıkı önlemler alınması çağrısında bulundu. Bölgede artan şiddet olayları insani durumu daha da kötüleştirirken, güvenlik endişeleri üst seviyeye çıktı. Yerel makamlar saldırıların sivil altyapıya verdiği zarara dikkat çekerek uluslararası topluma müdahale çağrısı yaptı.",
@@ -717,86 +797,6 @@
         },
         "source": "https://www.aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000",
         "trendScore": 78,
-        "isBreaking": false
-    },
-    {
-        "id": "1798313897264zyrri",
-        "title": "Husiler Suudi Arabistan'daki Güç Santrallerine ve Radar Sistemine Saldırı Düzenledi",
-        "summary": "Yemen'deki Husiler, Suudi Arabistan'ın başkenti Riyad'daki güç santrallerini ve güneybatıdaki Hamis Muşayt şehrinde bulunan bir radar sistemini hedef aldıklarını açıkladı. Bölgede güvenlik ve enerji altyapısına yönelik tehditler sürerken, saldırılar taraflar arasındaki gerilimi tırmandırdı. Bu tür sınır ötesi eylemler, Suudi Arabistan öncülüğündeki koalisyon güçleri ile Husiler arasındaki çatışmaların devam ettiğini bir kez daha gösterdi. Yetkililer saldırıların ardından bölgedeki güvenlik önlemlerini artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/76971/fighter-jet-fighter-aircraft-f-16-falcon-aircraft-76971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T19:38:17.264Z",
-        "location": {
-            "lat": 24.7136,
-            "lng": 46.6753,
-            "name": "Riyadh, Saudi Arabia"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1798297623676dtrl4",
-        "title": "İsrailli Yedek Subayın Eğitimi Büyük Tepki Çekti",
-        "summary": "Kudüs'te yayın yapan bir gazetenin paylaştığı görüntülerde, İsrailli bir yedek subayın askeri kursiyerlere dört yaşındaki Filistinli çocukları dahi vurmaya hazır olmaları gerektiğini söylediği görüldü. Olay, insan hakları örgütleri ve kamuoyunda büyük bir infiale yol açarken, çocukların hedef gösterilmesi uluslararası alanda sert eleştirilere neden oldu. Görüntülerin ardından askeri yetkililerin konuya ilişkin herhangi bir soruşturma başlatıp başlatmadığı ise henüz bilinmiyor. Söz konusu açıklamalar, İsrail-Filistin çatışmalarında sivillerin ve özellikle çocukların güvenliğine yönelik endişeleri bir kez daha artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/11622837/pexels-photo-11622837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T15:07:03.676Z",
-        "location": {
-            "lat": 31.7683,
-            "lng": 35.2137,
-            "name": "Kudüs, İsrail"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798297641044eww6n",
-        "title": "Güney Sudanlı Mülteci Kenya'da 'Yılın Şairi' Seçildi",
-        "summary": "Dünyanın en büyük mülteci kampında yaşayan Güney Sudanlı bir şair, Kenya'da düzenlenen bir etkinlikte 'Yılın Şairi' ödülüne layık görüldü. Kakuma Mülteci Kampı'nda yaşam mücadelesi veren sanatçı, yazdığı şiirlerle mültecilerin yaşadığı zorluklara ve umutlara dikkat çekti. Bu anlamlı ödül, kamptaki mültecilerin sanatsal potansiyelini ve seslerini duyurma çabalarını gözler önüne serdi. Yetkililer ve sivil toplum kuruluşları şairi tebrik ederek bu başarıyı kutladı.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/3931342/pexels-photo-3931342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T15:07:21.044Z",
-        "location": {
-            "lat": 3.72,
-            "lng": 34.86,
-            "name": "Kakuma, Kenya"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-        "trendScore": 45,
-        "isBreaking": false
-    },
-    {
-        "id": "1798297694671jffj1",
-        "title": "İsrail'in Gazze'ye Düzenlediği Saldırılarda Dört Filistinli Hayatını Kaybetti",
-        "summary": "İsrail güçlerinin Gazze Şeridi'ne yönelik düzenlediği son saldırılarda en az dört Filistinli yaşamını yitirirken, bir kız çocuğu da yaralandı. Bölgeden gelen son rakamlara göre, geçen yıl ilan edilen ateşkes sürecinden bu yana İsrail saldırılarında hayatını kaybedenlerin toplam sayısı 1.830'u aştı. Taraflar arasındaki gerginlik ve çatışmalar aralıksız devam ederken, sivil kayıplardaki artış insani durumu daha da kötüleştiriyor. Yerel kaynaklar, saldırıların hedefindeki bölgelerde maddi hasar meydana geldiğini ve yaralıların hastanelere sevk edildiğini bildirdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/19488937/pexels-photo-19488937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T15:08:14.671Z",
-        "location": {
-            "lat": 31.5218,
-            "lng": 34.4668,
-            "name": "Gaza, Palestine"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-        "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "1798297713243h78hz",
-        "title": "Hz. İsa'nın Doğum Yeri Olarak Bilinen Mağara 600 Yıl Sonra İlk Kez Restore Ediliyor",
-        "summary": "Hıristiyanlığın en kutsal mekanlarından biri olan ve Hz. İsa'nın doğum yeri olduğuna inanılan grotto'da (mağara) geniş kapsamlı restorasyon çalışmaları başlatıldı. Son 600 yıldaki ilk büyük yenileme hareketi olan bu çalışmaların, tarihi ve dini yapının koruma altına alınması amacıyla yürütüldüğü bildirildi. Uzmanlar ve din adamları iş birliğinde gerçekleştirilen projede, yapının orijinal dokusunun korunmasına özen gösteriliyor. Restorasyon çalışmalarının 2027 yılı ortalarına kadar tamamlanması öngörülüyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/6111475/pexels-photo-6111475.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-26T15:08:33.243Z",
-        "location": {
-            "lat": 31.7054,
-            "lng": 35.2024,
-            "name": "Beytüllahim, Filistin"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
-        "trendScore": 65,
         "isBreaking": false
     }
 ]
