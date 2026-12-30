@@ -1,5 +1,37 @@
 [
     {
+        "id": "1798614069214kcht3",
+        "title": "Bryson DeChambeau, LIV Golf'e Karşı Iflas Taleplerinden Vazgeçti",
+        "summary": "Suudi Arabistan Kamu Yatırım Fonu'nun (PIF) finansal desteğiyle kurulan LIV Golf, Eylül ayında New Jersey'de iflas koruma başvurusunda bulunmuştu. Bu gelişmenin ardından ünlü golf oyuncusu Bryson DeChambeau, şirkete karşı olan iflas taleplerinden vazgeçtiğini açıkladı. Yaşanan bu hukuki süreç, LIV Golf'ün finansal yapısı ve geleceği üzerindeki belirsizlikleri yeniden gündeme getirdi. Organizasyonun, fonun desteğiyle yaşadığı mali zorlukları aşmak için yürüttüğü hukuki ve yapısal çalışmalar devam ediyor.",
+        "category": "Ekonomik",
+        "imageUrl": "https://images.pexels.com/photos/15877103/pexels-photo-15877103.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-30T07:01:09.214Z",
+        "location": {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "name": "Riyad, Suudi Arabistan"
+        },
+        "source": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+        "trendScore": 65,
+        "isBreaking": false
+    },
+    {
+        "id": "1798614125760nmwj4",
+        "title": "Sudan'daki Savaşın Bilançosu: İnsani Kriz Derinleşiyor",
+        "summary": "Sudan'da süregelen çatışmalar, sivillerin hayatını tehdit etmeye devam ederken ülke genelinde büyük bir insani kriz yaşanıyor. 2026 yılında en fazla sivil ölümüne insansız hava araçları (İHA) saldırıları yol açarken, gıda fiyatları yaklaşık dört katına çıktı. Yaşanan kıtlık ve şiddet dalgası nedeniyle 33,7 milyon insan acil insani yardıma ihtiyaç duyuyor. Milyonlarca insan yerinden edilirken, çatışmaların ülkedeki ekonomik ve sosyal yıkımı her geçen gün artıyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/5700143/pexels-photo-5700143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-30T07:02:05.760Z",
+        "location": {
+            "lat": 15.5007,
+            "lng": 32.5599,
+            "name": "Hartum, Sudan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
         "id": "17985897186066bk8c",
         "title": "İran'dan Güney Kore'ye Hürmüz Boğazı Uyarısı",
         "summary": "İran, Güney Kore parlamentosunun Umman denizindeki askeri birliğinin görev süresini uzatma kararına tepki gösterdi. Seul yönetimi, bölgeden geçen ticari gemilerin güvenliğini sağlamak amacıyla deniz operasyonlarını genişletme kararı almıştı. Tahran yönetimi, bu adımın bölgedeki güvenliği artırmayacağını ve gerilimi tırmandırabileceğini belirtti. Hürmüz Boğazı ve çevresi, küresel petrol ticareti ve deniz taşımacılığı açısından kritik bir jeopolitik öneme sahiptir.",
@@ -766,37 +798,5 @@
         "source": "https://www.aa.com.tr/en/middle-east/houthis-claim-4-attacks-on-vital-facilities-military-sites-in-saudi-arabia/4172774",
         "trendScore": 85,
         "isBreaking": true
-    },
-    {
-        "id": "1798406377891q4dg7",
-        "title": "İran Ordusu, Hürmüz Boğazı Yakınlarında ABD İnsansız Hava Aracını Düşürdü",
-        "summary": "İran ordusu, Hürmüz Boğazı yakınlarında yerli üretim elektronik harp sistemleriyle bir ABD insansız hava aracının (İHA) düşürüldüğünü açıkladı. Yapılan açıklamada, MQM-170 tipi İHA'nın elektronik müdahale sonucu Körfez sularına düştüğü belirtildi. Olay, bölgedeki jeopolitik gerilimin ve ABD ile İran arasındaki askeri rekabetin tırmandığı bir dönemde gerçekleşti. Taraflar arasında konuya ilişkin resmi ve kapsamlı incelemeler sürerken, olay Basra Körfezi'ndeki güvenlik endişelerini artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/3722737/pexels-photo-3722737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-27T21:19:37.891Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz/4172766",
-        "trendScore": 88,
-        "isBreaking": false
-    },
-    {
-        "id": "1798406398436j8jkb",
-        "title": "ABD'den İran'a Doğrudan Görüşme Çağrısı",
-        "summary": "ABD yönetimi, gerilimi tırmandırmamak amacıyla İran'a birkaç gün içinde doğrudan müzakerelere başlama çağrısında bulundu. Ortaya çıkan gizli bir mektuba göre Washington, arabulucular aracılığıyla iletişim kurmayı bırakacağını ve yaptırımlarla ablukanın derhal kaldırılmasını reddettiğini bildirdi. Bu gelişme, iki ülke arasındaki diplomatik tıkanıklığı aşmak için yeni ve doğrudan bir kanal açma girişimi olarak değerlendiriliyor. Taraflar arasındaki olası temasların bölgesel güvenlik açısından kritik öneme sahip olduğu belirtiliyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/5921560/pexels-photo-5921560.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-27T21:19:58.436Z",
-        "location": {
-            "lat": 38.8951,
-            "lng": -77.0364,
-            "name": "Washington, DC, ABD"
-        },
-        "source": "https://www.aa.com.tr/en/americas/us-urged-iran-to-hold-direct-talks-within-days-to-avoid-escalation-report/4172740",
-        "trendScore": 88,
-        "isBreaking": false
     }
 ]
