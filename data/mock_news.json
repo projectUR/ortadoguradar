@@ -1,5 +1,117 @@
 [
     {
+        "id": "1798710339010hzrlp",
+        "title": "Trump'ın İran'a Yönelik Olası Askeri Operasyon Haberleri Sonrası Petrol Fiyatları Yükseldi",
+        "summary": "Trump yönetiminin İran'a karşı yeni askeri operasyonlar ve çatışma hamleleri değerlendirdiğine dair çıkan haberlerin ardından küresel piyasalarda hareketlilik yaşandı. Bu gelişmelerin etkisiyle Brent türü ham petrolün varil fiyatı yüzde 4'ten fazla bir artış kaydetti. Analistler, bölgedeki olası bir askeri gerilimin küresel enerji arzı ve sevkiyat yolları üzerinde oluşturduğu risklere dikkat çekiyor. Yaşanan bu fiyat artışı, Orta Doğu'daki jeopolitik istikrarsızlığın dünya ekonomisi ve enerji piyasaları üzerindeki doğrudan etkisini bir kez daha gözler önüne serdi.",
+        "category": "Ekonomik",
+        "imageUrl": "https://images.pexels.com/photos/4061116/pexels-photo-4061116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:45:39.010Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
+        "id": "1798710355344dfq86",
+        "title": "Lübnan'da Hizbullah Destekçileri Merkez Bankası Yakınında Yolları Kapattı",
+        "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah yanlısı göstericiler merkez bankası yakınındaki yolları kapatarak eylem düzenledi. Söz konusu eylem, Lübnan Merkez Bankası'nın Hizbullah ile hükümet arasında süregelen anlaşmazlıkların merkezinde yer alması nedeniyle gerçekleşti. Ülkede derinleşen ekonomik kriz ve siyasi tıkanıklık, taraflar arasındaki gerilimi artırmaya devam ediyor. Güvenlik güçleri bölgede önlem alırken, yol kapama eylemleri ulaşımı aksattı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/11421039/pexels-photo-11421039.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:45:55.344Z",
+        "location": {
+            "lat": 33.8938,
+            "lng": 35.5018,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798710371660g1z45",
+        "title": "Türkiye'de Tur Otobüsü Şarampole Yuvarlandı: Çok Sayıda Ölü ve Yaralı Var",
+        "summary": "Türkiye'de buzlu dağ yolunda kontrolden çıkan bir tur otobüsünün şarampole yuvarlanması sonucu 23 kişi yaşamını yitirdi, 25 kişi ise yaralandı. Olay yerine çok sayıda arama-kurtarma ve sağlık ekibi sevk edildi. Yaralılar çevredeki hastanelere kaldırılarak tedavi altına alındı. Kazayla ilgili soruşturma başlatıldı.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/2121670/pexels-photo-2121670.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:46:11.660Z",
+        "location": {
+            "lat": 39.9334,
+            "lng": 32.8597,
+            "name": "Türkiye"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": true
+    },
+    {
+        "id": "1798710407338u8dgr",
+        "title": "Lübnan'daki UNIFIL Görevi Sona Eriyor",
+        "summary": "Lübnan'da 48 yıldır görev yapan Birleşmiş Milletler Geçici Görev Gücü'nün (UNIFIL) görev süresi sona erdi ve bir yıl sürecek kademeli bir çekilme süreci başlıyor. Cuma günü başlaması planlanan aşamalı çekilme operasyonunun, 2027 yılı sonuna kadar tamamen tamamlanması bekleniyor. Bu gelişme, bölgedeki uluslararası barış gücü varlığında tarihi bir dönüm noktası olarak değerlendiriliyor. Çekilme sürecinin lojistik detayları ve bölgedeki güvenlik dengelerine olası etkileri yakından takip ediliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/33482330/pexels-photo-33482330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:46:47.338Z",
+        "location": {
+            "lat": 33.8886,
+            "lng": 35.4955,
+            "name": "Beyrut, Lübnan"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/factbox-unifil-mandate-ends-after-48-years-in-lebanon-as-yearlong-withdrawal-set-to-begin/4176683",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798710426855p6hr4",
+        "title": "Gazze'de yerinden edilen Filistinliler sel ve kanalizasyon korkusuyla Yeni Yıl'a giriyor",
+        "summary": "Gazze Şeridi'nin güneyindeki Han Yunus sahili boyunca derme çatma çadır sığınaklarda kalan yerinden edilmiş Filistinli aileler, yaklaşan fırtınalar ve deniz suyu ile kanalizasyon taşkınları riskiyle karşı karşıya kalmaktadır. Yıpranmış çadırların içinde yaşam mücadelesi veren binlerce kişi, kış şartlarının ve altyapı eksikliğinin yarattığı sağlık ile insani krizin derinleşmesinden endişe duymaktadır. Bölgedeki yetersiz imkanlar ve hasar gören kanalizasyon sistemleri, olası yağışlarda felaket riskini artırmaktadır. Yaşam koşullarının giderek kötüleştiği kamplarda, halk acil insani yardım ve korunaklı barınma desteği talep etmektedir.",
+        "category": "Toplum ve İnsan Hakları",
+        "imageUrl": "https://images.pexels.com/photos/40354328/pexels-photo-40354328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:47:06.855Z",
+        "location": {
+            "lat": 31.3462,
+            "lng": 34.3063,
+            "name": "Khan Younis, Palestine"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "17987104431884udts",
+        "title": "İsrail Güçleri İşgal Altındaki Batı Şeria'da 42 Filistinliyi Gözaltına Aldı",
+        "summary": "İsrail askerleri, işgal altındaki Batı Şeria'da gerçekleştirdiği baskınlarda aralarında kadın ve çocukların da bulunduğu 42 Filistinliyi gözaltına aldı. Yerel kaynaklardan edinilen bilgiye göre, operasyonlar kapsamında Nablus ve kuzey Ürdün Vadisi bölgelerinde çok sayıda araç da güvenlik güçlerince el konuldu. Bölgede baskın ve tutuklamaların son dönemde artış gösterdiği bildirilirken, gerginliğin tırmandığı gözlemleniyor. İsrail ordusundan konuya ilişkin henüz kapsamlı bir açıklama yapılmadı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/7785052/pexels-photo-7785052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:47:23.188Z",
+        "location": {
+            "lat": 31.9522,
+            "lng": 35.2332,
+            "name": "West Bank, Palestine"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-42-palestinians-in-occupied-west-bank-/4176660",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798710463582thcvd",
+        "title": "İsrail Savaş Uçakları Lübnan'ın Güneyini Vurdu",
+        "summary": "İsrail savaş uçakları, Lübnan'ın güneyindeki Nebatiye bölgesine hava saldırısı düzenledi. Hedef alınan bölgenin Kfar Tibnit ve Nabatieh al-Fawqa kasabaları arasında yer alan Al-Hariq alanı olduğu bildirildi. Saldırı, bölgede artan gerilimin ve devam eden çatışmaların bir parçası olarak gerçekleşti. Yetkililer, saldırının ardından bölgedeki hasar ve olası can kayıplarına ilişkin bilgi topluyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/37732817/pexels-photo-37732817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2026-12-31T09:47:43.582Z",
+        "location": {
+            "lat": 33.3781,
+            "lng": 35.4842,
+            "name": "Nabatieh, Lebanon"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israeli-warplanes-strike-southern-lebanon/4176613",
+        "trendScore": 85,
+        "isBreaking": false
+    },
+    {
         "id": "1798683442383l24xw",
         "title": "İsrail'e ait insansız hava aracı Lübnan'ın kuzeyinde Suriye yolcu otobüsünü vurdu",
         "summary": "İsrail'e ait bir silahlı insansız hava aracı, Lübnan'ın kuzey bölgelerinde seyir halindeki bir Suriye yolcu otobüsünü hedef aldı. Gerçekleştirilen hava saldırısının, söz konusu otobüsün Lübnan'daki Hizbullah güçlerine sevk edilmek üzere silah taşıdığı iddiasıyla yapıldığı öne sürüldü. Olay, bölgedeki gerginliği daha da tırmandırırken, güvenlik güçleri saldırı bölgesinde incelemelerde bulundu. Yaşanan bu hava hareketliliği, İsrail ile Lübnan sınırındaki çatışmaların coğrafi olarak ülkenin iç ve kuzey kesimlerine de sıçradığını bir kez daha gösterdi.",
@@ -685,118 +797,6 @@
         },
         "source": "https://www.aa.com.tr/en/middle-east/israeli-forces-wound-palestinian-child-in-west-bank/4174105",
         "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798512794034kkon8",
-        "title": "İsrail Başbakanı İki Yıllık Devlet Bütçesine Destek Verdi",
-        "summary": "İsrail Başbakanı, ülkenin karşı karşıya olduğu güvenlik zorluklarına dikkat çekerek iki yıllık devlet bütçesini desteklediğini açıkladı. Gadi Eisenkot, iç bölünmelerin İsrail'in düşmanlarına hizmet ettiğini belirterek birlik çağrısında bulundu. Öte yandan Eisenkot, Suriye'den çekilmeye yönelik herhangi bir görüşme yapıldığı iddialarını yalanladı. Yapılan açıklamalar, ülkenin iç siyaseti ve bölgesel güvenlik politikaları açısından önem taşıyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/5466812/pexels-photo-5466812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-29T02:53:14.034Z",
-        "location": {
-            "lat": 32.0853,
-            "lng": 34.7818,
-            "name": "Tel Aviv, İsrail"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-backs-2-year-state-budget-warns-of-security-challenges/4174103",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798512810745rfsgm",
-        "title": "ABD, Hürmüz Boğazı'nda İran'a ait insansız deniz aracını imha ettiğini açıkladı",
-        "summary": "ABD Merkez Komutanlığı (CENTCOM), Hürmüz Boğazı'nda mayın döşemeye çalıştığından şüphelenilen İran'a ait bir insansız deniz aracının imha edildiğini duyurdu. Yapılan açıklamada, söz konusu dronun İran'ın orta kesimindeki kıyı bölgesinden İran Devrim Muhafızları Ordusu tarafından fırlatıldığı belirtildi. Olay, bölgedeki deniz güvenliği ve iki ülke arasındaki gerilim açısından önem taşıyor. ABD güçleri, Basra Körfezi ve çevresindeki su yollarında bu tür tehditlere karşı devriye faaliyetlerini sürdürüyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/34182370/pexels-photo-34182370.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-29T02:53:30.746Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Hürmüz Boğazı"
-        },
-        "source": "https://www.aa.com.tr/en/americas/us-says-it-destroyed-iranian-sea-drone-suspected-of-attempting-to-lay-mines-in-strait-of-hormuz/4174099",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "17984876482590e6li",
-        "title": "Beyrut Havalimanı'ndaki Uçuşlar Yeniden Başlıyor",
-        "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah ile hükümet arasında son yılların en şiddetli gerginliğine yol açan sokak protestolarının ardından durdurulan uçuşların yeniden başlaması kararlaştırıldı. Gösteriler sırasında yolların kapanması nedeniyle yolcular, valizleriyle birlikte havalimanına yürümek zorunda kalmıştı. Yaşanan olaylar, ülkedeki siyasi ve ekonomik istikrarsızlığın ulaşım altyapısı üzerindeki olumsuz etkilerini bir kez daha gözler önüne serdi. Yetkililer, güvenlik önlemlerinin artırılmasıyla birlikte hava trafik akışının normale döndüğünü bildirdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/39805982/pexels-photo-39805982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-28T19:54:08.259Z",
-        "location": {
-            "lat": 33.8938,
-            "lng": 35.5018,
-            "name": "Beyrut, Lübnan"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798487672379om4hf",
-        "title": "Türk ve Suudi dışişleri bakanlarından telefon diplomasisi",
-        "summary": "Dışişleri Bakanı Hakan Fidan ile Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan telefon görüşmesi gerçekleştirdi. Diplomatik kaynaklardan edinilen bilgiye göre, görüşmede ikili ilişkilerin yanı sıra bölgedeki son gelişmeler ele alındı. İki bakan, bölgesel meseleler üzerinde görüş alışverişinde bulundu. Görüşme, Türkiye ve Suudi Arabistan'ın Orta Doğu'daki istikrar ve güvenlik konularındaki diyalogunu sürdürdüğünü gösterdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7433850/pexels-photo-7433850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-28T19:54:32.379Z",
-        "location": {
-            "lat": 39.9334,
-            "lng": 32.8597,
-            "name": "Ankara, Türkiye"
-        },
-        "source": "https://www.aa.com.tr/en/turkiye/turkish-saudi-foreign-ministers-discuss-regional-developments-over-phone/4173993",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798487693090fj6i9",
-        "title": "Iraqi Premier's Security Adviser Urges Restraint Amid Tensions",
-        "summary": "Irak Ulusal Güvenlik Danışmanı Kasım el-Araci, Kataib Hizbullah ile artan gerilimler üzerine taraflara itidal çağrısında bulundu. Bağdat yönetiminin tüm silahları devlet kontrolü altına alma çabalarını vurgulayan el-Araci, devletin otoritesinden ödün verilmeyeceğini belirtti. Bu açıklama, merkezi hükümet ile ülkedeki silahlı gruplar arasındaki dengeyi koruma ve güvenlik risklerini azaltma çabasının bir parçası olarak değerlendiriliyor. Yetkililer, ülkenin istikrarı için devlet dışı aktörlerin silahlandırılmasına son verilmesi gerektiğini savunuyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/30576172/pexels-photo-30576172.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-28T19:54:53.090Z",
-        "location": {
-            "lat": 33.3152,
-            "lng": 44.3661,
-            "name": "Baghdad, Iraq"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iraqi-premier-s-security-adviser-urges-restraint-as-tensions-with-kataib-hezbollah-mount/4173985",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "1798487729966umycq",
-        "title": "Suriye'nin Yeniden İlan Edilen Yeniden Yapılanma Maliyeti 216 Milyar Dolar",
-        "summary": "Suriye hükümeti, ülkede yaşanan yıkımın yeniden yapılanma maliyetinin 216 milyar dolara ulaştığını açıkladı. Şam'da düzenlenen iş forumunda, Mısır dışgesinin ziyareti vesilesiyle yaklaşık 90 Mısırlı ve 200 Suriyeli iş insanı bir araya geldi. Suriye makamları, Mısır şirketlerinin ülkenin yeniden inşası sürecinde daha aktif rol almasını talep etti. Gerçekleştirilen bu temaslar, iki ülke arasındaki ekonomik iş birliğini artırma çabalarının bir parçası olarak değerlendiriliyor.",
-        "category": "Ekonomik",
-        "imageUrl": "https://images.pexels.com/photos/7698796/pexels-photo-7698796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-28T19:55:29.966Z",
-        "location": {
-            "lat": 33.5138,
-            "lng": 36.2765,
-            "name": "Şam, Suriye"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/syria-puts-reconstruction-cost-at-216b-seeks-greater-participation-by-egyptian-companies/4173978",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798487751598tlnui",
-        "title": "İstanbul'da Filistin'e Destek Mitingi Düzenlenecek",
-        "summary": "Türkiye İletişim Başkanlığı, 1 Ocak'ta Galata Köprüsü'nde Filistin ile dayanışma amacıyla büyük bir miting düzenleneceğini duyurdu. Etkinliğin, Filistin'in özgürlüğü ve Gazze için adalet çağrılarını güçlendirmesi bekleniyor. Binlerce kişinin katılması beklenen miting, Türkiye'deki sivil toplum kuruluşları ve yetkililer tarafından organize ediliyor. Bu toplumsal etkinlik, bölgedeki insani kriz ve çatışmalara dikkat çekmeyi amaçlıyor.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/15660477/pexels-photo-15660477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-28T19:55:51.598Z",
-        "location": {
-            "lat": 41.0082,
-            "lng": 28.9784,
-            "name": "İstanbul, Türkiye"
-        },
-        "source": "https://www.aa.com.tr/en/turkiye/thousands-expected-at-istanbul-rally-in-solidarity-with-palestinians-on-jan-1/4173968",
-        "trendScore": 80,
         "isBreaking": false
     }
 ]
