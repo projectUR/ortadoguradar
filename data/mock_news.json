@@ -1,5 +1,133 @@
 [
     {
+        "id": "1798834648690mmhx0",
+        "title": "İsrail Askeri Aracı Gazetecileri Ezmeye Çalıştı",
+        "summary": "Jerusalem Daily gazetesinin haberine göre, İsrail ordusuna ait bir araç görev başındaki gazetecileri hedef alarak ezme girişiminde bulundu. Olay, basın mensuplarının bölgedeki gelişmeleri takip ettiği sırada meydana geldi. Güvenlik güçlerinin medya çalışanlarına yönelik bu tür eylemleri, sahadaki gazetecilerin güvenliği konusundaki endişeleri artırdı. Olayla ilgili uluslararası basından ve sivil toplum kuruluşlarından henüz resmi bir kınama gelmedi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/11219740/pexels-photo-11219740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:17:28.690Z",
+        "location": {
+            "lat": 31.7683,
+            "lng": 35.2137,
+            "name": "Kudüs, Filistin"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "179883469741456sxz",
+        "title": "Yemen hükümetinden Husilere Taiz'deki cami saldırısı suçlaması",
+        "summary": "Yemen hükümeti, Husileri Taiz kentindeki bir camiyi top ateşine tutmakla suçladı. Açıklamanın ardından Yemen ordusu, Taiz'e bakan dağlık bölgelerdeki Mashraa ve Hadnan'da bir karşı saldırı başlattığını duyurdu. Bölgede ordu güçleri ile Husiler arasındaki çatışmalar şiddetlenerek devam ediyor. Taraflar arasındaki gerginliğin tırmanması, sivil kayıp endişelerini artırıyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/6632532/pexels-photo-6632532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:18:17.414Z",
+        "location": {
+            "lat": 13.5795,
+            "lng": 44.0212,
+            "name": "Taiz, Yemen"
+        },
+        "source": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798834731183otqow",
+        "title": "İsrail'in Gazze'ye Düzenlediği Saldırılarda 18 Filistinli Yaşamını Yitirdi",
+        "summary": "İsrail güçlerinin Gazze Şeridi'ne yönelik düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 18 Filistinli hayatını kaybetti. Sağlık görevlileri ve görgü tanıkları, bölgedeki çatışmaların ve hava saldırılarının aralıksız sürdüğünü bildirdi. Başbakanlık döneminde Hamas'ın yönetimini sonlandırma taahhüt eden İsrail yönetimi, bölgedeki askeri operasyonlarına devam ediyor. Uluslararası toplum sivillerin korunması çağrılarını yinelerken, Gazze'deki insani kriz her geçen gün derinleşiyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/36450016/pexels-photo-36450016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:18:51.183Z",
+        "location": {
+            "lat": 31.5288,
+            "lng": 34.4633,
+            "name": "Gazze, Filistin"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "17988347473907iqsj",
+        "title": "İngiltere'den İran'daki Büyükelçilik Personeli İçin Geçici Geri Çekilme Adımı",
+        "summary": "İngiltere Dışişleri Bakanlığı, İran'daki büyükelçilik personelinin geçici olarak çekildiğini açıkladı. Bu gelişme, ABD Başkanı Donald Trump'ın ülkeye yönelik olası yeni saldırıları değerlendirdiği yönündeki haberlerin ardından geldi. Trump, İran'a karşı yakın zamanda planlanmış acil bir hamle olmadığını belirtti. Yaşanan diplomatik hareketlilik, bölgedeki gerilimin tırmandığı bir döneme denk geldi.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/18426838/pexels-photo-18426838.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:19:07.390Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1798834784322h60bx",
+        "title": "Türkiye'den İsrail'in Gazze Saldırılarına Kınama",
+        "summary": "Dışişleri Bakanlığı, İsrail'in ateşkesi ihlal ederek Gazze'ye düzenlediği ve aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybettiği saldırıları sert bir şekilde kınadı. Açıklamada, bu tür saldırıların Gazze Barış Planı'nın tam olarak uygulanmasına yönelik çabaları zedelediği vurgulandı. Ayrıca, yaşanan can kayıplarının bölgedeki istikrarsızlığı daha da derinleştirdiği ifade edildi. Ankara, taraflara uluslararası hukuka uyma ve kalıcı ateşkesin sağlanması için atılan adımlara destek verme çağrısında bulundu.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/41196599/pexels-photo-41196599.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:19:44.322Z",
+        "location": {
+            "lat": 31.5288,
+            "lng": 34.4384,
+            "name": "Gaza, Palestine"
+        },
+        "source": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-israeli-attacks-on-gaza-in-violation-of-ceasefire/4178317",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798834801297b81zq",
+        "title": "Suudi öncülüğündeki koalisyon Kızıldeniz'de Husilere ait patlayıcı yüklü bir teknenin imha edildiğini duyurdu",
+        "summary": "Suudi Arabistan liderliğindeki koalisyon güçleri, Kızıldeniz'in güneyinde Husilere ait patlayıcı yüklü bir teknenin imha edildiğini açıkladı. Koalisyon yetkilileri, bu operasyonun yakın zamanda gerçekleşmesi muhtemel bir saldırıyı engellediğini belirtti. Yapılan açıklamada, Yemen'deki Husilerin deniz mayınları ve benzeri unsurlarla bölgedeki nakliye hatlarını tehdit etmeye devam ettiği vurgulandı. Bölgedeki güvenlik önlemleri artırılırken, olayla ilgili başka detay verilmedi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/20186681/pexels-photo-20186681.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:20:01.297Z",
+        "location": {
+            "lat": 19.5,
+            "lng": 38.5,
+            "name": "Kızıldeniz"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-explosives-laden-boat-in-southern-red-sea/4178309",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798834818400pxgxp",
+        "title": "İsrail'de İran'a Yönelik Olası ABD Saldırıları Nedeniyle 'Azami Alarm' Durumu",
+        "summary": "Times of Israel'in haberine göre, ABD Başkanı Donald Trump'ın İran'a yönelik yeni saldırıları değerlendirmesi üzerine İsrail ordusu azami alarm durumuna geçirildi. Haberde, Washington yönetiminin saldırı kararını saatler içinde alabileceği ve İsrail'in olası bir askeri harekata dahil olacağı öne sürüldü. Bölgedeki gerginliğin tırmanmasına yol açabilecek bu gelişmeler, diplomatik ve askeri çevrelerde endişeyle takip ediliyor. Yetkililer, olası senaryolara karşı hazırlıkların en üst seviyede yürütüldüğünü belirtiyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/1214270/pexels-photo-1214270.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:20:18.400Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-on-maximal-alert-as-trump-weighs-renewed-strikes-on-iran-says-times-of-israel/4178297",
+        "trendScore": 92,
+        "isBreaking": true
+    },
+    {
+        "id": "17988348345154qko4",
+        "title": "Suriye'de Esad rejimi kalıntılarıyla bağlantılı hücrenin yılbaşı saldırı planı engellendi",
+        "summary": "Suriye'nin batısındaki Tartus vilayetinde düzenlenen terörle mücadele operasyonunda, Esad rejimi kalıntılarıyla bağlantılı olduğu belirtilen bir hücrenin yılbaşında saldırı düzenleme planı bertaraf edildi. Güvenlik güçlerinin gerçekleştirdiği operasyonda hücre üyesi olduğu şüphe edilen 2 kişi öldürüldü, 2 kişi ise gözaltına alındı. Olayla ilgili soruşturma ve bölgedeki güvenlik önlemleri sürdürülüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/11452326/pexels-photo-11452326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-01T20:20:34.515Z",
+        "location": {
+            "lat": 34.889,
+            "lng": 35.886,
+            "name": "Tartus, Suriye"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/syria-says-it-foiled-new-year-attack-plot-by-cell-linked-to-assad-regime-remnants/4178294",
+        "trendScore": 80,
+        "isBreaking": false
+    },
+    {
         "id": "1798806236453xj8k9",
         "title": "Etiyopya'nın Bölgesel Hegemonya Arayışı ve Sudan Krizi",
         "summary": "Etiyopya'nın bölgesel güç olma çabaları, Sudan'daki çatışmalara taraflı müdahale iddialarıyla gölgelenmektedir. Addis Ababa yönetimi, bir yandan barışçıl diyalog çağrısı yaparken, diğer yandan Sudan'daki savaşı körükleyen güçleri desteklemekle suçlanmaktadır. Bu ikili tutum, Doğu Afrika'daki diplomatik dengeleri zayıflatmakta ve bölgesel istikrarsızlığı derinleştirmektedir. Uzmanlar, Etiyopya'nın komşu ülkelerdeki krizlerdeki rolünün bölgesel barış çabalarını sekteye uğrattığını belirtmektedir.",
@@ -669,134 +797,6 @@
         },
         "source": "https://www.aa.com.tr/en/world/israeli-army-enters-southern-syrian-village-shells-outskirts/4176260",
         "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798666729548qoror",
-        "title": "Yemen'in Taiz Kentinde Husilerin Ablukası On Binlerce Aileyi Yerinden Etti",
-        "summary": "Yemen hükümeti, Husilerin Taiz kentinde uyguladığı kuşatma ve artan askeri tırmanış nedeniyle 34 bin ailenin evini terk etmek zorunda kaldığını açıkladı. Ablukanın temel hizmetleri kesintiye uğratması ve gıda ile tıbbi malzeme tedarikinde yüzde 90'lık bir düşüşe yol açması, bölgedeki insani krizin daha da kötüleşmesine neden oldu. Uluslararası toplumun insani yardımların ulaştırılması için çağrıda bulunduğu kriz, sivillerin yaşam koşullarını giderek zorlaştırıyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/10629450/pexels-photo-10629450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:38:49.548Z",
-        "location": {
-            "lat": 13.5795,
-            "lng": 44.0209,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/houthi-siege-military-escalation-forced-34-000-families-to-flee-yemen-s-taiz-yemeni-gov-t/4176225",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798666746767oc7h4",
-        "title": "Gazze'de Ateşkes Rağmına Düzenlenen Saldırılarda 3 Filistinli Hayatını Kaybetti",
-        "summary": "İsrail'in Gazze Şeridi'ne yönelik düzenlediği hava saldırılarında, ateşkes çabalarına rağmen 3 Filistinli yaşamını yitirdi, 11 kişi ise yaralandı. Orta Gazze'deki El-Bureyc mülteci kampında bir evin hedef alındığı saldırı, bölgedeki insani durumu daha da kötüleştirdi. Sağlık kaynaklarından alınan bilgiye göre, ölü ve yaralılar çevredeki hastanelere kaldırıldı. Saldırı, bölgede kırılgan bir şekilde süren ateşkesin ve güvenlik durumunun kırılganlığını bir kez daha gözler önüne serdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/28872506/pexels-photo-28872506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:39:06.767Z",
-        "location": {
-            "lat": 31.4167,
-            "lng": 34.3333,
-            "name": "Gazze, Filistin"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/3-palestinians-killed-11-injured-in-israeli-attacks-in-gaza-despite-ceasefire/4176171",
-        "trendScore": 90,
-        "isBreaking": true
-    },
-    {
-        "id": "1798644554705n2qf6",
-        "title": "Flydubai İkinci Pilotu Birleşik Arap Emirlikleri'nde Yargılanacak",
-        "summary": "İsrail'e gitmekte olan ve 170'ten fazla yolcu taşıyan bir Flydubai uçağını düşürmeyi planlamakla suçlanan ikinci pilot, Birleşik Arap Emirlikleri'nde hâkim karşısına çıkacak. Sanık, uçak kaçırma ve terörizm suçlamalarıyla yargılanıyor. Olay, havacılık güvenliği ve bölgedeki uçuş rotalarının güvenliği konusunda endişelere yol açtı. Yargı sürecinin detayları BAE makamları tarafından incelenmeye devam ediyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/33797801/pexels-photo-33797801.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:29:14.705Z",
-        "location": {
-            "lat": 25.2048,
-            "lng": 55.2708,
-            "name": "Dubai, Birleşik Arap Emirlikleri"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798644574247fg29j",
-        "title": "İran'da Tutuklu Bulunan İngiliz Vatandaşlarından Yardım Çağrısı",
-        "summary": "Ocak 2025'ten bu yana İran'da tutuklu bulunan ve 10 yıl hapis cezasına çarptırılan iki İngiliz vatandaşı, serbest bırakılmaları ve yardım edilmesi için diğer Avrupalı mahkûmlarla birlikte ortak bir mektup imzaladı. İran hapishanelerinde tutulan Avrupalıların haklarını savunmayı amaçlayan bu girişim, uluslararası diplomasi çevrelerinde dikkat çekti. Söz konusu tutuklular, ülkelerinin hükûmetlerine ve uluslararası insan hakları kuruluşlarına çağrıda bulunarak durumlarının çözüme kavuşturulmasını talep etti. Yaşanan gelişmeler, Londra ile Tahran arasındaki konsolosluk ve diplomatik gerilimleri bir kez daha gündeme taşıdı.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/10475004/pexels-photo-10475004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:29:34.247Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798644594270ii6kb",
-        "title": "Riyad'da Husilerin Füzelerinin Parçaları İki Kadının Ölümüne Neden Oldu",
-        "summary": "Suudi Arabistan'ın başkenti Riyad'da, Yemen'deki İran destekli Husi milisleri tarafından ateşlenen ve havada imha edilen bir füzenin şarapnel parçalarının düşmesi sonucu iki kadın hayatını kaybetti. Yetkililer, bu olayın ekim ayından bu yana başkentte çatışmalar nedeniyle yaşanan ilk ölüm vakası olduğunu belirtti. Söz konusu gelişme, bölgedeki güvenlik risklerinin sivil yerleşim yerleri üzerindeki tehdidini bir kez daha gözler önüne serdi. Yetkililer olayla ilgili incelemelerini sürdürürken, saldırılara karşı hava savunma önlemlerinin artırıldığı bildirildi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/19893295/pexels-photo-19893295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:29:54.270Z",
-        "location": {
-            "lat": 24.7136,
-            "lng": 46.6753,
-            "name": "Riyadh, Saudi Arabia"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "17986446319462dfwa",
-        "title": "Guterres'ten Yemen'deki Husiler tarafından gözaltına alınan BM personeli için serbest bırakılma çağrısı",
-        "summary": "Birleşmiş Milletler Genel Sekreteri António Guterres, Yemen'deki Husiler tarafından alıkonulan BM çalışanları ve insani yardım görevlilerinin derhal serbest bırakılması yönündeki çağrısını yineledi. Grevdeki ve gözaltındaki meslektaşlarının durumunun kendisi için derinden kişisel bir endişe kaynağı olduğunu belirten Guterres, \"İnsani yardım çalışmak bir suç değildir\" ifadelerini kullandı. Bu tutuklamaların bölgedeki yardım operasyonlarını olumsuz etkilediğine dikkat çeken BM lideri, insan hakları ve uluslararası hukuk vurgusu yaptı. Uluslararası toplum, Yemen'deki krizin çözümüne yönelik diplomatik çabalarını sürdürürken, çalışanların güvenliği öncelikli gündem maddeleri arasında yer alıyor.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/8635700/pexels-photo-8635700.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:30:31.946Z",
-        "location": {
-            "lat": 15.3694,
-            "lng": 44.191,
-            "name": "Sana, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/world/guterres-renews-call-for-immediate-release-of-un-staff-aid-workers-detained-by-yemen-s-houthis/4175997",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798644648939zs3po",
-        "title": "Yemen'in Taiz Kentinde Husilerin Füze Saldırısında 5'i Çocuk 10 Sivil Yaralandı",
-        "summary": "Yemen'in Taiz kentinde Husiler tarafından düzenlenen füze saldırısında 5'i çocuk olmak üzere 10 sivil yaralandı. 1.6 milyon nüfusa ev sahipliği yapan Taiz kenti, 4 Ekim'den bu yana Husilerin yoğun ablukası altında bulunuyor. Yerel kaynaklar, kente yönelik saldırıların ve kuşatmanın insani durumu daha da kötüleştirdiğini belirtiyor. Bölgedeki sivil toplum kuruluşları, sivillerin hedef alınmasını kınayarak uluslararası topluma acil müdahale çağrısında bulundu.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/40734341/pexels-photo-40734341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:30:48.939Z",
-        "location": {
-            "lat": 13.5795,
-            "lng": 44.0214,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/5-children-among-10-civilians-injured-in-houthi-missile-strike-in-yemens-taiz/4175996",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "17986446661464l3ew",
-        "title": "Yemen Ordusu: 900'den Fazla Husis Etkisiz Hale Getirildi",
-        "summary": "Yemen ordusu sözcüsü, ülkedeki çatışmalar kapsamında düzenlenen 1.300'den fazla operasyonda 914 Husinin etkisiz hale getirildiğini açıkladı. Açıklamada ayrıca, Husilerin Taiz kentindeki yerleşim yerlerini ve bir okulunu top atışlarıyla hedef aldığı suçlamasında bulunuldu. Operasyonların Yemen genelindeki güvenlik ve istikrarı sağlama çabalarının bir parçası olarak sürdüğü belirtildi. Taraflar arasındaki çatışmalar ülkedeki insani durumu daha da kötüleştirmeye devam ediyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/8560709/pexels-photo-8560709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T15:31:06.146Z",
-        "location": {
-            "lat": 13.5795,
-            "lng": 44.0214,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-914-houthis-neutralized-in-over-1-300-operations/4175972",
-        "trendScore": 80,
         "isBreaking": false
     }
 ]
