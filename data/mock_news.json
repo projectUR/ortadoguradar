@@ -1,5 +1,149 @@
 [
     {
+        "id": "17988533175891b359",
+        "title": "Tel Aviv ve Kudüs'te Patlama Sesleri Duyuldu",
+        "summary": "ABD ve İsrail'in İran'a yönelik hava saldırılarını yeniden başlatmasının ardından Tel Aviv ve Kudüs'te şiddetli patlama sesleri duyuldu. Bölgede gerilim tırmanırken, siren sesleri ve güvenlik önlemleri artırıldı. Yetkililerden henüz resmi bir hasar veya can kaybı açıklaması yapılmadı. Gelişmeler uluslararası kamuoyunda endişeyle takip ediliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/9998072/pexels-photo-9998072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:28:37.589Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+        "trendScore": 95,
+        "isBreaking": true
+    },
+    {
+        "id": "1798853333728tujjn",
+        "title": "ABD ve İsrail'den İran'a Yeni Hava Saldırıları",
+        "summary": "Amerika Birleşik Devletleri ve İsrail, başkent Tahran dahil olmak üzere İran genelindeki çeşitli şehirlerde patlamalara yol açan yeni hava saldırıları düzenledi. Bölgedeki gerilimi tırmandıran bu son askeri hamleler, çatışmaların yayılma riskini artırırken, uluslararası kamuoyu gelişmeleri yakından takip ediyor. Taraflardan konuya ilişkin resmi açıklamalar ve stratejik değerlendirmeler ardı ardına gelmeye devam ediyor. Saldırıların ardından bölgede güvenlik önlemleri en üst seviyeye çıkarıldı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/8964499/pexels-photo-8964499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:28:53.728Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tehran, Iran"
+        },
+        "source": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+        "trendScore": 95,
+        "isBreaking": true
+    },
+    {
+        "id": "1798853350189zw2rm",
+        "title": "Trump: ABD ve İsrail, İran'a yönelik saldırılara yeniden başladı",
+        "summary": "Amerika Birleşik Devletleri Başkanı Donald Trump, ABD ve İsrail'in İran'a karşı askeri saldırılara yeniden başladığını açıkladı. Bölgedeki gerginliği tırmandıran bu gelişme, iki ülke ile Tahran yönetimi arasındaki düşmanlığın yeni bir aşamaya evrildiğini gösteriyor. Açıklama, Orta Doğu'daki güvenlik dinamiklerini ve askeri hareketliliği doğrudan etkileyen kritik bir dönüm noktası olarak değerlendiriliyor. Uzmanlar, saldırıların bölgesel istikrar ve küresel enerji piyasaları üzerinde olası yansımalarını yakından takip ediyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/5699683/pexels-photo-5699683.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:29:10.189Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+        "trendScore": 95,
+        "isBreaking": true
+    },
+    {
+        "id": "1798853385085pakhw",
+        "title": "Flydubai İkinci Pilotu BAE'de Terör Suçlamasıyla Yargılanacak",
+        "summary": "Flydubai havayolu şirketine ait bir uçağın yardımcı pilotu, İsrail'e sefer düzenleyen ve 170'ten fazla yolcu taşıyan uçağı düşürmeyi planladığı suçlamasıyla Birleşik Arap Emirlikleri'nde hâkim karşısına çıkacak. Sanık, uçak kaçırma ve terörizm suçlarıyla yargılanıyor. Olay, havacılık güvenliği ve terörle mücadele önlemleri kapsamında büyük yankı uyandırdı. Yargılama sürecinin detayları BAE makamları tarafından yürütülüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/32037884/pexels-photo-32037884.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:29:45.085Z",
+        "location": {
+            "lat": 25.2048,
+            "lng": 55.2708,
+            "name": "Dubai, Birleşik Arap Emirlikleri"
+        },
+        "source": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "17988534078611kh3f",
+        "title": "ABD'li Demokratlardan İran Sharbına Karşı Yasal Adım Tehdidi",
+        "summary": "ABD Kongresi'ndeki yeni çoğunluk, Başkan Donald Trump'ın İran'a yönelik yeni hava saldırısı emirlerinin ardından savaşın sona erdirilmesi için bağlayıcı yasa tasarıları hazırlama taahhüdünde bulundu. Demokrat Partili milletvekilleri, yürütmenin yetkilerini kısıtlamak ve olası bir çatışmayı önlemek amacıyla anayasal tüm araçları kullanacaklarını açıkladı. Gelişme, Washington'daki siyasi dengelerin Orta Doğu politikaları üzerindeki etkisini bir kez daha gözler önüne serdi. Taraflar arasındaki gerilimin Kongre'deki yasal süreçlerle daha da tırmanması bekleniyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/11960989/pexels-photo-11960989.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:30:07.861Z",
+        "location": {
+            "lat": 38.8951,
+            "lng": -77.0364,
+            "name": "Washington, ABD"
+        },
+        "source": "https://www.aa.com.tr/en/world/us-democrats-vow-to-advance-binding-legislation-to-end-war-on-iran-as-trump-orders-fresh-strikes/4178764",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "17988534242709cqql",
+        "title": "Irak'ta Haşdi Şabi üsleri ve bir ibadethane saldırı hedefi oldu",
+        "summary": "Irak genelinde Haşdi Şabi'ye ait üç askeri üs ve bir ibadethane hava saldırılarının hedefi oldu. Irak askeri makamları, olayda can kaybı yaşanıp yaşanmadığına veya saldırıların sorumlularına ilişkin henüz bir açıklama yapmadı. Söz konusu saldırılar, ABD ve İsrail'in komşu ülke İran'a yönelik hava saldırılarını yeniden başlattığı bir dönemde gerçekleşti. Bölgedeki gerginliğin tırmanması, Irak topraklarındaki güvenlik endişelerini artırdı.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/35707174/pexels-photo-35707174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:30:24.270Z",
+        "location": {
+            "lat": 33.3152,
+            "lng": 44.3661,
+            "name": "Bağdat, Irak"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/3-popular-mobilization-forces-bases-place-of-worship-targeted-in-attacks-across-iraq/4178756",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "1798853440750043r3",
+        "title": "İngiltere'den İsrail'e Seyahat Uyarısı",
+        "summary": "İngiltere Dışişleri Bakanlığı (FCDO), güvenlik riskleri gerekçesiyle vatandaşlarına İsrail'e zorunlu olmayan seyahatlerden kaçınmaları yönünde çağrıda bulundu. Bakanlık, daha önce yapılan uyarıları yineleyerek ülkenin belirli bölgelerine yönelik tüm seyahatlerin riskli olduğunu belirtti. Alınan bu karar, bölgedeki artan gerilimler ve güvenlik endişeleri doğrultusunda güncellendi. İngiliz yetkililer, bölgedeki vatandaşların dikkatli olmaları ve resmi güvenlik uyarılarını yakından takip etmeleri gerektiğini vurguladı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/4880997/pexels-photo-4880997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:30:40.750Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/world/uk-advises-against-all-but-essential-travel-to-israel-foreign-office-/4178627",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "1798853457193h9awo",
+        "title": "ABD ve İsrail'den İran'a Büyük Çaplı Hava Saldırıları",
+        "summary": "ABD ve İsrail, Tahran yönetiminin üst düzey ABD yetkililerine suikast planladığı iddialarının ardından İran'a yönelik büyük çaplı füze, hava ve insansız hava aracı saldırıları başlattı. Başkan Donald Trump operasyonu doğrularken, İran ise bu hamlelere füze dalgalarıyla karşılık verdi. Bölgede artan gerilim, taraflar arasındaki çatışmanın şiddetlenerek devam edeceğine işaret ediyor. Liderlerin karşılıklı açıklamaları ve askeri hareketlilik küresel piyasalarda ve uluslararası diplomasi ajandasında endişe yaratıyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/40734341/pexels-photo-40734341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:30:57.193Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aa.com.tr/en/americas/us-israel-resume-large-scale-strikes-on-iran-as-tehran-retaliates-with-waves-of-missile-attacks/4178628",
+        "trendScore": 95,
+        "isBreaking": true
+    },
+    {
+        "id": "17988534737018o8mf",
+        "title": "İsrail'den Olası İran Savaşına Karşı Özel Okul Planı",
+        "summary": "İsrail Eğitim Bakanlığı, İran ile olası bir çatışma ihtimaline karşı özel bir okul planı hazırladı. Söz konusu plan, olası yeni saldırılar sırasında öğretmenler ile öğrenciler arasındaki bireysel iletişimin sürdürülmesini hedefliyor. Bu adım, ülkenin Tahran'la yaşanan gerilimler ve olası askeri senaryolar çerçevesinde hazırlık seviyesini artırdığı bir döneme denk geliyor. Yetkililer, kriz durumlarında eğitim sürekliliğini sağlamak için tedbirleri güncelliyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/8141591/pexels-photo-8141591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T01:31:13.701Z",
+        "location": {
+            "lat": 32.0853,
+            "lng": 34.7818,
+            "name": "Tel Aviv, İsrail"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/israel-drafts-special-school-plan-for-possible-war-with-iran/4178321",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
         "id": "1798834648690mmhx0",
         "title": "İsrail Askeri Aracı Gazetecileri Ezmeye Çalıştı",
         "summary": "Jerusalem Daily gazetesinin haberine göre, İsrail ordusuna ait bir araç görev başındaki gazetecileri hedef alarak ezme girişiminde bulundu. Olay, basın mensuplarının bölgedeki gelişmeleri takip ettiği sırada meydana geldi. Güvenlik güçlerinin medya çalışanlarına yönelik bu tür eylemleri, sahadaki gazetecilerin güvenliği konusundaki endişeleri artırdı. Olayla ilgili uluslararası basından ve sivil toplum kuruluşlarından henüz resmi bir kınama gelmedi.",
@@ -653,150 +797,6 @@
         },
         "source": "https://www.aa.com.tr/en/middle-east/israeli-warplanes-strike-southern-lebanon/4176613",
         "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1798683442383l24xw",
-        "title": "İsrail'e ait insansız hava aracı Lübnan'ın kuzeyinde Suriye yolcu otobüsünü vurdu",
-        "summary": "İsrail'e ait bir silahlı insansız hava aracı, Lübnan'ın kuzey bölgelerinde seyir halindeki bir Suriye yolcu otobüsünü hedef aldı. Gerçekleştirilen hava saldırısının, söz konusu otobüsün Lübnan'daki Hizbullah güçlerine sevk edilmek üzere silah taşıdığı iddiasıyla yapıldığı öne sürüldü. Olay, bölgedeki gerginliği daha da tırmandırırken, güvenlik güçleri saldırı bölgesinde incelemelerde bulundu. Yaşanan bu hava hareketliliği, İsrail ile Lübnan sınırındaki çatışmaların coğrafi olarak ülkenin iç ve kuzey kesimlerine de sıçradığını bir kez daha gösterdi.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/3722737/pexels-photo-3722737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T02:17:22.383Z",
-        "location": {
-            "lat": 34.4367,
-            "lng": 35.8497,
-            "name": "Tripoli, Lebanon"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-        "trendScore": 88,
-        "isBreaking": true
-    },
-    {
-        "id": "1798683480321xy0yi",
-        "title": "Sudan Savaşında Gadarif Eyaletinin Stratejik Önemi",
-        "summary": "Sudan'da devam eden iç savaşta Gadarif eyaleti, tarım arazileri, stratejik tahıl rezervleri ve sınır konumu nedeniyle büyük bir askeri ve ekonomik önem taşımaktadır. Bölge, ülkenin gıda güvenliği ve tedarik zincirleri açısından kritik bir kavşak noktası durumundadır. Çatışan taraflar için bu bölgenin kontrolü, ekonomik sürdürülebilirlik ve lojistik üstünlük sağlamak adına hayati bir rol oynamaktadır. Gadarif'in konumu, aynı zamanda çatışmanın sınır ötesi dinamiklerini ve bölgesel istikrarı doğrudan etkilemektedir.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/16947354/pexels-photo-16947354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T02:18:00.321Z",
-        "location": {
-            "lat": 14.0333,
-            "lng": 35.3833,
-            "name": "Gadarif, Sudan"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798683517853llf4i",
-        "title": "ABD'den Husilere Taiz Kuşatmasını Kaldırma Çağrısı",
-        "summary": "Amerika Birleşik Devletleri, Yemen'in Taiz şehrine uygulanan Husi kuşatmasının derhal kaldırılması çağrısında bulundu. Washington yönetimi, sivillerin hedef alınmasını şiddetle kınayarak bu durumun insani krizleri derinleştirdiğine dikkat çekti. Açıklamada, Husiler ile İran üzerindeki baskının artarak devam edeceği taahhüt edildi. ABD'li yetkililer, bölgedeki çatışmaların sona erdirilmesi ve kalıcı ateşkes sağlanması için diplomatik çabaların süreceğini vurguladı.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/10114199/pexels-photo-10114199.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T02:18:37.853Z",
-        "location": {
-            "lat": 13.5795,
-            "lng": 44.0212,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/americas/us-calls-for-immediate-lifting-of-houthi-siege-on-yemen-s-taiz-city/4176352",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "17986835728426zorg",
-        "title": "Suudi Arabistan'dan Husilerin Tehdidi Üzerine Riyad İçin Uyarı",
-        "summary": "Husilerin ticari bir kuleyi hedef alma tehdidinin ardından Suudi Arabistan, Riyad'daki Al-Majdoul Kuleleri için kısa süreliğine bir uyarı yayımladı. Husi grubunun, krallığa yönelik artan saldırıları kapsamında bu binanın derhal tahliye edilmesini talep ettiği belirtildi. Bölgedeki güvenlik gerilimini artıran bu gelişme, kritik altyapıların hedef alınmasıyla ilgili endişeleri yeniden gündeme getirdi. Yetkililer güvenlik önlemlerini üst seviyeye çıkarırken, olayla ilgili resmi makamlardan yapılan açıklamalar yakından takip ediliyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/18388935/pexels-photo-18388935.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T02:19:32.842Z",
-        "location": {
-            "lat": 24.7136,
-            "lng": 46.6753,
-            "name": "Riyadh, Saudi Arabia"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-for-riyadh-amid-houthi-threat-to-strike-commercial-tower/4176349",
-        "trendScore": 82,
-        "isBreaking": true
-    },
-    {
-        "id": "17986835893268gmt5",
-        "title": "UNIFIL Lübnan'daki görev süresini tamamladı ve bir yıllık çekilme sürecini başlattı",
-        "summary": "Birleşmiş Milletler Geçici Görev Gücü (UNIFIL), 1978 yılından bu yana Lübnan'da yürüttüğü barış gücü misyonunu resmi olarak sonlandırdığını duyurdu. BM tarafından yapılan açıklamada, misyonun Lübnan'da barış ve istikrarın sağlanmasında kritik bir rol oynadığı vurgulandı. Bu karar doğrultusunda, bir yıl sürecek olan kademeli bir çekilme süreci resmen başlatılmış oldu. Bölgedeki diplomatik ve güvenlik dengelerini etkilemesi beklenen bu süreç, uluslararası kamuoyunun dikkatini Lübnan sınırına çevirdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/6132753/pexels-photo-6132753.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T02:19:49.326Z",
-        "location": {
-            "lat": 33.1167,
-            "lng": 35.1333,
-            "name": "Naqoura, Lebanon"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "1798666659549hcn7h",
-        "title": "İsrail'den Trablus'a Hava Saldırısı",
-        "summary": "İsrail ordusu, Lübnan'ın kuzeyindeki Trablus kentinde Hizbullah'a ait bir silah sevkiyatını hedef aldığını açıkladı. Bu saldırı, haziran ayından bu yana ülkenin kuzeyine düzenlenen ilk saldırı olarak kayıtlara geçti. Lübnan ordusu ise hedef alınan bölgede herhangi bir silah bulunmadığını bildirdi. Gerçekleşen bu hava saldırısı, bölgedeki çatışmaların coğrafi kapsamının genişleyebileceğine dair endişeleri artırdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/1094323/pexels-photo-1094323.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:37:39.549Z",
-        "location": {
-            "lat": 34.4367,
-            "lng": 35.8497,
-            "name": "Trablus, Lübnan"
-        },
-        "source": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-        "trendScore": 80,
-        "isBreaking": false
-    },
-    {
-        "id": "17986666783096smu6",
-        "title": "İran, ABD ve İsrail saldırılarında hasar gören tüm havalimanlarında uçuşların yeniden başladığını duyurdu",
-        "summary": "İran Havalimanları Şirketi yönetim kurulu üyesi, hava trafik kulelerinin hedef alındığı bölgelerde uçuşların aksamaması için geçici seyyar kontrol kulelerinin kurulduğunu açıkladı. Yapılan bu müdahalelerin ardından ülke genelindeki tüm havalimanlarında operasyonların yeniden normale döndüğü bildirildi. Yetkililer, saldırıların ardından havayolu ulaşımının kesintisiz sürdürülmesi amacıyla hızlı bir şekilde geçici altyapı çözümlerinin hayata geçirildiğini belirtti. Bu kapsamda, zarar gören kritik seyrüsefer ve kontrol ünitelerinin yerine ivedilikle mobil sistemler yerleştirildi.",
-        "category": "Enerji ve Altyapı",
-        "imageUrl": "https://images.pexels.com/photos/34558328/pexels-photo-34558328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:37:58.309Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/iran-says-all-airports-damaged-in-us-israeli-attacks-have-resumed-operations/4176268",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798666696115v5c51",
-        "title": "Hürmüz Boğazı'nda Kurallara Uymayan Bir Petrol Tankeri Daha Alev Aldı",
-        "summary": "İran donanması, Hürmüz Boğazı'nın doğu kesiminde kurallara uymadığı belirtilen bir petrol tankerinin daha yangın çıkardığını duyurdu. Donanma yetkilileri, bölgede son 24 saat içinde yangın çıkan tanker sayısının altıya ulaştığını bildirdi. Olay, stratejik su yolundaki deniz güvenliği ve ticari nakliye risklerine ilişkin endişeleri artırdı. İranlı yetkililer konuya ilişkin incelemelerini sürdürürken, olayların bölgedeki deniz trafiğine etkileri yakından takip ediliyor.",
-        "category": "Enerji ve Altyapı",
-        "imageUrl": "https://images.pexels.com/photos/27275198/pexels-photo-27275198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:38:16.115Z",
-        "location": {
-            "lat": 26.5667,
-            "lng": 56.25,
-            "name": "Strait of Hormuz, Iran"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/another-non-compliant-oil-tanker-catches-fire-in-strait-of-hormuz-iranian-navy/4176265",
-        "trendScore": 82,
-        "isBreaking": true
-    },
-    {
-        "id": "1798666712997i2hhf",
-        "title": "İsrail ordusu güney Suriye köyüne girdi ve eteklerini bombaladı",
-        "summary": "İsrail ordusu, Şam ile 'ön hazırlık diyalogu'na hazır olduğunu iddia ettiği sırada güneydeki bir Suriye köyüne girdi ve bölgenin eteklerini top ateşiyle vurdu. Gerçekleşen bu askeri sızma, iki ülke arasındaki sınır bölgesinde artan gerilimi ve sahadaki hareketliliği gözler önüne serdi. Olay, İsrail'in Suriye sınırındaki operasyonel faaliyetlerinin sürdüğü bir dönemde meydana geldi. Yaşanan gelişmeler, diplomatik temas sinyallerine rağmen sahadaki çatışma riskinin yüksek kaldığını gösteriyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/669290/pexels-photo-669290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-30T21:38:32.997Z",
-        "location": {
-            "lat": 33.125,
-            "lng": 35.825,
-            "name": "Kunaytira, Suriye"
-        },
-        "source": "https://www.aa.com.tr/en/world/israeli-army-enters-southern-syrian-village-shells-outskirts/4176260",
-        "trendScore": 82,
         "isBreaking": false
     }
 ]
