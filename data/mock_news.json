@@ -1,5 +1,117 @@
 [
     {
+        "id": "1798904430637ql2np",
+        "title": "Katar'dan Doha'daki Özel Okula Yönelik İHA Saldırısına Kınama",
+        "summary": "Katar Dışişleri Bakanlığı, Doha'da öğrenme güçlüğü çeken öğrencilerin eğitim gördüğü bir okulun İran'a ait insansız hava aracıyla hedef alındığını duyurdu. Bakanlık, söz konusu saldırının uluslararası hukukun açık bir ihlali olduğunu vurgulayarak şiddetle kınadı. Olayda can kaybı veya yaralanmalara ilişkin henüz ayrıntılı bir açıklama yapılmazken, saldırı diplomatik gerilimi artırdı. Katar yönetimi, sivil altyapının ve özellikle dezavantajlı öğrencilerin bulunduğu kurumların hedef alınmasının kabul edilemez olduğunu belirtti.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/442589/pexels-photo-442589.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:40:30.637Z",
+        "location": {
+            "lat": 25.276987,
+            "lng": 51.520008,
+            "name": "Doha, Katar"
+        },
+        "source": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+        "trendScore": 88,
+        "isBreaking": true
+    },
+    {
+        "id": "17989044475405azcz",
+        "title": "İran füze enkazları Orta Doğu genelinde can aldı",
+        "summary": "İran'ın ABD ve İsrail saldırılarına misilleme olarak fırlattığı füzelerin enkazı, Suriye'den işgal altındaki Batı Şeria'ya kadar geniş bir coğrafyada düştü. Düşen füze kalıntıları bölge genelinde sivillerin hayatını kaybetmesine ve maddi hasara yol açtı. Güvenlik güçleri ve yerel yetkililer, düşen enkaz parçalarının oluşturduğu tehlikeler nedeniyle halkı uyardı. Olay, bölgedeki gerilimin sivil yerleşim yerleri üzerindeki yıkıcı etkilerini bir kez daha gözler önüne serdi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/40733997/pexels-photo-40733997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:40:47.540Z",
+        "location": {
+            "lat": 31.9522,
+            "lng": 35.2332,
+            "name": "Batı Şeria, Filistin"
+        },
+        "source": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+        "trendScore": 90,
+        "isBreaking": true
+    },
+    {
+        "id": "17989045016498uwj8",
+        "title": "İngiltere'den ABD ve İsrail'in İran Saldırılarına Mesafe",
+        "summary": "İngiltere, ABD ve İsrail'in İran'a yönelik düzenlediği saldırılara müdahil olmadığını ve bu eylemleri desteklemediğini açıkladı. İngiliz siyasetçi Andy Burnham, askeri müdahaleler yerine sürdürülebilir ekonomik baskı uygulanması çağrısında bulundu. Burnham, olası bir askeri tırmanışın hayat pahalılığı krizini daha da derinleştirebileceği konusunda uyarılarda bulundu. Londra yönetimi, bölgedeki gerilimin diplomasi yoluyla düşürülmesi gerektiğini vurguladı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/15965251/pexels-photo-15965251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:41:41.649Z",
+        "location": {
+            "lat": 51.5074,
+            "lng": -0.1278,
+            "name": "Londra, Birleşik Krallık"
+        },
+        "source": "https://www.aa.com.tr/en/world/uk-says-it-was-not-involved-in-us-israeli-strikes-on-iran-does-not-support-them/4180430",
+        "trendScore": 82,
+        "isBreaking": false
+    },
+    {
+        "id": "1798904518346akbwo",
+        "title": "İspanyol Siyasetçilerden ABD ve İsrail'in İran Saldırılarına Kınama",
+        "summary": "İspanya'daki Sosyalist Parti, ABD ve İsrail'in İran'a yönelik yeniden başlattığı askeri saldırıları kınayarak uluslararası hukuka saygı duyulması çağrısında bulundu. Partiden yapılan açıklamada, mevcut askeri tırmanışın küresel ekonomi üzerinde yıkıcı sonuçlar doğuracağı uyarısı yapıldı. Siyasi aktörler, bölgedeki gerginliğin diplomasi yoluyla düşürülmesi gerektiğini vurguladı. İspanyol hükümeti, krizin derinleşmesini önlemek adına uluslararası toplumu sorumluluk almaya davet etti.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/11960989/pexels-photo-11960989.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:41:58.346Z",
+        "location": {
+            "lat": 40.4168,
+            "lng": -3.7038,
+            "name": "Madrid, İspanya"
+        },
+        "source": "https://www.aa.com.tr/en/europe/spanish-politicians-condemn-renewed-us-israeli-strikes-on-iran-urge-respect-for-intl-law/4180420",
+        "trendScore": 75,
+        "isBreaking": false
+    },
+    {
+        "id": "17989045358925wnwt",
+        "title": "Almanya Şansölyesi Merz'den İran'daki Saldırıların Ardından 'Derhal Durdurulması' Çağrısı",
+        "summary": "Almanya Şansölyesi Friedrich Merz, ABD ve İsrail'in İran'a yönelik yeni hava saldırılarının ardından düşmanlıkların derhal sona erdirilmesi çağrısında bulundu. İsrail Başbakanı Gadi Eisenkot ile bir telefon görüşmesi gerçekleştiren Merz, uluslararası hukuka saygı duyulması ve diplomatik müzakerelerin yeniden başlatılması gerektiğini vurguladı. Görüşmede, bölgedeki gerilimin tırmanmasının önlenmesi ve krizin diyalog yoluyla çözülmesi gerektiği ifade edildi. Liderler, Orta Doğu'daki güvenlik durumunu ve olası diplomatik adımları ele aldı.",
+        "category": "Diplomatik",
+        "imageUrl": "https://images.pexels.com/photos/14676984/pexels-photo-14676984.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:42:15.892Z",
+        "location": {
+            "lat": 52.52,
+            "lng": 13.405,
+            "name": "Berlin, Almanya"
+        },
+        "source": "https://www.aa.com.tr/en/europe/german-chancellor-merz-calls-for-immediate-end-to-hostilities-amid-fresh-us-israeli-strikes-on-iran/4180385",
+        "trendScore": 90,
+        "isBreaking": true
+    },
+    {
+        "id": "1798904552583kha6i",
+        "title": "Trump: İran'ın Askeri Kapasitesi Yok Edilene Kadar Saldırıları Sürdüreceğiz",
+        "summary": "ABD Başkanı Donald Trump, İran'a yönelik askeri operasyonların ülkenin askeri kapasitesi tamamen ortadan kaldırılıncaya kadar devam edeceğini açıkladı. Trump, tüm askeri hedefler tamamlanana ve kesin bir zafer elde edilene kadar durmayacaklarını belirtti. Bu açıklama, bölgedeki gerilimin daha da tırmanabileceğine işaret ederken, uluslararası kamuoyunda geniş yankı uyandırdı. Washington yönetimi, operasyonların zaman çizelgesi ve kapsamına ilişkin stratejik kararlarını sürdürüyor.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/31334739/pexels-photo-31334739.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:42:32.583Z",
+        "location": {
+            "lat": 38.8951,
+            "lng": -77.0364,
+            "name": "Washington, D.C., ABD"
+        },
+        "source": "https://www.aa.com.tr/en/americas/trump-says-us-will-continue-strikes-until-iran-s-military-capabilities-are-destroyed/4180339",
+        "trendScore": 95,
+        "isBreaking": true
+    },
+    {
+        "id": "1798904569648erpzv",
+        "title": "İran Dışişleri Bakanı Erakçi: Lider Hamaney'in Sağlığı Yerinde",
+        "summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD ve İsrail'in düzenlediği saldırılar sırasında ülkenin Dini Lideri Ali Hamaney ile kişisel olarak temas kurmadığını ancak kendisinin iyi olduğundan emin olduğunu belirtti. Erakçi, Hamaney'in durumunun kısa süre içinde kamuoyu tarafından da görüleceğini ifade etti. Açıklama, bölgesel gerilimin tırmandığı bir dönemde üst düzey yönetim içindeki güven mesajı olarak değerlendirildi.",
+        "category": "Çatışma ve Güvenlik",
+        "imageUrl": "https://images.pexels.com/photos/7504771/pexels-photo-7504771.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "timestamp": "2027-01-02T15:42:49.648Z",
+        "location": {
+            "lat": 35.6892,
+            "lng": 51.389,
+            "name": "Tahran, İran"
+        },
+        "source": "https://www.aa.com.tr/en/middle-east/iran-s-top-diplomat-says-hes-confident-supreme-leader-khamenei-is-fine-amid-us-israeli-strikes/4180307",
+        "trendScore": 88,
+        "isBreaking": false
+    },
+    {
         "id": "179887808693409tsm",
         "title": "İranlı yetkili Said Celili'nin saldırılarda hayatını kaybettiği doğrulandı",
         "summary": "İran'ın muhafazakar siyasetinin en katı temsilcilerinden biri olarak bilinen Said Celili'nin, düzenlenen hava saldırılarında yaşamını yitirdiği kesinleşti. Ülkenin üst düzey yetkilileri arasında yer alan Celili, nükleer müzakerelerdeki sert tutumu ve rejime olan yakınlığıyla tanınıyordu. Ölümü, İran iç siyasetinde ve bölgesel dengelerde önemli yankı uyandırması beklenen kritik bir gelişme olarak değerlendiriliyor. Tahran yönetiminden olayla ilgili resmi açıklamalar ve taziyeler peş peşe gelirken, saldırıların ardındaki sorumlular ve bölgesel yansımaları yakından takip ediliyor.",
@@ -686,117 +798,5 @@
         "source": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-s-southern-suburbs/4177549",
         "trendScore": 75,
         "isBreaking": false
-    },
-    {
-        "id": "1798759070187or6i4",
-        "title": "Suriye ordusu ve ABD liderliğindeki koalisyon yetkilileri terörle mücadeleyi görüştü",
-        "summary": "Suriye'de gerçekleştirilen üst düzey bir toplantıda, Suriye ordusundan Tuğgeneral Anad al-Darwish ile ABD öncülüğündeki Doğal Kararlılık Operasyonu görev gücünün komutan yardımcısı bir araya geldi. Görüşmede, terör örgütü IŞİD'e karşı ortak mücadelenin koordine edilmesi ele alındı. Bu kritik temas, Şam yönetimi ile koalisyon güçleri arasındaki ilişkiler açısından önem taşıyor. Taraflar, sahadaki güvenlik durumunu ve terörle mücadele çabalarını artırma yollarını değerlendirdi.",
-        "category": "Diplomatik",
-        "imageUrl": "https://images.pexels.com/photos/7964413/pexels-photo-7964413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T23:17:50.187Z",
-        "location": {
-            "lat": 33.5138,
-            "lng": 36.2765,
-            "name": "Şam, Suriye"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/syrian-army-us-led-coalition-delegation-discuss-coordinating-counterterrorism-efforts/4177539",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798759088166tflpn",
-        "title": "Gazze'deki Nuseirat Kampı'nda Çocuklardan İstanbul Mitingi Öncesi Türkiye'ye Teşekkür Yürüyüşü",
-        "summary": "Gazze'nin Nuseirat mülteci kampında bir araya gelen Filistinli çocuklar, yıkıntılar ve çadırların arasında ellerinde Türk ve Filistin bayraklarıyla yürüyüş düzenledi. İstanbul'da gerçekleştirilecek destek mitingi öncesinde düzenlenen etkinlikte çocuklar, Türkiye'ye ve Türk halkına verdikleri destekten ötürü teşekkürlerini iletti. Etkinliğe katılan bir kız öğrenci, 'Filistin'in kalbinden size teşekkür ediyoruz' diyerek duygularını dile getirdi. Bu anlamlı yürüyüş, bölgedeki çocukların uluslararası dayanışmaya duyduğu minnettarlığı gözler önüne serdi.",
-        "category": "Toplum ve İnsan Hakları",
-        "imageUrl": "https://images.pexels.com/photos/30218063/pexels-photo-30218063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T23:18:08.166Z",
-        "location": {
-            "lat": 31.4746,
-            "lng": 34.3923,
-            "name": "Nuseirat, Gazze"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/gaza-children-march-in-nuseirat-camp-to-thank-turkiye-ahead-of-istanbul-rally/4177517",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "17987591070812o21a",
-        "title": "Yemen Ordusu: 764 Operasyonda 498 Husis Etkisiz Hale Getirildi",
-        "summary": "Yemen ordusu, ülke genelinde gerçekleştirilen 764 operasyonda 498 Husinin etkisiz hale getirildiğini açıkladı. Açıklamada, bu kayıpların 395'inin, Husilerin yerleşim bölgelerini top ateşine tuttuğu suçlamalarının yöneltildiği Taiz kentinde meydana geldiği belirtildi. Bu gelişmeler, Husilerin kente füze fırlattıkları yönündeki iddiaları yalanlamasından bir gün sonra yaşandı. Yemen'deki taraflar arasındaki çatışmalar ve karşılıklı suçlamalar insani durumu ve güvenlik ortamını olumsuz etkilemeye devam ediyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/5699687/pexels-photo-5699687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T23:18:27.081Z",
-        "location": {
-            "lat": 13.5779,
-            "lng": 44.0216,
-            "name": "Taiz, Yemen"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/yemeni-army-claims-498-houthis-neutralized-in-764-operations/4177514",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "17987591256463ltq6",
-        "title": "Suudi Arabistan liderliğindeki koalisyon, Husilere ait füze ve dronları imha etti",
-        "summary": "Suudi Arabistan öncülüğündeki koalisyon güçleri, krallığı hedef alan Husilere ait bir balistik füze ile iki silahlı insansız hava aracını havada imha ettiğini açıkladı. Operasyon kapsamında ayrıca, güney Kızıldeniz'de patlayıcı yüklü bir teknenin de koalisyon deniz kuvvetleri tarafından etkisiz hale getirildiği bildirildi. Yemen'deki Husiler ile Suudi Arabistan liderliğindeki koalisyon arasındaki çatışmalar bölgesel güvenlik açısından risk oluşturmaya devam ediyor. Bu tür saldırılar, bölgedeki deniz ticareti ve enerji nakil hatlarının güvenliğini tehdit eden unsurlar arasında yer alıyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/39497100/pexels-photo-39497100.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T23:18:45.646Z",
-        "location": {
-            "lat": 24.7136,
-            "lng": 46.6753,
-            "name": "Riyad, Suudi Arabistan"
-        },
-        "source": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-missile-2-drones-targeting-saudi-arabia/4177513",
-        "trendScore": 82,
-        "isBreaking": false
-    },
-    {
-        "id": "1798739096702dsso5",
-        "title": "2026 Yılına Bakış: Savaşlar, Seçimler ve Önemli Gelişmeler",
-        "summary": "2026 yılına dair yayımlanan yıllık değerlendirme raporunda, küresel çapta yaşanan krizler ve dönüm noktası niteliğindeki olaylar ele alındı. Venezuela ve Küba'ya yönelik ABD müdahaleleri ile Ukrayna'daki savaşın yanı sıra, İran'ın dahil olduğu çatışmalar ve Gazze'deki insani kriz yılın en çok öne çıkan başlıkları arasında yer aldı. Rapor, uluslararası ilişkilerde istikrarsızlığın ve güvenlik krizlerinin derinleştiği bir döneme ışık tuttu.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/6383193/pexels-photo-6383193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T17:44:56.702Z",
-        "location": {
-            "lat": 31.5258,
-            "lng": 34.4566,
-            "name": "Gazze, Filistin"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-        "trendScore": 85,
-        "isBreaking": false
-    },
-    {
-        "id": "17987391596438xjwi",
-        "title": "Al Jazeera Çalışanları Sudan'daki Saldırıda Ölen Meslektaşlarını Andı",
-        "summary": "Al Jazeera medya kuruluşu çalışanları, Sudan'ın Gedaref kentindeki bir otele düzenlenen İHA saldırısında yaşamını yitiren kameraman Eltayib Hassan için anma töreni düzenledi. Saldırı, bölgedeki çatışmaların medya mensupları üzerindeki tehlikelerini bir kez daha gözler önüne serdi. Meslektaşları, Hassan'ın görevi başında hayatını kaybettiğini belirterek derin üzüntülerini dile getirdiler. Olay, Sudan'daki iç savaşın ve güvenlik krizinin siviller ile basın çalışanları için yarattığı riskleri uluslararası kamuoyunun gündemine taşıdı.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/10464544/pexels-photo-10464544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T17:45:59.643Z",
-        "location": {
-            "lat": 14.0333,
-            "lng": 35.3833,
-            "name": "Gedaref, Sudan"
-        },
-        "source": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-        "trendScore": 75,
-        "isBreaking": false
-    },
-    {
-        "id": "1798739176936rbj04",
-        "title": "İran'dan 'Sataşmaya Hazırız' Uyarısı: ABD'nin Olası Saldırıları Petrol Fiyatlarını Fırlattı",
-        "summary": "İran, ABD Başkanı Donald Trump'ın büyük çaplı askeri saldırıları değerlendirdiğine dair haberler üzerine 'kilitli ve yüklü' olduğunu belirterek uyarılarda bulundu. Çarşamba günü yapılan bir toplantıda ABD başkanının büyük muharebe operasyonlarının yeniden başlatılmasını eleştirdiği yönündeki raporların ardından küresel piyasalarda hareketlilik yaşandı. Bu gelişmelerin etkisiyle petrol fiyatları yüzde 6'dan fazla artış gösterdi. Uzmanlar, iki ülke arasındaki gerginliğin tırmanmasının bölgedeki istikrarı ve enerji arz güvenliğini tehdit ettiğini belirtiyor.",
-        "category": "Çatışma ve Güvenlik",
-        "imageUrl": "https://images.pexels.com/photos/19572632/pexels-photo-19572632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "timestamp": "2026-12-31T17:46:16.936Z",
-        "location": {
-            "lat": 35.6892,
-            "lng": 51.389,
-            "name": "Tahran, İran"
-        },
-        "source": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-        "trendScore": 90,
-        "isBreaking": true
     }
 ]
